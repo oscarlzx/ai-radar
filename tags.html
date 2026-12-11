@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Radar · 标签</title>
+<meta name="description" content="每天自动聚合 AI 事件与项目：官方博客、中文媒体、社区热帖、论文与开源项目，去重合并后按热度排序。">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0b0e'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%232dd4bf' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%232dd4bf'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  try { document.documentElement.dataset.theme = localStorage.getItem('radar:theme') || 'dark'; } catch (e) {}
+</script>
+</head>
+<body data-page="tags">
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html" aria-label="AI Radar 首页">
+      <span class="brand-name">AI<i>·</i>RADAR</span>
+      <span class="pulse" aria-hidden="true"></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html" data-nav="index">今日</a>
+      <a href="archive.html" data-nav="archive">归档</a>
+      <a href="tags.html" data-nav="tags">标签</a>
+    </nav>
+    <button id="themeBtn" class="icon-btn" type="button" aria-label="切换明暗主题">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path></svg>
+    </button>
+  </div>
+</header>
+
+
+<main class="wrap" id="main">
+  <section class="intro">
+    <p class="kicker">按主题浏览</p>
+    <h1>标签</h1>
+    <p class="sub">近 30 天出现过的主题，点一个看相关条目</p>
+  </section>
+  <section class="tag-cloud" id="cloud"></section>
+  <h2 class="day-title" id="tagTitle" hidden></h2>
+  <section class="stream" id="stream"></section>
+  <p class="empty" id="empty" hidden>这个标签下暂时没有条目。</p>
+</main>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer-line"><b>AI Radar</b> · 12 个公开信源 · 每天 08:00（UTC+8）自动抓取 · 英文条目的中文摘要由规则生成，已标注「机器摘要」。</p>
+    <p class="footer-line muted">去重合并后按来源权重与热度排序；同一事件由多家报道时只保留一条，其余折叠为「另有 N 家」。所有内容版权归原发布方。</p>
+    <details class="health"><summary>信源健康状态 · 更新于 2026-12-12 01:16</summary><ul><li><span class="dot ok"></span><b>OpenAI</b><span class="muted">正常 · 5 条</span></li><li><span class="dot ok"></span><b>Google AI</b><span class="muted">正常 · 5 条</span></li><li><span class="dot ok"></span><b>DeepMind</b><span class="muted">正常 · 3 条</span></li><li><span class="dot ok"></span><b>Meta Engineering</b><span class="muted">正常 · 1 条</span></li><li><span class="dot ok"></span><b>Hugging Face</b><span class="muted">正常 · 6 条</span></li><li><span class="dot ok"></span><b>量子位</b><span class="muted">正常 · 10 条</span></li><li><span class="dot ok"></span><b>IT之家</b><span class="muted">正常 · 8 条</span></li><li><span class="dot ok"></span><b>Hacker News</b><span class="muted">正常 · 12 条</span></li><li><span class="dot ok"></span><b>Product Hunt</b><span class="muted">正常 · 8 条</span></li><li><span class="dot ok"></span><b>arXiv</b><span class="muted">正常 · 8 条</span></li><li><span class="dot ok"></span><b>HF Daily Papers</b><span class="muted">正常 · 8 条</span></li><li><span class="dot ok"></span><b>GitHub</b><span class="muted">正常 · 10 条</span></li></ul></details>
+    <p class="footer-line dim small">个人自用信息台 · 不追踪、不登录、数据存本地</p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <article class="sheet" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <header class="sheet-head">
+      <div class="sheet-meta" id="mMeta"></div>
+      <button class="icon-btn" type="button" data-close aria-label="关闭详情">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </header>
+    <h2 id="mTitle"></h2>
+    <p class="sheet-summary" id="mSummary"></p>
+    <div class="sheet-excerpt" id="mExcerpt"></div>
+    <div class="sheet-tags" id="mTags"></div>
+    <div class="sheet-related" id="mRelated"></div>
+    <footer class="sheet-actions">
+      <a id="mLink" class="btn primary" target="_blank" rel="noopener noreferrer">读原文 <span aria-hidden="true">↗</span></a>
+      <button id="mStar" class="btn" type="button">☆ 收藏</button>
+      <button id="mRead" class="btn" type="button">标记已读</button>
+    </footer>
+  </article>
+</div>
+
+<script src="assets/data-today.js"></script>
+<script src="assets/data-archive.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
