@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12T01:16:11+08:00",
+ "generated_at": "2026-12-12T01:17:22+08:00",
  "count": 60,
  "picks": [
   "a90c386a9ae2",
@@ -8,39 +8,6 @@
   "01a6e848229b"
  ],
  "items": [
-  {
-   "id": "5ae43d85de2f",
-   "title": "HKUDS/Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
-   "source": "GitHub",
-   "source_id": "github",
-   "group": "oss",
-   "group_cn": "开源",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "Agent"
-   ],
-   "published_at": "2026-12-12T01:16:10.632665+08:00",
-   "heat": {
-    "stars": 6172
-   },
-   "excerpt": "Game-Anything: Play Games. Learn Anything",
-   "topics": [
-    "agentic-ai",
-    "ai-agents",
-    "browser-games",
-    "edtech",
-    "game-based-learning",
-    "game-development"
-   ],
-   "repo": "HKUDS/Game-Anything",
-   "summary_zh": "新开源项目 HKUDS/Game-Anything，当前 6,172 星，涉及智能体。",
-   "summary_kind": "machine",
-   "score": 12.8,
-   "related": [],
-   "also_reported": 0
-  },
   {
    "id": "b1ecb21aa1aa",
    "title": "51bodila/all-uncensored-ai",
@@ -54,9 +21,10 @@
    "tags": [
     "模型"
    ],
-   "published_at": "2026-12-12T01:16:10.632697+08:00",
+   "published_at": "2026-12-12T01:17:21.618756+08:00",
    "heat": {
-    "stars": 4329
+    "stars": 4335,
+    "growth": 6
    },
    "excerpt": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
    "topics": [
@@ -68,9 +36,43 @@
     "local-llm"
    ],
    "repo": "51bodila/all-uncensored-ai",
-   "summary_zh": "新开源项目 51bodila/all-uncensored-ai，当前 4,329 星，涉及基础模型。",
+   "summary_zh": "新开源项目 51bodila/all-uncensored-ai，当前 4,335 星，涉及基础模型。",
    "summary_kind": "machine",
-   "score": 12.605,
+   "score": 14.747,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "5ae43d85de2f",
+   "title": "HKUDS/Game-Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "Agent"
+   ],
+   "published_at": "2026-12-12T01:17:21.618721+08:00",
+   "heat": {
+    "stars": 6173,
+    "growth": 1
+   },
+   "excerpt": "Game-Anything: Play Games. Learn Anything",
+   "topics": [
+    "agentic-ai",
+    "ai-agents",
+    "browser-games",
+    "edtech",
+    "game-based-learning",
+    "game-development"
+   ],
+   "repo": "HKUDS/Game-Anything",
+   "summary_zh": "新开源项目 HKUDS/Game-Anything，当前 6,173 星，涉及智能体。",
+   "summary_kind": "machine",
+   "score": 13.563,
    "related": [],
    "also_reported": 0
   },
@@ -89,14 +91,14 @@
    ],
    "published_at": "2026-12-11T20:28:05+08:00",
    "heat": {
-    "points": 1356,
+    "points": 1358,
     "comments": 614
    },
    "excerpt": "",
    "discuss_url": "https://news.ycombinator.com/item?id=50852005",
-   "summary_zh": "Hacker News 热帖，1356 分、614 条讨论，主题是基础模型。",
+   "summary_zh": "Hacker News 热帖，1358 分、614 条讨论，主题是基础模型。",
    "summary_kind": "machine",
-   "score": 10.287,
+   "score": 10.285,
    "related": [],
    "also_reported": 0
   },
@@ -118,7 +120,7 @@
    "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
    "summary_zh": "DeepMind发布新内容，主题涉及能源。",
    "summary_kind": "machine",
-   "score": 9.659,
+   "score": 9.656,
    "related": [],
    "also_reported": 0
   },
@@ -138,14 +140,14 @@
    ],
    "published_at": "2026-12-11T16:57:01+08:00",
    "heat": {
-    "points": 448,
-    "comments": 99
+    "points": 451,
+    "comments": 102
    },
    "excerpt": "",
    "discuss_url": "https://news.ycombinator.com/item?id=50850418",
-   "summary_zh": "Hacker News 热帖，448 分、99 条讨论，主题是基础模型、开源。",
+   "summary_zh": "Hacker News 热帖，451 分、102 条讨论，主题是基础模型、开源。",
    "summary_kind": "machine",
-   "score": 9.117,
+   "score": 9.119,
    "related": [],
    "also_reported": 0
   },
@@ -177,7 +179,7 @@
    ],
    "summary_zh": "HF 今日论文，方向涉及三维。摘要见原文。",
    "summary_kind": "machine",
-   "score": 7.489,
+   "score": 7.488,
    "related": [],
    "also_reported": 0
   },
@@ -201,7 +203,7 @@
    "excerpt": "Google releases Gemini Transcribe 1 and Live 1, offering high-accuracy streaming, 8-hour batch audio, and custom biasing. Get the details.",
    "summary_zh": "DeepMind发布新内容，主题涉及语音、模型。",
    "summary_kind": "machine",
-   "score": 7.448,
+   "score": 7.447,
    "related": [],
    "also_reported": 0
   },
@@ -223,7 +225,7 @@
    "excerpt": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
    "summary_zh": "谷歌更新：SynthID 检测器。",
    "summary_kind": "machine",
-   "score": 7.441,
+   "score": 7.439,
    "related": [],
    "also_reported": 0
   },
@@ -245,7 +247,7 @@
    "excerpt": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
    "summary_zh": "谷歌扩大覆盖范围，主题涉及编程、游戏。",
    "summary_kind": "machine",
-   "score": 7.441,
+   "score": 7.439,
    "related": [],
    "also_reported": 0
   },
@@ -277,7 +279,7 @@
    ],
    "summary_zh": "HF 今日论文，方向涉及模型、图像。摘要见原文。",
    "summary_kind": "machine",
-   "score": 7.389,
+   "score": 7.388,
    "related": [],
    "also_reported": 0
   },
@@ -299,7 +301,7 @@
    "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
    "summary_zh": "OpenAI加大投入。",
    "summary_kind": "machine",
-   "score": 7.311,
+   "score": 7.309,
    "related": [],
    "also_reported": 0
   },
@@ -321,7 +323,7 @@
    "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
    "summary_zh": "OpenAI发布新内容，主题涉及人权。",
    "summary_kind": "machine",
-   "score": 7.249,
+   "score": 7.248,
    "related": [],
    "also_reported": 0
   },
@@ -343,7 +345,7 @@
    "excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
    "summary_zh": "Hugging Face发布新内容：Solos，主题涉及科研、政策。",
    "summary_kind": "machine",
-   "score": 6.379,
+   "score": 6.377,
    "related": [],
    "also_reported": 0
   },
@@ -365,7 +367,7 @@
    "excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
    "summary_zh": "Hugging Face发布新内容：Amazon S3，主题涉及科研、开源。",
    "summary_kind": "machine",
-   "score": 6.379,
+   "score": 6.377,
    "related": [],
    "also_reported": 0
   },
@@ -383,9 +385,10 @@
     "模型",
     "Agent"
    ],
-   "published_at": "2026-12-12T01:16:10.632713+08:00",
+   "published_at": "2026-12-12T01:17:21.618774+08:00",
    "heat": {
-    "stars": 1434
+    "stars": 1434,
+    "growth": 0
    },
    "excerpt": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
    "topics": [
@@ -417,9 +420,10 @@
     "模型",
     "Agent"
    ],
-   "published_at": "2026-12-12T01:16:10.632727+08:00",
+   "published_at": "2026-12-12T01:17:21.618789+08:00",
    "heat": {
-    "stars": 814
+    "stars": 814,
+    "growth": 0
    },
    "excerpt": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
    "topics": [
@@ -451,9 +455,10 @@
     "模型",
     "产品"
    ],
-   "published_at": "2026-12-12T01:16:11.320120+08:00",
+   "published_at": "2026-12-12T01:17:22.230028+08:00",
    "heat": {
-    "stars": 715
+    "stars": 715,
+    "growth": 0
    },
    "excerpt": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
    "topics": [
@@ -485,9 +490,10 @@
     "产品",
     "语音"
    ],
-   "published_at": "2026-12-12T01:16:11.320157+08:00",
+   "published_at": "2026-12-12T01:17:22.230068+08:00",
    "heat": {
-    "stars": 711
+    "stars": 711,
+    "growth": 0
    },
    "excerpt": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
    "topics": [
@@ -519,9 +525,10 @@
     "模型",
     "论文"
    ],
-   "published_at": "2026-12-12T01:16:10.632737+08:00",
+   "published_at": "2026-12-12T01:17:21.618800+08:00",
    "heat": {
-    "stars": 363
+    "stars": 363,
+    "growth": 0
    },
    "excerpt": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
    "topics": [
@@ -553,9 +560,10 @@
     "产品",
     "语音"
    ],
-   "published_at": "2026-12-12T01:16:10.632747+08:00",
+   "published_at": "2026-12-12T01:17:21.618811+08:00",
    "heat": {
-    "stars": 240
+    "stars": 240,
+    "growth": 0
    },
    "excerpt": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
    "topics": [
@@ -587,9 +595,10 @@
     "模型",
     "Agent"
    ],
-   "published_at": "2026-12-12T01:16:10.632760+08:00",
+   "published_at": "2026-12-12T01:17:21.618824+08:00",
    "heat": {
-    "stars": 175
+    "stars": 175,
+    "growth": 0
    },
    "excerpt": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
    "topics": [
@@ -621,9 +630,10 @@
     "模型",
     "图像"
    ],
-   "published_at": "2026-12-12T01:16:11.320173+08:00",
+   "published_at": "2026-12-12T01:17:22.230084+08:00",
    "heat": {
-    "stars": 172
+    "stars": 172,
+    "growth": 0
    },
    "excerpt": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
    "topics": [
@@ -656,14 +666,14 @@
    ],
    "published_at": "2026-12-11T13:00:21+08:00",
    "heat": {
-    "points": 915,
+    "points": 916,
     "comments": 161
    },
    "excerpt": "",
    "discuss_url": "https://news.ycombinator.com/item?id=50848787",
-   "summary_zh": "Hacker News 热帖，915 分、161 条讨论，主题是开源。",
+   "summary_zh": "Hacker News 热帖，916 分、161 条讨论，主题是开源。",
    "summary_kind": "machine",
-   "score": 9.095,
+   "score": 9.094,
    "related": [],
    "also_reported": 0
   },
@@ -682,14 +692,14 @@
    ],
    "published_at": "2026-12-11T10:39:54+08:00",
    "heat": {
-    "points": 872,
+    "points": 873,
     "comments": 442
    },
    "excerpt": "",
    "discuss_url": "https://news.ycombinator.com/item?id=50847856",
-   "summary_zh": "Hacker News 热帖，872 分、442 条讨论，主题是基础模型。",
+   "summary_zh": "Hacker News 热帖，873 分、442 条讨论，主题是基础模型。",
    "summary_kind": "machine",
-   "score": 8.821,
+   "score": 8.819,
    "related": [],
    "also_reported": 0
   },
@@ -715,7 +725,7 @@
    "discuss_url": "https://news.ycombinator.com/item?id=50849320",
    "summary_zh": "Hacker News 热帖，230 分、140 条讨论，主题是行业动态。",
    "summary_kind": "machine",
-   "score": 8.416,
+   "score": 8.414,
    "related": [],
    "also_reported": 0
   },
@@ -741,7 +751,7 @@
    "discuss_url": "https://news.ycombinator.com/item?id=50850547",
    "summary_zh": "Hacker News 热帖，116 分、98 条讨论，主题是安全与对齐。",
    "summary_kind": "machine",
-   "score": 8.311,
+   "score": 8.309,
    "related": [],
    "also_reported": 0
   },
@@ -767,7 +777,7 @@
    "discuss_url": "https://news.ycombinator.com/item?id=50841026",
    "summary_zh": "Hacker News 热帖，566 分、290 条讨论，主题是基础模型。",
    "summary_kind": "machine",
-   "score": 7.787,
+   "score": 7.786,
    "related": [],
    "also_reported": 0
   },
@@ -793,7 +803,7 @@
    "discuss_url": "https://news.ycombinator.com/item?id=50846892",
    "summary_zh": "Hacker News 热帖，185 分、72 条讨论，主题是行业动态。",
    "summary_kind": "machine",
-   "score": 7.745,
+   "score": 7.743,
    "related": [],
    "also_reported": 0
   },
@@ -815,7 +825,7 @@
    "excerpt": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
    "summary_zh": "谷歌发布新内容：搜索 Live，主题涉及图像、语音。",
    "summary_kind": "machine",
-   "score": 7.441,
+   "score": 7.439,
    "related": [],
    "also_reported": 0
   },
@@ -841,7 +851,7 @@
    "discuss_url": "https://news.ycombinator.com/item?id=50842509",
    "summary_zh": "Hacker News 热帖，212 分、193 条讨论，主题是产品落地。",
    "summary_kind": "machine",
-   "score": 7.392,
+   "score": 7.39,
    "related": [],
    "also_reported": 0
   },
@@ -863,7 +873,7 @@
    "excerpt": "Google is partnering with the Farm Bureau to back rural startups and offer no-cost AI training to U.S. farmers. Find out how.",
    "summary_zh": "谷歌发布新内容：Farm Bureau，主题涉及农业。",
    "summary_kind": "machine",
-   "score": 7.375,
+   "score": 7.373,
    "related": [],
    "also_reported": 0
   },
@@ -895,7 +905,7 @@
    ],
    "summary_zh": "HF 今日论文，方向涉及视频、智能体。摘要见原文。",
    "summary_kind": "machine",
-   "score": 7.3309999999999995,
+   "score": 7.33,
    "related": [
     {
      "source": "arXiv",
@@ -923,7 +933,7 @@
    "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
    "summary_zh": "DeepMind发布研究：AlphaFold Kinome，主题涉及生物。",
    "summary_kind": "machine",
-   "score": 7.248,
+   "score": 7.247,
    "related": [],
    "also_reported": 0
   },
@@ -945,7 +955,7 @@
    "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
    "summary_zh": "OpenAI发布新内容：Australian，主题涉及安全。",
    "summary_kind": "machine",
-   "score": 7.132,
+   "score": 7.131,
    "related": [],
    "also_reported": 0
   },
@@ -971,7 +981,7 @@
    "discuss_url": "https://news.ycombinator.com/item?id=50841671",
    "summary_zh": "Hacker News 热帖，124 分、87 条讨论，主题是行业动态。",
    "summary_kind": "machine",
-   "score": 7.048,
+   "score": 7.046,
    "related": [],
    "also_reported": 0
   },
@@ -1004,7 +1014,7 @@
    ],
    "summary_zh": "HF 今日论文，方向涉及视觉、量化。摘要见原文。",
    "summary_kind": "machine",
-   "score": 6.961,
+   "score": 6.96,
    "related": [],
    "also_reported": 0
   },
@@ -1026,7 +1036,7 @@
    "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
    "summary_zh": "OpenAI发布研究，主题涉及生物、科研。",
    "summary_kind": "machine",
-   "score": 6.921,
+   "score": 6.92,
    "related": [],
    "also_reported": 0
   },
@@ -1057,7 +1067,7 @@
    ],
    "summary_zh": "HF 今日论文，方向涉及三维。摘要见原文。",
    "summary_kind": "machine",
-   "score": 6.85,
+   "score": 6.849,
    "related": [],
    "also_reported": 0
   },
@@ -1081,7 +1091,7 @@
    "excerpt": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive.",
    "summary_zh": "HF 今日论文，方向涉及图像。摘要见原文。",
    "summary_kind": "machine",
-   "score": 6.813,
+   "score": 6.812,
    "related": [],
    "also_reported": 0
   },
@@ -1112,7 +1122,7 @@
    ],
    "summary_zh": "HF 今日论文，方向涉及图像。摘要见原文。",
    "summary_kind": "machine",
-   "score": 6.753,
+   "score": 6.752,
    "related": [],
    "also_reported": 0
   },
@@ -1160,7 +1170,7 @@
    "excerpt": "A Blog post by NVIDIA on Hugging Face",
    "summary_zh": "Hugging Face发布新内容：The Open Data，主题涉及芯片、模型。",
    "summary_kind": "machine",
-   "score": 6.079,
+   "score": 6.077,
    "related": [],
    "also_reported": 0
   },
@@ -1182,7 +1192,7 @@
    "excerpt": "A Blog post by Ai2 on Hugging Face",
    "summary_zh": "Hugging Face发布新内容：Olmo，主题涉及芯片。",
    "summary_kind": "machine",
-   "score": 5.854,
+   "score": 5.852,
    "related": [],
    "also_reported": 0
   },
@@ -1253,7 +1263,7 @@
    "excerpt": "A Blog post by QVAC on Hugging Face",
    "summary_zh": "Hugging Face发布新内容：QVAC TranscribePsy2，主题涉及语音、芯片。",
    "summary_kind": "machine",
-   "score": 5.589,
+   "score": 5.588,
    "related": [],
    "also_reported": 0
   },
@@ -1343,7 +1353,7 @@
    "excerpt": "Private AI coding for your terminal |",
    "summary_zh": "Product Hunt 今日新品「Lumo Code」：Private AI coding for your terminal",
    "summary_kind": "machine",
-   "score": 5.203,
+   "score": 5.201,
    "related": [],
    "also_reported": 0
   },
@@ -1479,7 +1489,7 @@
    "excerpt": "Proactive AI agent for work |",
    "summary_zh": "Product Hunt 今日新品「Claude Duet」：Proactive AI agent for work",
    "summary_kind": "machine",
-   "score": 4.836,
+   "score": 4.835,
    "related": [],
    "also_reported": 0
   },
@@ -1501,7 +1511,7 @@
    "excerpt": "Vibe coding for kids: make games & teach AI, 5-12 year olds |",
    "summary_zh": "Product Hunt 今日新品「Vibe Kids」：Vibe coding for kids: make games & teach AI, 5-12 year olds",
    "summary_kind": "machine",
-   "score": 4.61,
+   "score": 4.609,
    "related": [],
    "also_reported": 0
   },
@@ -1525,7 +1535,7 @@
    "excerpt": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning.",
    "summary_zh": "arXiv 新论文，方向涉及模型、Agent。摘要见原文。",
    "summary_kind": "machine",
-   "score": 4.548,
+   "score": 4.547,
    "related": [],
    "also_reported": 0
   },
@@ -1547,7 +1557,7 @@
    "excerpt": "Agentic Analytics and Lifecycle Email for SaaS |",
    "summary_zh": "Product Hunt 今日新品「Behavly」：Agentic Analytics and Lifecycle Email for SaaS",
    "summary_kind": "machine",
-   "score": 4.492,
+   "score": 4.491,
    "related": [],
    "also_reported": 0
   },
@@ -1570,7 +1580,7 @@
    "excerpt": "Fine-tune a 1B LLM on your machine. No cloud GPU. |",
    "summary_zh": "Product Hunt 今日新品「frugl」：Fine-tune a 1B LLM on your machine. No cloud GPU.",
    "summary_kind": "machine",
-   "score": 4.38,
+   "score": 4.379,
    "related": [],
    "also_reported": 0
   }
