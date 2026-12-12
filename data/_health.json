@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-12T01:17:22+08:00",
+ "generated_at": "2026-12-12T21:54:49+08:00",
  "sources": [
   {
    "id": "openai",
    "name": "OpenAI",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "seconds": 0.1
   },
   {
    "id": "googleai",
    "name": "Google AI",
    "ok": true,
-   "count": 5,
-   "seconds": 0.7
+   "count": 4,
+   "seconds": 0.3
   },
   {
    "id": "deepmind",
@@ -26,36 +26,36 @@
    "id": "metaai",
    "name": "Meta Engineering",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "seconds": 0.1
   },
   {
    "id": "hfblog",
    "name": "Hugging Face",
    "ok": true,
-   "count": 6,
-   "seconds": 0.3
+   "count": 4,
+   "seconds": 0.2
   },
   {
    "id": "qbitai",
    "name": "量子位",
    "ok": true,
-   "count": 8,
-   "seconds": 4.7
+   "count": 10,
+   "seconds": 5.8
   },
   {
    "id": "ithome",
    "name": "IT之家",
    "ok": true,
    "count": 8,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "id": "hn",
    "name": "Hacker News",
    "ok": true,
    "count": 12,
-   "seconds": 1.3
+   "seconds": 0.6
   },
   {
    "id": "ph",
@@ -67,9 +67,10 @@
   {
    "id": "arxiv",
    "name": "arXiv",
-   "ok": true,
-   "count": 8,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Unknown Error",
+   "seconds": 49.4
   },
   {
    "id": "hfpaper",
@@ -83,7 +84,7 @@
    "name": "GitHub",
    "ok": true,
    "count": 10,
-   "seconds": 1.2
+   "seconds": 0.9
   }
  ]
 }
