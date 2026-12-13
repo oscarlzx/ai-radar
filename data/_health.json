@@ -1,68 +1,68 @@
 {
- "generated_at": "2026-12-12T21:54:49+08:00",
+ "generated_at": "2026-12-13T19:58:22+08:00",
  "sources": [
   {
    "id": "openai",
    "name": "OpenAI",
    "ok": true,
-   "count": 4,
+   "count": 1,
    "seconds": 0.1
   },
   {
    "id": "googleai",
    "name": "Google AI",
    "ok": true,
-   "count": 4,
-   "seconds": 0.3
+   "count": 0,
+   "seconds": 0.1
   },
   {
    "id": "deepmind",
    "name": "DeepMind",
    "ok": true,
-   "count": 3,
-   "seconds": 0.4
+   "count": 1,
+   "seconds": 0.1
   },
   {
    "id": "metaai",
    "name": "Meta Engineering",
    "ok": true,
    "count": 0,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "hfblog",
    "name": "Hugging Face",
    "ok": true,
-   "count": 4,
-   "seconds": 0.2
+   "count": 0,
+   "seconds": 0.1
   },
   {
    "id": "qbitai",
    "name": "量子位",
    "ok": true,
-   "count": 10,
-   "seconds": 5.8
+   "count": 6,
+   "seconds": 5.4
   },
   {
    "id": "ithome",
    "name": "IT之家",
    "ok": true,
    "count": 8,
-   "seconds": 0.3
+   "seconds": 0.7
   },
   {
    "id": "hn",
    "name": "Hacker News",
    "ok": true,
-   "count": 12,
-   "seconds": 0.6
+   "count": 6,
+   "seconds": 0.8
   },
   {
    "id": "ph",
    "name": "Product Hunt",
    "ok": true,
    "count": 8,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "id": "arxiv",
@@ -70,7 +70,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 429: Unknown Error",
-   "seconds": 49.4
+   "seconds": 70.3
   },
   {
    "id": "hfpaper",
@@ -84,7 +84,7 @@
    "name": "GitHub",
    "ok": true,
    "count": 10,
-   "seconds": 0.9
+   "seconds": 1.0
   }
  ]
 }
