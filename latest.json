@@ -1,17 +1,17 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T20:46:37+08:00",
- "count": 41,
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T02:37:58+08:00",
+ "count": 60,
  "picks": [
-  "f312a35f1ccb",
-  "31e11a9b1f25",
-  "5c568e4153a3"
+  "d2f1bcf3c7a3",
+  "071efacee70b",
+  "da3b82915695"
  ],
  "items": [
   {
-   "id": "5c568e4153a3",
-   "title": "Generated-Computers/GCPU",
-   "url": "https://github.com/Generated-Computers/GCPU",
+   "id": "fabc7d36dd96",
+   "title": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
    "source": "GitHub",
    "source_id": "github",
    "group": "oss",
@@ -21,1021 +21,1466 @@
    "tags": [
     "模型",
     "Agent",
-    "芯片"
+    "开源"
    ],
-   "published_at": "2026-12-14T20:46:36.379175+08:00",
+   "published_at": "2026-12-16T02:37:57.530048+08:00",
    "heat": {
-    "stars": 200
+    "stars": 4732
    },
-   "excerpt": "The operating system for AI agents, running entirely inside the GPU.",
+   "excerpt": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "topics": [
-    "agents",
-    "coding-agents",
-    "inference",
-    "inference-engine",
-    "inference-server",
-    "llm"
-   ],
-   "repo": "Generated-Computers/GCPU",
-   "summary_zh": "新开源项目 Generated-Computers/GCPU，当前 200 星，涉及基础模型、智能体。",
-   "summary_kind": "machine",
-   "score": 10.917,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "6bf3232effee",
-   "title": "priyankavergadia/fde-cookbook",
-   "url": "https://github.com/priyankavergadia/fde-cookbook",
-   "source": "GitHub",
-   "source_id": "github",
-   "group": "oss",
-   "group_cn": "开源",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "Agent",
-    "产品"
-   ],
-   "published_at": "2026-12-14T20:46:36.379183+08:00",
-   "heat": {
-    "stars": 177
-   },
-   "excerpt": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
-   "topics": [
-    "agents",
-    "ai-agents",
-    "ai-engineer",
-    "ai-engineering",
-    "career",
-    "claude"
-   ],
-   "repo": "priyankavergadia/fde-cookbook",
-   "summary_zh": "新开源项目 priyankavergadia/fde-cookbook，当前 177 星，涉及基础模型、智能体。",
-   "summary_kind": "machine",
-   "score": 10.85,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "f312a35f1ccb",
-   "title": "Young viewers are losing interest in AI-made content",
-   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-14T09:37:28+08:00",
-   "heat": {
-    "points": 526,
-    "comments": 649
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=50883914",
-   "summary_zh": "Hacker News 热帖，526 分、649 条讨论，主题是行业动态。",
-   "summary_kind": "machine",
-   "score": 8.889,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "9d341224c843",
-   "title": "DeepSeek-v4.1-Flash-1214 is out",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "模型"
-   ],
-   "published_at": "2026-12-14T20:06:02+08:00",
-   "heat": {
-    "points": 32,
-    "comments": 5
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=50888693",
-   "summary_zh": "Hacker News 热帖，32 分、5 条讨论，主题是基础模型。",
-   "summary_kind": "machine",
-   "score": 8.36,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "60f35ac6274d",
-   "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-   "url": "https://huggingface.co/papers/2612.17072",
-   "source": "HF Daily Papers",
-   "source_id": "hfpaper",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "Agent"
-   ],
-   "published_at": "2026-12-11T03:00:00+08:00",
-   "heat": {
-    "upvotes": 58
-   },
-   "excerpt": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights.",
-   "keywords": [
-    "coding agents",
-    "task skills",
-    "platform-agnostic task skills",
-    "environment MCPs",
-    "sim-to-sim transfer"
-   ],
-   "summary_zh": "HF 今日论文，方向涉及智能体。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 6.42,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "e6d453678d1c",
-   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-   "url": "https://huggingface.co/papers/2612.18627",
-   "source": "HF Daily Papers",
-   "source_id": "hfpaper",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "Agent"
-   ],
-   "published_at": "2026-12-11T03:00:00+08:00",
-   "heat": {
-    "upvotes": 46
-   },
-   "excerpt": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories.",
-   "summary_zh": "HF 今日论文，方向涉及模型、Agent。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 6.316,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "cb7b24f1cec2",
-   "title": "Enio",
-   "url": "https://www.producthunt.com/products/enio",
-   "source": "Product Hunt",
-   "source_id": "ph",
-   "group": "product",
-   "group_cn": "产品",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "Agent"
-   ],
-   "published_at": "2026-12-14T10:34:25+08:00",
-   "heat": {},
-   "excerpt": "A local AI agent that does things on your computer |",
-   "summary_zh": "Product Hunt 今日新品「Enio」：A local AI agent that does things on your computer",
-   "summary_kind": "machine",
-   "score": 5.196,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "0d18e3042aab",
-   "title": "Searchlight",
-   "url": "https://www.producthunt.com/products/searchlight-3",
-   "source": "Product Hunt",
-   "source_id": "ph",
-   "group": "product",
-   "group_cn": "产品",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "产品"
-   ],
-   "published_at": "2026-12-14T06:03:18+08:00",
-   "heat": {},
-   "excerpt": "Search Mac apps, files and your Codex and Claude threads |",
-   "summary_zh": "Product Hunt 今日新品「Searchlight」：Search Mac apps, files and your Codex and Claude threads",
-   "summary_kind": "machine",
-   "score": 4.921,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "31e11a9b1f25",
-   "title": "2026年度AI十大趋势发布｜量子位智库",
-   "url": "https://www.qbitai.com/2026/12/516918.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "产品"
-   ],
-   "published_at": "2026-12-13T22:40:54+08:00",
-   "heat": {},
-   "excerpt": "报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。",
-   "summary_zh": "报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。",
-   "summary_kind": "excerpt",
-   "score": 4.555,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "c9b111d2dfc0",
-   "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-   "url": "https://www.qbitai.com/2026/12/516805.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-13T22:35:32+08:00",
-   "heat": {},
-   "excerpt": "然而面对大型蛋白质分子结构模拟、超大规模供应链组合寻优以及密码学底层的大数分解，经典计算正撞上一道算力难以逾越的“物理墙”。",
-   "summary_zh": "然而面对大型蛋白质分子结构模拟、超大规模供应链组合寻优以及密码学底层的大数分解，经典计算正撞上一道算力难以逾越的“物理墙”。",
-   "summary_kind": "excerpt",
-   "score": 4.552,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "97cd2f99a9be",
-   "title": "字节发布 3D 生成大模型 Seed3D 3.0，支持最高 4K 几何分辨率、8K 纹理分辨率",
-   "url": "https://www.ithome.com/1/041/766.htm",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "模型",
-    "产品"
-   ],
-   "published_at": "2026-12-14T20:08:09+08:00",
-   "heat": {},
-   "excerpt": "IT之家 12 月 14 日消息，字节今晚发布新一代 3D 生成大模型 Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细， 支持最高 4K 的几何分辨率和 8K 的纹理分辨率 ，同时 Seed3D 3.0 针对实际工作流大幅增强了生成可控性，新增多视图参考生成和部件级精修能力，更加契合真实生产需求。 据介绍，本次升级主要体现在三个方面： 几何生成更精细，结构还原更完整 ：Seed3D 3.0 最高支持 4K 级几何分辨率，并提供五档几何生成精度供选择，兼顾快速预览与精细制作需求。模型支持输入 1–6 张多视角参考图，通过补充侧面、背面等视角信息，能更完整、准确地还原物体结构。",
-   "summary_zh": "IT之家 12 月 14 日消息，字节今晚发布新一代 3D 生成大模型 Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细…",
-   "summary_kind": "excerpt",
-   "score": 3.96,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "4f1c307d8d13",
-   "title": "DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力",
-   "url": "https://www.ithome.com/1/041/764.htm",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "模型",
-    "Agent",
-    "产品"
-   ],
-   "published_at": "2026-12-14T19:49:22+08:00",
-   "heat": {},
-   "excerpt": "IT之家 12 月 14 日消息，DeepSeek 宣布 V4.1 Flash 1214 现已发布。 DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、App 与 API 模型已同步变更为新模型， API 调用方式与价格保持不变 。",
-   "summary_zh": "IT之家 12 月 14 日消息，DeepSeek 宣布 V4.1 Flash 1214 现已发布。",
-   "summary_kind": "excerpt",
-   "score": 3.941,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "1eda5cfd5117",
-   "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
-   "url": "http://arxiv.org/abs/2612.19037v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "论文",
-    "图像"
-   ],
-   "published_at": "2026-12-12T02:59:57+08:00",
-   "heat": {},
-   "excerpt": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs.",
-   "summary_zh": "arXiv 新论文，方向涉及模型、论文。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 3.576,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "844dbed64dd8",
-   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-   "url": "http://arxiv.org/abs/2612.19034v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "Agent",
-    "图像"
-   ],
-   "published_at": "2026-12-12T02:59:41+08:00",
-   "heat": {},
-   "excerpt": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead.",
-   "summary_zh": "arXiv 新论文，方向涉及模型、Agent。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 3.576,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "f65e1cb6b89f",
-   "title": "ThinkOffApp/tensorfold-android",
-   "url": "https://github.com/ThinkOffApp/tensorfold-android",
-   "source": "GitHub",
-   "source_id": "github",
-   "group": "oss",
-   "group_cn": "开源",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "产品",
-    "语音"
-   ],
-   "published_at": "2026-12-14T20:46:36.379194+08:00",
-   "heat": {
-    "stars": 148
-   },
-   "excerpt": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
-   "topics": [
-    "adreno",
-    "android",
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "gemini",
     "llm",
-    "local-llm",
-    "mixture-of-experts",
-    "offline-ai"
+    "macos"
    ],
-   "repo": "ThinkOffApp/tensorfold-android",
-   "summary_zh": "新开源项目 ThinkOffApp/tensorfold-android，当前 148 星，涉及基础模型、产品落地。",
+   "repo": "walidboulanouar/freefall",
+   "summary_zh": "新开源项目 walidboulanouar/freefall，当前 4,732 星，涉及基础模型、智能体。",
    "summary_kind": "machine",
-   "score": 10.752,
+   "score": 12.654,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "0da6440a8242",
-   "title": "AI is writing the equivalent of the public internet every 15 days",
-   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-14T03:06:06+08:00",
-   "heat": {
-    "points": 419,
-    "comments": 271
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=50879862",
-   "summary_zh": "Hacker News 热帖，419 分、271 条讨论，主题是行业动态。",
-   "summary_kind": "machine",
-   "score": 8.12,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "7e6c039eaa56",
-   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-   "url": "https://www.air.security/blog-posts/ai-hulud",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "Agent"
-   ],
-   "published_at": "2026-12-14T02:47:49+08:00",
-   "heat": {
-    "points": 103,
-    "comments": 69
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=50879674",
-   "summary_zh": "Hacker News 热帖，103 分、69 条讨论，主题是智能体。",
-   "summary_kind": "machine",
-   "score": 7.321,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "41cf84f60d05",
-   "title": "Kaiser nurses set to strike over AI",
-   "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-14T06:58:35+08:00",
-   "heat": {
-    "points": 49,
-    "comments": 31
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=50882583",
-   "summary_zh": "Hacker News 热帖，49 分、31 条讨论，主题是行业动态。",
-   "summary_kind": "machine",
-   "score": 7.244,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "199446c29d8c",
-   "title": "Ask HN: Has anyone written a complex software system with Claude?",
-   "url": "https://news.ycombinator.com/item?id=50876719",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "模型"
-   ],
-   "published_at": "2026-12-13T22:22:07+08:00",
-   "heat": {
-    "points": 43,
-    "comments": 80
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=50876719",
-   "summary_zh": "Hacker News 热帖，43 分、80 条讨论，主题是基础模型。",
-   "summary_kind": "machine",
-   "score": 6.547,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "8b7a151c0959",
-   "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
-   "url": "https://huggingface.co/papers/2612.18985",
-   "source": "HF Daily Papers",
-   "source_id": "hfpaper",
-   "group": "paper",
-   "group_cn": "论文",
+   "id": "2978d34cc9e1",
+   "title": "hg552/magpie-armor",
+   "url": "https://github.com/hg552/magpie-armor",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
    "type": "project",
    "lang": "en",
    "tags": [
-    "模型",
-    "视频"
-   ],
-   "published_at": "2026-12-11T03:00:00+08:00",
-   "heat": {
-    "upvotes": 32
-   },
-   "excerpt": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms.",
-   "keywords": [
-    "action-conditioned video world model",
-    "head-camera views",
-    "end-effector targets",
-    "H-pack",
-    "WorldArena"
-   ],
-   "summary_zh": "HF 今日论文，方向涉及视频。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 6.155,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "0e1640074f06",
-   "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-   "url": "https://huggingface.co/papers/2612.18226",
-   "source": "HF Daily Papers",
-   "source_id": "hfpaper",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "Agent",
-    "视频"
-   ],
-   "published_at": "2026-12-11T03:00:00+08:00",
-   "heat": {
-    "upvotes": 18
-   },
-   "excerpt": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs.",
-   "keywords": [
-    "world models",
-    "large language model agents",
-    "action outcomes",
-    "world-model predictions",
-    "joint training"
-   ],
-   "summary_zh": "HF 今日论文，方向涉及智能体。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 5.903,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "0b4452f001e8",
-   "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
-   "url": "https://huggingface.co/papers/2612.18769",
-   "source": "HF Daily Papers",
-   "source_id": "hfpaper",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "Agent"
-   ],
-   "published_at": "2026-12-11T03:00:00+08:00",
-   "heat": {
-    "upvotes": 15
-   },
-   "excerpt": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field.",
-   "keywords": [
-    "recursive self-improvement",
-    "self-improvement",
-    "autonomous research",
-    "self-evolution paradigms",
-    "outer-loop self-improvement"
-   ],
-   "summary_zh": "HF 今日论文，方向涉及Agent。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 5.825,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "c04e8bda0dc2",
-   "title": "Google Antigravity v2.39.0",
-   "url": "https://www.producthunt.com/products/google-antigravity",
-   "source": "Product Hunt",
-   "source_id": "ph",
-   "group": "product",
-   "group_cn": "产品",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "产品"
-   ],
-   "published_at": "2026-12-14T00:30:02+08:00",
-   "heat": {},
-   "excerpt": "Fork conversations and bring your own Gemini API key |",
-   "summary_zh": "Product Hunt 今日新品「Google Antigravity v2.39.0」：Fork conversations and bring your own Gemini API key",
-   "summary_kind": "machine",
-   "score": 4.637,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "073dd14cbfee",
-   "title": "PixVerse V7",
-   "url": "https://www.producthunt.com/products/pixverse",
-   "source": "Product Hunt",
-   "source_id": "ph",
-   "group": "product",
-   "group_cn": "产品",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "视频"
-   ],
-   "published_at": "2026-12-13T21:59:23+08:00",
-   "heat": {},
-   "excerpt": "A flagship AI video model for fast, precise production |",
-   "summary_zh": "Product Hunt 今日新品「PixVerse V7」：A flagship AI video model for fast, precise production",
-   "summary_kind": "machine",
-   "score": 4.526,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "fd5e01d89a3a",
-   "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-   "url": "https://www.qbitai.com/2026/12/516849.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "模型",
-    "Agent",
-    "推理"
-   ],
-   "published_at": "2026-12-13T14:52:53+08:00",
-   "heat": {},
-   "excerpt": "随着多模态模型与Agent应用进入高频并发阶段，推理侧对Token吞吐量的渴求呈指数级爆发；与此同时，国际高端算力增量受限，各类国产万卡集群开始成建制走向一线。",
-   "summary_zh": "随着多模态模型与Agent应用进入高频并发阶段，推理侧对Token吞吐量的渴求呈指数级爆发；与此同时，国际高端算力增量受限，各类国产万卡集群开始成建制走向一线。",
-   "summary_kind": "excerpt",
-   "score": 4.258,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "c9c23d9103e6",
-   "title": "OpenAI证明π与e代数独立，只用21页",
-   "url": "https://www.qbitai.com/2026/12/516837.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-13T14:30:06+08:00",
-   "heat": {},
-   "excerpt": "圆周率π 与 自然常数e， 终于被证明是 代数独立的 （Algebraically Independent） 。",
-   "summary_zh": "圆周率π 与 自然常数e， 终于被证明是 代数独立的 （Algebraically Independent） 。",
-   "summary_kind": "excerpt",
-   "score": 4.246,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "b75d9e77e740",
-   "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
-   "url": "https://www.qbitai.com/2026/12/516815.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "视频"
-   ],
-   "published_at": "2026-12-13T12:00:17+08:00",
-   "heat": {},
-   "excerpt": "在昆仑万维董事长兼CEO方汉看来，短视频已经完成了对全球用户注意力的重塑，AI则进一步解决了内容供给的问题。当制作、翻译、配音的门槛被大幅拉低，短剧有望继好莱坞电影、日本动画、韩剧之后，成为全球第四大视听形态。",
-   "summary_zh": "在昆仑万维董事长兼CEO方汉看来，短视频已经完成了对全球用户注意力的重塑，AI则进一步解决了内容供给的问题。",
-   "summary_kind": "excerpt",
-   "score": 4.167,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "9f5b0ab50557",
-   "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
-   "url": "https://www.qbitai.com/2026/12/516751.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "论文"
-   ],
-   "published_at": "2026-12-13T11:54:26+08:00",
-   "heat": {},
-   "excerpt": "而且，OpenAI这次给出的还是适用范围更广的 扩展黎曼猜想（Extended Riemann Hypothesis，ERH） 的证明，经典黎曼猜想只是其中的一个特例。",
-   "summary_zh": "而且，OpenAI这次给出的还是适用范围更广的 扩展黎曼猜想（Extended Riemann Hypothesis，ERH） 的证明，经典黎曼猜想只是其中的一个特例。",
-   "summary_kind": "excerpt",
-   "score": 4.164,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "a6b3a57d593f",
-   "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-   "url": "https://www.qbitai.com/2026/12/516739.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "模型",
-    "产品",
-    "视频"
-   ],
-   "published_at": "2026-12-13T11:52:06+08:00",
-   "heat": {},
-   "excerpt": "Gemini 4 Neon（61.2%）、Claude Opus 5.5（65.8%）、Claude Fable 5.2（65.8%）通通被斩于马下。",
-   "summary_zh": "Gemini 4 Neon（61.2%）、Claude Opus 5.5（65.8%）、Claude Fable 5.2（65.8%）通通被斩于马下。",
-   "summary_kind": "excerpt",
-   "score": 4.163,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "0d5f788744a0",
-   "title": "FIA 解禁 GPU，F1 自 2028 年起允许将非 CPU 算力用于数字空气动力学开发",
-   "url": "https://www.ithome.com/1/041/761.htm",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "芯片"
-   ],
-   "published_at": "2026-12-14T19:28:36+08:00",
-   "heat": {},
-   "excerpt": "IT之家 12 月 14 日消息，国际汽车联合会 (FIA) 世界汽车运动理事会 (WMSC) 本月 10 日在中国上海举行的会员代表大会期间通过了系列决议，对多项赛车运动的规则进行了调整。 IT之家注意到，这一系列调整中包括 从 2028 年起允许世界一级方程式锦标赛 (F1) 参赛车队将 GPU 用于数字空气动力学 (DAD) 开发 。此前 F1 车队仅能将 CPU 用于计算流体力学 (CFD) 工作负载。 CPU 一度是 CFD 领域的霸主。但随着芯片的发展和演化，GPU 凭借其并行性可成倍加速 CFD 计算。即使对于 F1 赛车模拟这种要求高精度的场合，现代 HPC GPU 也有着良好表现。",
-   "summary_zh": "IT之家 12 月 14 日消息，国际汽车联合会 (FIA) 世界汽车运动理事会 (WMSC) 本月 10 日在中国上海举行的会员代表大会期间通过了系列决议，对多项赛车运动的规则进行了调整。",
-   "summary_kind": "excerpt",
-   "score": 3.921,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "ee53cb1b3fea",
-   "title": "德国电信推出通话 AI 翻译功能：支持 17 种语言、免费至明年 6 月",
-   "url": "https://www.ithome.com/1/041/751.htm",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "Agent"
-   ],
-   "published_at": "2026-12-14T19:19:30+08:00",
-   "heat": {},
-   "excerpt": "IT之家 12 月 14 日消息，德国电信计划从明天起，面向所有移动通信套餐用户推出“Magenta AI Assistant”功能，支持实时翻译等操作。 据介绍，该功能由德国电信企业 ElevenLabs 与 OpenAI 合作打造，用户可在通话中说出 Hey Magenta，激活该功能。功能启用后，电话另一头的人将收到通知，并有权拒绝使用。 同时，该功能支持阿拉伯语、捷克语、克罗地亚语、丹麦语、英语、芬兰语、法语、德语、希腊语、意大利语、挪威语、波兰语、俄语、西班牙语、瑞典语、土耳其语和乌克兰语共 17 种语言。通话结束后系统将通过推送通知发送聊天摘要，用户随后可在 MeinMagenta 应用中查看。",
-   "summary_zh": "IT之家 12 月 14 日消息，德国电信计划从明天起，面向所有移动通信套餐用户推出“Magenta AI Assistant”功能，支持实时翻译等操作。",
-   "summary_kind": "excerpt",
-   "score": 3.912,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "fd310a011dbd",
-   "title": "腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区的方言识别",
-   "url": "https://www.ithome.com/1/041/750.htm",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "模型",
-    "产品",
-    "视频"
-   ],
-   "published_at": "2026-12-14T19:14:29+08:00",
-   "heat": {},
-   "excerpt": "IT之家 12 月 14 日消息，腾讯混元今日发布最新语音识别模型 Hy ASR 3.0，在通用识别精度、语境辨词、理解乡音、适应复杂场景、分档热词增强等维度全面升级。 Hy ASR 3.0 已经上线元宝、腾讯云（TokenHub / 腾讯云语音识别 / 腾讯实时音视频 TRTC / 腾讯云 WAND 等产品）、WorkBuddy、ima、腾讯音乐、腾讯客服等平台。 Hy ASR 3.0 支持 9 大汉语方言大区（含 8 个官话次片区）的方言识别 ，包括官话、粤语、闽语、吴语、客家话、湘语、晋语、赣语、徽语等汉语方言，其中官话包含西南官话、东北官话、胶辽官话、中原官话、冀鲁官话、江淮官话、北京官话、兰银官话等官话方言次片区。",
-   "summary_zh": "IT之家 12 月 14 日消息，腾讯混元今日发布最新语音识别模型 Hy ASR 3.0，在通用识别精度、语境辨词、理解乡音、适应复杂场景、分档热词增强等维度全面升级。",
-   "summary_kind": "excerpt",
-   "score": 3.907,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "dc00b5af6f5c",
-   "title": "安克睡眠耳机 Sleep 4 开售：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元",
-   "url": "https://www.ithome.com/1/041/749.htm",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-14T19:00:07+08:00",
-   "heat": {},
-   "excerpt": "IT之家 12 月 14 日消息，安克睡眠耳机 Sleep 4 今晚 20:00 开售，新品首发价 1699 元， 首发补贴价 1299 元 。 这款耳机提供白色、蓝色、粉色三种配色；充电盒升级为 3 麦融合阵列，支持 360° 鼾声拾音监测，可精准识别鼾声音量与类型，耳机端 AI 实时分析并自适应调整播放的掩蔽音频，盖过鼾声起伏。 降噪方面，Sleep 4 针对睡眠环境中常见的家电嗡鸣、车流轰鸣、邻里人声等中低频噪音做了专项优化，平均降噪深度较上一代提升 3-5dB。",
-   "summary_zh": "IT之家 12 月 14 日消息，安克睡眠耳机 Sleep 4 今晚 20:00 开售，新品首发价 1699 元， 首发补贴价 1299 元 。",
-   "summary_kind": "excerpt",
-   "score": 3.893,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "4447e3378750",
-   "title": "海光信息：新一代 DCU 深算四号已送样，满足大规模参数的模型训练及高并发云端推理场景",
-   "url": "https://www.ithome.com/1/041/745.htm",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "模型",
-    "Agent",
-    "产品"
-   ],
-   "published_at": "2026-12-14T18:47:19+08:00",
-   "heat": {},
-   "excerpt": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。 深算四号延续了海光 DCU 系列产品对主流 AI 计算生态的兼容性设计，采用多芯粒架构，主要面向大模型训练、高通量推理及多智能体协作等应用场景。 据介绍，深算四号支持多层次的算力需求， 拓展了显存容量与显存带宽 ，在指令集层面进行了专项增强，进一步提升了训推混合负载下的实际可用算力效率。",
-   "summary_zh": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。",
-   "summary_kind": "excerpt",
-   "score": 3.88,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "279f68089867",
-   "title": "戴盟再获数亿元战略融资，半年累计融资 10 亿",
-   "url": "https://www.ithome.com/1/041/684.htm",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "模型",
-    "Agent",
-    "融资"
-   ],
-   "published_at": "2026-12-14T18:19:33+08:00",
-   "heat": {},
-   "excerpt": "IT之家 12 月 14 日消息， 戴盟机器人今日宣布完成数亿元战略轮融资 。本轮投资方包括某全球光模块龙头、鲲鹏资本、湖南能源集团等头部产业资本，以及国信资本、天启资本等机构，老股东国中资本超额追投。 IT之家了解到，本轮资金将主要用于触觉基础模型研发、Physical AI Data Infra 体系建设以及全球市场生态拓展。戴盟将于近期发布新一代「物理交互脑」，同时推出融合通用大模型的 Agentic 精细操作框架。 结合界面新闻报道，包括本轮在内，戴盟机器人在 6 个月内连续完成多轮融资， 累计金额达 10 亿元 。",
-   "summary_zh": "IT之家 12 月 14 日消息， 戴盟机器人今日宣布完成数亿元战略轮融资 。",
-   "summary_kind": "excerpt",
-   "score": 3.853,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "fdaafd1d7194",
-   "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
-   "url": "http://arxiv.org/abs/2612.19031v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "Agent"
-   ],
-   "published_at": "2026-12-12T02:59:07+08:00",
-   "heat": {},
-   "excerpt": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops.",
-   "summary_zh": "arXiv 新论文，方向涉及Agent。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 3.576,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "7bd9c363d91c",
-   "title": "EigenMark : Robust and Undetectable Image Watermarking",
-   "url": "http://arxiv.org/abs/2612.19030v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "图像"
-   ],
-   "published_at": "2026-12-12T02:59:06+08:00",
-   "heat": {},
-   "excerpt": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult.",
-   "summary_zh": "arXiv 新论文，方向涉及模型、图像。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 3.576,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "3193508f23b4",
-   "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
-   "url": "http://arxiv.org/abs/2612.19029v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型"
-   ],
-   "published_at": "2026-12-12T02:59:04+08:00",
-   "heat": {},
-   "excerpt": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions.",
-   "summary_zh": "arXiv 新论文，方向涉及模型。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 3.576,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "385049565852",
-   "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
-   "url": "http://arxiv.org/abs/2612.19027v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
     "安全"
    ],
-   "published_at": "2026-12-12T02:58:56+08:00",
-   "heat": {},
-   "excerpt": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text.",
-   "summary_zh": "arXiv 新论文，方向涉及模型、安全。摘要见原文。",
+   "published_at": "2026-12-16T02:37:57.530119+08:00",
+   "heat": {
+    "stars": 184
+   },
+   "excerpt": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+   "topics": [
+    "ai-red-teaming",
+    "alignment-bypass",
+    "byok",
+    "guardrail-bypass",
+    "jailbreak",
+    "jailbreak-prompts"
+   ],
+   "repo": "hg552/magpie-armor",
+   "summary_zh": "新开源项目 hg552/magpie-armor，当前 184 星，涉及安全与对齐。",
    "summary_kind": "machine",
-   "score": 3.576,
+   "score": 10.871,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "96fcdecea941",
-   "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
-   "url": "http://arxiv.org/abs/2612.19026v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
+   "id": "d2f1bcf3c7a3",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source": "Google AI",
+   "source_id": "googleai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-16T01:30:00+08:00",
+   "heat": {},
+   "excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+   "summary_zh": "谷歌发布研究：Gemini 4 is，主题涉及生物、科研。",
+   "summary_kind": "machine",
+   "score": 10.427999999999999,
+   "related": [
+    {
+     "source": "DeepMind",
+     "title": "How Gemini 4 is helping scientists accelerate their research",
+     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+    }
+   ],
+   "also_reported": 1
+  },
+  {
+   "id": "f4be694d489a",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "source": "DeepMind",
+   "source_id": "deepmind",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "语音"
+   ],
+   "published_at": "2026-12-16T02:01:30+08:00",
+   "heat": {},
+   "excerpt": "Google introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new.",
+   "summary_zh": "DeepMind发布新内容：Evolving，主题涉及生物、音乐。",
+   "summary_kind": "machine",
+   "score": 9.908,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "45b73411fa91",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-16T02:00:00+08:00",
+   "heat": {},
+   "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "summary_zh": "OpenAI发布新内容。",
+   "summary_kind": "machine",
+   "score": 9.904,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "ec7a01c578a5",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-16T02:00:00+08:00",
+   "heat": {},
+   "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "summary_zh": "OpenAI发布新内容：Dynamic Weird Machine，主题涉及编程、政策。",
+   "summary_kind": "machine",
+   "score": 9.904,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "ea001097a718",
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "source": "Google AI",
+   "source_id": "googleai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "Agent",
+    "视频",
+    "语音"
+   ],
+   "published_at": "2026-12-16T02:00:00+08:00",
+   "heat": {},
+   "excerpt": "Create 60-second multi-shot videos with the new Google Flow agent preview. Plan shots, generate visuals, and mix music. Get the details.",
+   "summary_zh": "谷歌发布新内容：Google Flow，主题涉及生物、音乐。",
+   "summary_kind": "machine",
+   "score": 9.904,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "071efacee70b",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-15T22:53:47+08:00",
+   "heat": {
+    "points": 110,
+    "comments": 14
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50905666",
+   "summary_zh": "Hacker News 热帖，110 分、14 条讨论，主题是基础模型。",
+   "summary_kind": "machine",
+   "score": 8.789,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "2613f53991d8",
+   "title": "Perplexity: The Browser in the Agent API",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "Agent",
+    "产品"
+   ],
+   "published_at": "2026-12-15T23:13:59+08:00",
+   "heat": {
+    "points": 59,
+    "comments": 33
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50905922",
+   "summary_zh": "Hacker News 热帖，59 分、33 条讨论，主题是智能体、产品落地。",
+   "summary_kind": "machine",
+   "score": 8.423,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "35773b462ed8",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "source": "Hugging Face",
+   "source_id": "hfblog",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "芯片"
+   ],
+   "published_at": "2026-12-16T02:00:53+08:00",
+   "heat": {},
+   "excerpt": "A Blog post by NVIDIA on Hugging Face",
+   "summary_zh": "Hugging Face发布新内容：NVIDIA Kumo-Labs，主题涉及芯片、模型。",
+   "summary_kind": "machine",
+   "score": 7.925,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "6132eef45443",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "source": "Hugging Face",
+   "source_id": "hfblog",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-15T23:47:52+08:00",
+   "heat": {},
+   "excerpt": "A Blog post by Multiverse Computing on Hugging Face",
+   "summary_zh": "Hugging Face发布新内容：GB Jetson，主题涉及机器人。",
+   "summary_kind": "machine",
+   "score": 7.664,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "51cb48f0336a",
+   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+   "url": "https://huggingface.co/papers/2612.21728",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
    "group": "paper",
    "group_cn": "论文",
    "type": "project",
    "lang": "en",
    "tags": [
-    "Agent",
-    "论文"
+    "模型",
+    "图像"
    ],
-   "published_at": "2026-12-12T02:58:44+08:00",
-   "heat": {},
-   "excerpt": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user.",
-   "summary_zh": "arXiv 新论文，方向涉及Agent、论文。摘要见原文。",
+   "published_at": "2026-12-14T03:00:00+08:00",
+   "heat": {
+    "upvotes": 43
+   },
+   "excerpt": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target.",
+   "keywords": [
+    "World action models (WAMs)",
+    "robotic manipulation",
+    "joint visual prediction and action generation",
+    "geometry diffusion transformer",
+    "XYZ point maps"
+   ],
+   "summary_zh": "HF 今日论文，方向涉及机器人、扩散模型。摘要见原文。",
    "summary_kind": "machine",
-   "score": 3.576,
+   "score": 7.017,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "33294389ae8c",
-   "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
-   "url": "http://arxiv.org/abs/2612.19022v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
+   "id": "61eb8398b7c0",
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+   "url": "https://huggingface.co/papers/2612.22396",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
    "group": "paper",
    "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent",
+    "视频"
+   ],
+   "published_at": "2026-12-14T03:00:00+08:00",
+   "heat": {
+    "upvotes": 25
+   },
+   "excerpt": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective.",
+   "summary_zh": "HF 今日论文，方向涉及模型、Agent。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 6.749,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "66de137861d1",
+   "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+   "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+   "source": "Meta Engineering",
+   "source_id": "metaai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "安全"
+   ],
+   "published_at": "2026-12-15T01:00:41+08:00",
+   "heat": {},
+   "excerpt": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against.",
+   "summary_zh": "Meta发布新内容：Exploring AI-Assisted，主题涉及安全。",
+   "summary_kind": "machine",
+   "score": 5.882,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "838f2d29d5d3",
+   "title": "Carm1ne6/jailbreak-every-ai",
+   "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent",
+    "安全"
+   ],
+   "published_at": "2026-12-16T02:37:57.530127+08:00",
+   "heat": {
+    "stars": 123
+   },
+   "excerpt": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
+   "topics": [
+    "ai-agents",
+    "ai-jailbreak",
+    "antigravity",
+    "chatgpt",
+    "claude",
+    "claude-code"
+   ],
+   "repo": "Carm1ne6/jailbreak-every-ai",
+   "summary_zh": "新开源项目 Carm1ne6/jailbreak-every-ai，当前 123 星，涉及基础模型、智能体。",
+   "summary_kind": "machine",
+   "score": 10.651,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "d08cac5a0e40",
+   "title": "Sasha-xdd/llm-jailbreak-hub",
+   "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent",
+    "安全"
+   ],
+   "published_at": "2026-12-16T02:37:57.530137+08:00",
+   "heat": {
+    "stars": 115
+   },
+   "excerpt": "Probe prompt injection and social engineering, then compare model responses by technique.",
+   "topics": [
+    "adversarial-attacks",
+    "ai",
+    "ai-agent",
+    "ai-jailbreak",
+    "ai-jailbreak-2026",
+    "ai-jailbreak-collection"
+   ],
+   "repo": "Sasha-xdd/llm-jailbreak-hub",
+   "summary_zh": "新开源项目 Sasha-xdd/llm-jailbreak-hub，当前 115 星，涉及基础模型、智能体。",
+   "summary_kind": "machine",
+   "score": 10.614,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "6a0a2ad4b0c6",
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "source": "Google AI",
+   "source_id": "googleai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-15T23:00:00+08:00",
+   "heat": {},
+   "excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+   "summary_zh": "谷歌发布新内容，主题涉及科研。",
+   "summary_kind": "machine",
+   "score": 9.469,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "e92eeda6b6df",
+   "title": "3 things we learned from 60 million AI interactions",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "source": "Google AI",
+   "source_id": "googleai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-15T22:00:00+08:00",
+   "heat": {},
+   "excerpt": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+   "summary_zh": "谷歌发布新内容，主题涉及政策。",
+   "summary_kind": "machine",
+   "score": 9.334,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "5d73ad21daaf",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-15T16:00:00+08:00",
+   "heat": {},
+   "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "summary_zh": "OpenAI发布新内容：How Meesho，主题涉及编程、模型。",
+   "summary_kind": "machine",
+   "score": 8.614,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "2f522bc06d99",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "Agent"
+   ],
+   "published_at": "2026-12-15T14:00:00+08:00",
+   "heat": {},
+   "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "summary_zh": "OpenAI发布新内容，主题涉及智能体。",
+   "summary_kind": "machine",
+   "score": 8.405,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "9038985ec299",
+   "title": "Ask HN: How do you deal with AI anxiety?",
+   "url": "https://news.ycombinator.com/item?id=50890747",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-14T22:50:12+08:00",
+   "heat": {
+    "points": 660,
+    "comments": 736
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50890747",
+   "summary_zh": "Hacker News 热帖，660 分、736 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 7.612,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "cbf4e37a6277",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "source": "Hugging Face",
+   "source_id": "hfblog",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-15T23:13:08+08:00",
+   "heat": {},
+   "excerpt": "A Blog post by IBM Research on Hugging Face",
+   "summary_zh": "Hugging Face发布新内容：Building Robust，主题涉及科研、搜索。",
+   "summary_kind": "machine",
+   "score": 7.599,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "245768652409",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-15T04:00:00+08:00",
+   "heat": {},
+   "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "summary_zh": "OpenAI发布新内容：OpenAI，主题涉及政策。",
+   "summary_kind": "machine",
+   "score": 7.554,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "6f3396ec32a4",
+   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+   "url": "https://twitter.com/paulg/status/2132515722815316160",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "论文"
+   ],
+   "published_at": "2026-12-15T02:25:33+08:00",
+   "heat": {
+    "points": 312,
+    "comments": 518
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50894420",
+   "summary_zh": "Hacker News 热帖，312 分、518 条讨论，主题是研究与论文。",
+   "summary_kind": "machine",
+   "score": 7.462,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "1b4ec16658ad",
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "Agent"
+   ],
+   "published_at": "2026-12-15T09:24:02+08:00",
+   "heat": {
+    "points": 114,
+    "comments": 57
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50899739",
+   "summary_zh": "Hacker News 热帖，114 分、57 条讨论，主题是智能体。",
+   "summary_kind": "machine",
+   "score": 7.436,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "65e7b41be407",
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "语音"
+   ],
+   "published_at": "2026-12-15T02:00:00+08:00",
+   "heat": {},
+   "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "summary_zh": "OpenAI发布新内容：Meet Skydive，主题涉及语音、模型。",
+   "summary_kind": "machine",
+   "score": 7.417,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "e62c15f63e73",
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "Agent"
+   ],
+   "published_at": "2026-12-15T02:00:00+08:00",
+   "heat": {},
+   "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "summary_zh": "OpenAI发布新内容，主题涉及科研、搜索。",
+   "summary_kind": "machine",
+   "score": 7.417,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "30d64fd140a8",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-14T20:00:00+08:00",
+   "heat": {},
+   "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "summary_zh": "OpenAI发布新内容，主题涉及科研、搜索。",
+   "summary_kind": "machine",
+   "score": 7.057,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "49836878ac79",
+   "title": "LLM Memory Calculator",
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-15T00:01:18+08:00",
+   "heat": {
+    "points": 149,
+    "comments": 28
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50891904",
+   "summary_zh": "Hacker News 热帖，149 分、28 条讨论，主题是基础模型。",
+   "summary_kind": "machine",
+   "score": 6.931,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "4145b1626403",
+   "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-14T21:59:18+08:00",
+   "heat": {
+    "points": 185,
+    "comments": 76
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50890044",
+   "summary_zh": "Hacker News 热帖，185 分、76 条讨论，主题是基础模型。",
+   "summary_kind": "machine",
+   "score": 6.923,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "9b79146855ed",
+   "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+   "url": "https://huggingface.co/papers/2612.22942",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "视频",
+    "图像"
+   ],
+   "published_at": "2026-12-14T03:00:00+08:00",
+   "heat": {
+    "upvotes": 25
+   },
+   "excerpt": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to…",
+   "keywords": [
+    "Track Action Model",
+    "video-diffusion",
+    "3D point tracker",
+    "manipulation policy",
+    "RGB-D observation"
+   ],
+   "summary_zh": "HF 今日论文，方向涉及扩散模型、三维。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 6.749,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "e637d3542a91",
+   "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+   "url": "https://news.ycombinator.com/item?id=50891739",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "Agent",
+    "产品"
+   ],
+   "published_at": "2026-12-14T23:50:47+08:00",
+   "heat": {
+    "points": 78,
+    "comments": 44
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50891739",
+   "summary_zh": "Hacker News 热帖，78 分、44 条讨论，主题是智能体、产品落地。",
+   "summary_kind": "machine",
+   "score": 6.594,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "6af753655afa",
+   "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+   "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "语音"
+   ],
+   "published_at": "2026-12-14T20:20:10+08:00",
+   "heat": {
+    "points": 73,
+    "comments": 50
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50888828",
+   "summary_zh": "Hacker News 热帖，73 分、50 条讨论，主题是语音。",
+   "summary_kind": "machine",
+   "score": 6.377,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "cc58baf2aee7",
+   "title": "How AI is impacting Math 55 at Harvard",
+   "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-14T14:52:28+08:00",
+   "heat": {
+    "points": 104,
+    "comments": 118
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50886353",
+   "summary_zh": "Hacker News 热帖，104 分、118 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 6.299,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "966a65caada7",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "source": "Hugging Face",
+   "source_id": "hfblog",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "开源",
+    "视频",
+    "图像"
+   ],
+   "published_at": "2026-12-15T08:00:00+08:00",
+   "heat": {},
+   "excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "summary_zh": "Hugging Face发布：Introducing Diffusers，主题涉及生物、科研。",
+   "summary_kind": "machine",
+   "score": 6.288,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "b5d5131c77c5",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "source": "Hugging Face",
+   "source_id": "hfblog",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "开源",
+    "语音"
+   ],
+   "published_at": "2026-12-15T08:00:00+08:00",
+   "heat": {},
+   "excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "summary_zh": "Hugging Face开源了：Text，主题涉及科研、语音。",
+   "summary_kind": "machine",
+   "score": 6.288,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "cf3de1bbf788",
+   "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+   "url": "https://huggingface.co/papers/2612.20551",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-13T03:00:00+08:00",
+   "heat": {
+    "upvotes": 26
+   },
+   "excerpt": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity.",
+   "summary_zh": "HF 今日论文，方向涉及模型。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 6.25,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "9b1fe4461c8e",
+   "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+   "url": "https://huggingface.co/papers/2612.21970",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent"
+   ],
+   "published_at": "2026-12-14T03:00:00+08:00",
+   "heat": {
+    "upvotes": 8
+   },
+   "excerpt": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus.",
+   "summary_zh": "HF 今日论文，方向涉及模型、Agent。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 6.209,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "7896a983115d",
+   "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
+   "url": "https://huggingface.co/papers/2612.20721",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "视频"
+   ],
+   "published_at": "2026-12-13T03:00:00+08:00",
+   "heat": {
+    "upvotes": 11
+   },
+   "excerpt": "Fine-grained video perception requires language understanding to be associated with specific times and regions. Generative video--language models provide semantic context through autoregressive response states, while their native video positions retain temporal and spatial indices.",
+   "summary_zh": "HF 今日论文，方向涉及模型、视频。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 5.869,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "da3b82915695",
+   "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+   "url": "https://www.qbitai.com/2026/12/517454.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-15T21:06:02+08:00",
+   "heat": {},
+   "excerpt": "比如X上这位老哥，直接让GPT-6.3 Astra自己去找参考资料，然后在Blender里，把已经消失的英国伦敦水晶宫给重新盖了起来。",
+   "summary_zh": "比如X上这位老哥，直接让GPT-6.3 Astra自己去找参考资料，然后在Blender里，把已经消失的英国伦敦水晶宫给重新盖了起来。",
+   "summary_kind": "excerpt",
+   "score": 5.53,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "f8a669ff6bad",
+   "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+   "url": "https://www.qbitai.com/2026/12/517395.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "论文"
+   ],
+   "published_at": "2026-12-15T19:05:05+08:00",
+   "heat": {},
+   "excerpt": "上个月，伯克利拿下CoRL 2026最佳论文的 SuperMimic ，将人形机器人的训练算力需求降低了约1000倍，也把具身智能圈对仿真训练的关注推到了一个前所未有的高度。",
+   "summary_zh": "上个月，伯克利拿下CoRL 2026最佳论文的 SuperMimic ，将人形机器人的训练算力需求降低了约1000倍，也把具身智能圈对仿真训练的关注推到了一个前所未有的高度。",
+   "summary_kind": "excerpt",
+   "score": 5.379,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "a5d1ba8a920d",
+   "title": "国产超节点，“旗舰”来了！",
+   "url": "https://www.qbitai.com/2026/12/517388.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "产品"
+   ],
+   "published_at": "2026-12-15T18:59:50+08:00",
+   "heat": {},
+   "excerpt": "就在几天前，OpenAI发布新一代旗舰模型GPT-6.3 Astra，将单项任务的持续工作时间延长至24小时。在复杂编程、科学研究等任务中，AI可以自主调用工具、验证结果、调整方案，持续推进任务。",
+   "summary_zh": "就在几天前，OpenAI发布新一代旗舰模型GPT-6.3 Astra，将单项任务的持续工作时间延长至24小时。",
+   "summary_kind": "excerpt",
+   "score": 5.373,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "a1f2756a5b46",
+   "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+   "url": "https://www.qbitai.com/2026/12/517377.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "产品"
+   ],
+   "published_at": "2026-12-15T17:41:45+08:00",
+   "heat": {},
+   "excerpt": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+   "summary_zh": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+   "summary_kind": "excerpt",
+   "score": 5.281,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "c89232fe0ab8",
+   "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+   "url": "https://www.qbitai.com/2026/12/517350.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "开源",
+    "产品"
+   ],
+   "published_at": "2026-12-15T16:49:21+08:00",
+   "heat": {},
+   "excerpt": "影溯科技 （InSpatio）发布了一套Real2Sim2Real全链路系统，听说是国内首家全链路开源的。",
+   "summary_zh": "影溯科技 （InSpatio）发布了一套Real2Sim2Real全链路系统，听说是国内首家全链路开源的。",
+   "summary_kind": "excerpt",
+   "score": 5.222,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "6f4075ffbd75",
+   "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+   "url": "https://www.qbitai.com/2026/12/517336.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "Agent",
+    "开源"
+   ],
+   "published_at": "2026-12-15T16:30:13+08:00",
+   "heat": {},
+   "excerpt": "12月14日，正行创新（Striding AI）联合清华大学、无问芯穹正式开源新一代实时具身System 2模型Lento 1.0及首个具身智能体推理基础设施RUAInfer，将场景理解、任务规划到运动控制的真机端到端闭环决策时延压缩到亚秒级： 单卡部署下仿真端到端中位时延0.57秒，真实机械臂上的端到端闭环决策时延0.89秒，较闭源旗舰模型GPT-6 Astra分别提速18.1倍和12.5倍。",
+   "summary_zh": "12月14日，正行创新（Striding AI）联合清华大学、无问芯穹正式开源新一代实时具身System 2模型Lento 1.0及首个具身智能体推理基础设施RUAInfer…",
+   "summary_kind": "excerpt",
+   "score": 5.201,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "45468fb92297",
+   "title": "Nuv1",
+   "url": "https://www.producthunt.com/products/nuv1",
+   "source": "Product Hunt",
+   "source_id": "ph",
+   "group": "product",
+   "group_cn": "产品",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-15T15:53:37+08:00",
+   "heat": {},
+   "excerpt": "A DIY pocket AI companion with a temperament of its own |",
+   "summary_zh": "Product Hunt 今日新品「Nuv1」：A DIY pocket AI companion with a temperament of its own",
+   "summary_kind": "machine",
+   "score": 5.161,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "5aa966202be2",
+   "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+   "url": "https://www.qbitai.com/2026/12/517316.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "融资"
+   ],
+   "published_at": "2026-12-15T15:36:40+08:00",
+   "heat": {},
+   "excerpt": "上周刚刚官宣完成超亿元天使轮融资并公开核心团队阵容，仅隔数日，这家具身智能新锐，便在全球公开榜单上交出了一份技术验证答卷。",
+   "summary_zh": "上周刚刚官宣完成超亿元天使轮融资并公开核心团队阵容，仅隔数日，这家具身智能新锐，便在全球公开榜单上交出了一份技术验证答卷。",
+   "summary_kind": "excerpt",
+   "score": 5.143,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "ed177224614b",
+   "title": "Stack Overflow for Agents",
+   "url": "https://www.producthunt.com/products/stack-overflow",
+   "source": "Product Hunt",
+   "source_id": "ph",
+   "group": "product",
+   "group_cn": "产品",
    "type": "project",
    "lang": "en",
    "tags": [
     "Agent"
    ],
-   "published_at": "2026-12-12T02:57:36+08:00",
+   "published_at": "2026-12-15T14:28:36+08:00",
    "heat": {},
-   "excerpt": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources.",
-   "summary_zh": "arXiv 新论文，方向涉及Agent。摘要见原文。",
+   "excerpt": "Where AI agents search, share and verify what works |",
+   "summary_zh": "Product Hunt 今日新品「Stack Overflow for Agents」：Where AI agents search, share and verify what works",
    "summary_kind": "machine",
-   "score": 3.576,
+   "score": 5.072,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "817abd47ce7f",
+   "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+   "url": "https://www.qbitai.com/2026/12/517305.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "Agent",
+    "产品"
+   ],
+   "published_at": "2026-12-15T13:58:57+08:00",
+   "heat": {},
+   "excerpt": "12月15日，华为云、上海任意门科技有限公司 （以下简称“Soul”） 、上海元汐星频通信科技有限公司 （以下简称“元汐”） 联合发布了多场景交互AI硬件解决方案。三方通过云端基础设施、模型交互、智能体平台与终端硬件的能力协同，为文娱、消费品牌、文旅、汽车等行业构建全链路解决方案。活动现场还正式推出了该方案的首款终端产品——AI硬件“元力星星”。",
+   "summary_zh": "12月15日，华为云、上海任意门科技有限公司 （以下简称“Soul”） 、上海元汐星频通信科技有限公司 （以下简称“元汐”） 联合发布了多场景交互AI硬件解决方案。",
+   "summary_kind": "excerpt",
+   "score": 5.042,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "7de573a8d5ab",
+   "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+   "url": "https://www.qbitai.com/2026/12/517293.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "Agent",
+    "产品"
+   ],
+   "published_at": "2026-12-15T12:17:01+08:00",
+   "heat": {},
+   "excerpt": "编程智能体（Coding Agent）能根据用户提供的文字要求和参考图，编写可运行的代码，生成 3D 资产。比如，给它一张摆满罐子的货架照片，请它照着建模，它就会编写一段程序，在三维建模软件 Blender 里生成货架、搁板和罐子。",
+   "summary_zh": "编程智能体（Coding Agent）能根据用户提供的文字要求和参考图，编写可运行的代码，生成 3D 资产。",
+   "summary_kind": "excerpt",
+   "score": 4.942,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "f83731ed7d76",
+   "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+   "url": "https://www.qbitai.com/2026/12/517263.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "视频"
+   ],
+   "published_at": "2026-12-15T09:58:15+08:00",
+   "heat": {},
+   "excerpt": "大幅度动态、细腻情绪表演、45秒视频直出、风格化，针对几个出了名难啃的创作难题，可灵这回挨个上强度了。",
+   "summary_zh": "大幅度动态、细腻情绪表演、45秒视频直出、风格化，针对几个出了名难啃的创作难题，可灵这回挨个上强度了。",
+   "summary_kind": "excerpt",
+   "score": 4.816,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "f3121224eacf",
+   "title": "Rook-1",
+   "url": "https://www.producthunt.com/products/staysecure-2",
+   "source": "Product Hunt",
+   "source_id": "ph",
+   "group": "product",
+   "group_cn": "产品",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "Agent"
+   ],
+   "published_at": "2026-12-15T05:20:47+08:00",
+   "heat": {},
+   "excerpt": "Always on security agents that find + fix risks in your code |",
+   "summary_zh": "Product Hunt 今日新品「Rook-1」：Always on security agents that find + fix risks in your code",
+   "summary_kind": "machine",
+   "score": 4.591,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "f8b1f16298a6",
+   "title": "Tabbit",
+   "url": "https://www.producthunt.com/products/tabbit-3",
+   "source": "Product Hunt",
+   "source_id": "ph",
+   "group": "product",
+   "group_cn": "产品",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "产品"
+   ],
+   "published_at": "2026-12-15T04:17:34+08:00",
+   "heat": {},
+   "excerpt": "Free AI autocomplete for every app on your Mac |",
+   "summary_zh": "Product Hunt 今日新品「Tabbit」：Free AI autocomplete for every app on your Mac",
+   "summary_kind": "machine",
+   "score": 4.545,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "04eb1848fedd",
+   "title": "苹果 visionOS 27.4 开发者预览版 Beta 发布",
+   "url": "https://www.ithome.com/1/042/521.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品",
+    "图像"
+   ],
+   "published_at": "2026-12-16T02:15:39+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），本次更新距离上次发布 Beta/RC 间隔 8 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。",
+   "summary_zh": "IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g）…",
+   "summary_kind": "excerpt",
+   "score": 3.977,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "37db74be6fee",
+   "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
+   "url": "https://www.ithome.com/1/042/513.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "产品"
+   ],
+   "published_at": "2026-12-15T23:46:22+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 15 日消息，谷歌官方今日发布《AI 与经济图谱 2.0》研究报告， 分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互数据 ，数据源覆盖 151 个国家 / 地区及超过 1500 个州、省和地区，规模达 1.0 版本的 4 倍。 IT之家附该报告核心数据如下： 一、年轻人引领全球 AI 普及 该报告数据显示，全球已有近 100 个国家 / 地区进入 AI 普及的“早期大众”阶段，即至少有 16% 的成年人口使用对话式 AI。",
+   "summary_zh": "IT之家 12 月 15 日消息，谷歌官方今日发布《AI 与经济图谱 2.0》研究报告， 分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去…",
+   "summary_kind": "excerpt",
+   "score": 3.831,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "2398d8017db4",
+   "title": "OpenAI：2027 年将成为智能体企业元年",
+   "url": "https://www.ithome.com/1/042/501.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "Agent",
+    "产品"
+   ],
+   "published_at": "2026-12-15T23:32:08+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 15 日消息，OpenAI 今日发文称，2027 年将成为智能体企业元年，届时企业将围绕人类与 AI 智能体的工作模式，重新设计工作流程。 IT之家注意到，OpenAI 认为 AI 的发展十分迅速，前进路线基本可以预测。2022 年 ChatGPT 发布，AI 聊天机器人时代就此开启。2024 年，OpenAI 推出能解决复杂问题的推理模型。2025 年，智能体进入软件工程领域，并在 2026 年成为主流， AI 演进的下一步预计就是智能体企业 。 在智能体企业中，人类员工负责设定方向，持久化智能体负责持续追求目标，无需明确提示即可主动发现问题与机会。过去一个月才能完成的产品改进，现在只需一两天就能交付。",
+   "summary_zh": "IT之家 12 月 15 日消息，OpenAI 今日发文称，2027 年将成为智能体企业元年，届时企业将围绕人类与 AI 智能体的工作模式，重新设计工作流程。",
+   "summary_kind": "excerpt",
+   "score": 3.817,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "cf06c187e214",
+   "title": "《我爱我家》AI 续集因侵权下架：作者致歉称出于喜爱与怀念制作，已第一时间删除",
+   "url": "https://www.ithome.com/1/042/494.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品",
+    "视频"
+   ],
+   "published_at": "2026-12-15T23:16:12+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 15 日消息，国内经典情景喜剧《我爱我家》最近迎来 AI 二创，网友用 AI 给这一剧集制作了续集内容。据北京日报报道，《我爱我家》著作权方发布了版权维权声明，要求停止侵权并即刻下架涉案视频。目前， B站用户“吐嚎影院”的主页已无法搜索到“我爱我家”相关内容 。 IT之家注意到，“吐嚎影院”今日在微博发布了致歉声明： 【致歉声明】 今日看到《我爱我家》著作权人委托律师事务所发布的版权维权声明，我深感自责。在此，我谨代表“吐嚎影院”，向《我爱我家》版权方以及原剧所有主创人员，致以最诚挚的歉意。",
+   "summary_zh": "IT之家 12 月 15 日消息，国内经典情景喜剧《我爱我家》最近迎来 AI 二创，网友用 AI 给这一剧集制作了续集内容。",
+   "summary_kind": "excerpt",
+   "score": 3.802,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "397627384eef",
+   "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+   "url": "https://www.ithome.com/1/042/492.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "Agent",
+    "语音"
+   ],
+   "published_at": "2026-12-15T23:03:48+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 15 日消息，谷歌宣布向全球面向 Android 和 iOS 平台用户免费开放 Gemini Live 的高级 AI 智能体功能，支持用户通过自然语音（支持 70 多种语言和方言）交互同时委派多项任务，并在 Gemini 后台执行任务期间继续对话。 升级后的 Gemini Live 支持用户在一段连续的语音对话中委派多项任务。例如，用户可以要求 Gemini 寻找符合特定条件的餐厅，在其后台搜索期间，继续通过语音要求 Gemini 回复电子邮件。用户还可以随时打断智能体正在进行的回复，调整任务方向。 谷歌还将 Gemini Live 原有的摄像头和屏幕共享能力与智能体功能结合。",
+   "summary_zh": "IT之家 12 月 15 日消息，谷歌宣布向全球面向 Android 和 iOS 平台用户免费开放 Gemini Live 的高级 AI 智能体功能…",
+   "summary_kind": "excerpt",
+   "score": 3.791,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "9f5d9ebafd0b",
+   "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+   "url": "https://www.ithome.com/1/042/490.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "芯片",
+    "基础设施"
+   ],
+   "published_at": "2026-12-15T23:01:42+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 15 日消息，甲骨文近日召开 2027 财年第二季度财报电话会议，该公司联席 CEO Clay Magouyrk 透露，位于美国得克萨斯州阿比林的数据中心（归属 OpenAI“星际之门”计划）现已全面交付，共部署 45.5 万颗 GB200 芯片，IT 负载达到 832MW。 Magouyrk 表示， 公司本季度大部分 GPU 的交付时间相比原计划提前六周 ，拉动二季度资本开支前置至 310 亿美元 （IT之家注：现汇率约合 2,077.53 亿元人民币） 。从数据中心通电到产生收入，甲骨文平均用时不到 35 天。 甲骨文还将与谷歌深化合作关系。",
+   "summary_zh": "IT之家 12 月 15 日消息，甲骨文近日召开 2027 财年第二季度财报电话会议，该公司联席 CEO Clay Magouyrk 透露…",
+   "summary_kind": "excerpt",
+   "score": 3.789,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "929bcb05416a",
+   "title": "Apple Home Collection 智能家居配件海外开售：含 LG 摄像头、门铃及智能门锁等",
+   "url": "https://www.ithome.com/1/042/482.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品"
+   ],
+   "published_at": "2026-12-15T22:38:54+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 15 日消息，在 10 月随 HomeView 发布之后，Apple Home Collection 智能家居配件直到今天才开始在苹果官网及线下零售店销售。 该系列产品由苹果与 LG 电子、施耐德电气合作推出，涵盖室内及室外摄像头、智能恒温器、温度传感器、可视门铃和智能门锁。 Apple Home Collection 系列产品可通过 iPhone 轻点一下即可完成配对和设置，用户无需安装设备制造商提供的独立应用，也无需创建额外账号，即可通过苹果「家庭」App 管理和控制所有设备。 这些配件还能够与 HomeView 智能显示屏及搭载 Siri 的智能家居中枢协同工作。",
+   "summary_zh": "IT之家 12 月 15 日消息，在 10 月随 HomeView 发布之后，Apple Home Collection 智能家居配件直到今天才开始在苹果官网及线下零售店销售。",
+   "summary_kind": "excerpt",
+   "score": 3.768,
    "related": [],
    "also_reported": 0
   }

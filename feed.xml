@@ -5,334 +5,406 @@
   <link>https://example.github.io/ai-radar/</link>
   <description>每日 AI 事件与项目聚合</description>
   <language>zh-cn</language>
-  <lastBuildDate>Mon, 14 Dec 2026 20:46:37 +0800</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 02:37:58 +0800</lastBuildDate>
   <item>
-    <title>ThinkOffApp/tensorfold-android</title>
-    <link>https://github.com/ThinkOffApp/tensorfold-android</link>
-    <guid isPermaLink="false">f65e1cb6b89f</guid>
-    <pubDate>2026-12-14T20:46:36.379194+08:00</pubDate>
-    <description>新开源项目 ThinkOffApp/tensorfold-android，当前 148 星，涉及基础模型、产品落地。</description>
+    <title>Sasha-xdd/llm-jailbreak-hub</title>
+    <link>https://github.com/Sasha-xdd/llm-jailbreak-hub</link>
+    <guid isPermaLink="false">d08cac5a0e40</guid>
+    <pubDate>2026-12-16T02:37:57.530137+08:00</pubDate>
+    <description>新开源项目 Sasha-xdd/llm-jailbreak-hub，当前 115 星，涉及基础模型、智能体。</description>
     <category>GitHub</category>
   </item>
   <item>
-    <title>priyankavergadia/fde-cookbook</title>
-    <link>https://github.com/priyankavergadia/fde-cookbook</link>
-    <guid isPermaLink="false">6bf3232effee</guid>
-    <pubDate>2026-12-14T20:46:36.379183+08:00</pubDate>
-    <description>新开源项目 priyankavergadia/fde-cookbook，当前 177 星，涉及基础模型、智能体。</description>
+    <title>Carm1ne6/jailbreak-every-ai</title>
+    <link>https://github.com/Carm1ne6/jailbreak-every-ai</link>
+    <guid isPermaLink="false">838f2d29d5d3</guid>
+    <pubDate>2026-12-16T02:37:57.530127+08:00</pubDate>
+    <description>新开源项目 Carm1ne6/jailbreak-every-ai，当前 123 星，涉及基础模型、智能体。</description>
     <category>GitHub</category>
   </item>
   <item>
-    <title>Generated-Computers/GCPU</title>
-    <link>https://github.com/Generated-Computers/GCPU</link>
-    <guid isPermaLink="false">5c568e4153a3</guid>
-    <pubDate>2026-12-14T20:46:36.379175+08:00</pubDate>
-    <description>新开源项目 Generated-Computers/GCPU，当前 200 星，涉及基础模型、智能体。</description>
+    <title>hg552/magpie-armor</title>
+    <link>https://github.com/hg552/magpie-armor</link>
+    <guid isPermaLink="false">2978d34cc9e1</guid>
+    <pubDate>2026-12-16T02:37:57.530119+08:00</pubDate>
+    <description>新开源项目 hg552/magpie-armor，当前 184 星，涉及安全与对齐。</description>
     <category>GitHub</category>
   </item>
   <item>
-    <title>字节发布 3D 生成大模型 Seed3D 3.0，支持最高 4K 几何分辨率、8K 纹理分辨率</title>
-    <link>https://www.ithome.com/1/041/766.htm</link>
-    <guid isPermaLink="false">97cd2f99a9be</guid>
-    <pubDate>2026-12-14T20:08:09+08:00</pubDate>
-    <description>IT之家 12 月 14 日消息，字节今晚发布新一代 3D 生成大模型 Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细…</description>
+    <title>walidboulanouar/freefall</title>
+    <link>https://github.com/walidboulanouar/freefall</link>
+    <guid isPermaLink="false">fabc7d36dd96</guid>
+    <pubDate>2026-12-16T02:37:57.530048+08:00</pubDate>
+    <description>新开源项目 walidboulanouar/freefall，当前 4,732 星，涉及基础模型、智能体。</description>
+    <category>GitHub</category>
+  </item>
+  <item>
+    <title>苹果 visionOS 27.4 开发者预览版 Beta 发布</title>
+    <link>https://www.ithome.com/1/042/521.htm</link>
+    <guid isPermaLink="false">04eb1848fedd</guid>
+    <pubDate>2026-12-16T02:15:39+08:00</pubDate>
+    <description>IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g）…</description>
     <category>IT之家</category>
   </item>
   <item>
-    <title>DeepSeek-v4.1-Flash-1214 is out</title>
-    <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link>
-    <guid isPermaLink="false">9d341224c843</guid>
-    <pubDate>2026-12-14T20:06:02+08:00</pubDate>
-    <description>Hacker News 热帖，32 分、5 条讨论，主题是基础模型。</description>
+    <title>Lyria 4: Evolving music generation into co-production</title>
+    <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
+    <guid isPermaLink="false">f4be694d489a</guid>
+    <pubDate>2026-12-16T02:01:30+08:00</pubDate>
+    <description>DeepMind发布新内容：Evolving，主题涉及生物、音乐。</description>
+    <category>DeepMind</category>
+  </item>
+  <item>
+    <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
+    <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
+    <guid isPermaLink="false">35773b462ed8</guid>
+    <pubDate>2026-12-16T02:00:53+08:00</pubDate>
+    <description>Hugging Face发布新内容：NVIDIA Kumo-Labs，主题涉及芯片、模型。</description>
+    <category>Hugging Face</category>
+  </item>
+  <item>
+    <title>The judgement bubble</title>
+    <link>https://openai.com/index/the-judgement-bubble</link>
+    <guid isPermaLink="false">45b73411fa91</guid>
+    <pubDate>2026-12-16T02:00:00+08:00</pubDate>
+    <description>OpenAI发布新内容。</description>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>Dynamic Weird Machine Programming</title>
+    <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+    <guid isPermaLink="false">ec7a01c578a5</guid>
+    <pubDate>2026-12-16T02:00:00+08:00</pubDate>
+    <description>OpenAI发布新内容：Dynamic Weird Machine，主题涉及编程、政策。</description>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>A more helpful creative agent in Google Flow</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</link>
+    <guid isPermaLink="false">ea001097a718</guid>
+    <pubDate>2026-12-16T02:00:00+08:00</pubDate>
+    <description>谷歌发布新内容：Google Flow，主题涉及生物、音乐。</description>
+    <category>Google AI</category>
+  </item>
+  <item>
+    <title>How Gemini 4 is helping scientists accelerate their research</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</link>
+    <guid isPermaLink="false">d2f1bcf3c7a3</guid>
+    <pubDate>2026-12-16T01:30:00+08:00</pubDate>
+    <description>谷歌发布研究：Gemini 4 is，主题涉及生物、科研。</description>
+    <category>Google AI</category>
+  </item>
+  <item>
+    <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
+    <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
+    <guid isPermaLink="false">6132eef45443</guid>
+    <pubDate>2026-12-15T23:47:52+08:00</pubDate>
+    <description>Hugging Face发布新内容：GB Jetson，主题涉及机器人。</description>
+    <category>Hugging Face</category>
+  </item>
+  <item>
+    <title>谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业</title>
+    <link>https://www.ithome.com/1/042/513.htm</link>
+    <guid isPermaLink="false">37db74be6fee</guid>
+    <pubDate>2026-12-15T23:46:22+08:00</pubDate>
+    <description>IT之家 12 月 15 日消息，谷歌官方今日发布《AI 与经济图谱 2.0》研究报告， 分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去…</description>
+    <category>IT之家</category>
+  </item>
+  <item>
+    <title>OpenAI：2027 年将成为智能体企业元年</title>
+    <link>https://www.ithome.com/1/042/501.htm</link>
+    <guid isPermaLink="false">2398d8017db4</guid>
+    <pubDate>2026-12-15T23:32:08+08:00</pubDate>
+    <description>IT之家 12 月 15 日消息，OpenAI 今日发文称，2027 年将成为智能体企业元年，届时企业将围绕人类与 AI 智能体的工作模式，重新设计工作流程。</description>
+    <category>IT之家</category>
+  </item>
+  <item>
+    <title>《我爱我家》AI 续集因侵权下架：作者致歉称出于喜爱与怀念制作，已第一时间删除</title>
+    <link>https://www.ithome.com/1/042/494.htm</link>
+    <guid isPermaLink="false">cf06c187e214</guid>
+    <pubDate>2026-12-15T23:16:12+08:00</pubDate>
+    <description>IT之家 12 月 15 日消息，国内经典情景喜剧《我爱我家》最近迎来 AI 二创，网友用 AI 给这一剧集制作了续集内容。</description>
+    <category>IT之家</category>
+  </item>
+  <item>
+    <title>Perplexity: The Browser in the Agent API</title>
+    <link>https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</link>
+    <guid isPermaLink="false">2613f53991d8</guid>
+    <pubDate>2026-12-15T23:13:59+08:00</pubDate>
+    <description>Hacker News 热帖，59 分、33 条讨论，主题是智能体、产品落地。</description>
     <category>Hacker News</category>
   </item>
   <item>
-    <title>DeepSeek V4.1 Flash-1214 发布：Agent 能力全面提升，强化长程复杂任务执行能力</title>
-    <link>https://www.ithome.com/1/041/764.htm</link>
-    <guid isPermaLink="false">4f1c307d8d13</guid>
-    <pubDate>2026-12-14T19:49:22+08:00</pubDate>
-    <description>IT之家 12 月 14 日消息，DeepSeek 宣布 V4.1 Flash 1214 现已发布。</description>
+    <title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
+    <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
+    <guid isPermaLink="false">cbf4e37a6277</guid>
+    <pubDate>2026-12-15T23:13:08+08:00</pubDate>
+    <description>Hugging Face发布新内容：Building Robust，主题涉及科研、搜索。</description>
+    <category>Hugging Face</category>
+  </item>
+  <item>
+    <title>谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作</title>
+    <link>https://www.ithome.com/1/042/492.htm</link>
+    <guid isPermaLink="false">397627384eef</guid>
+    <pubDate>2026-12-15T23:03:48+08:00</pubDate>
+    <description>IT之家 12 月 15 日消息，谷歌宣布向全球面向 Android 和 iOS 平台用户免费开放 Gemini Live 的高级 AI 智能体功能…</description>
     <category>IT之家</category>
   </item>
   <item>
-    <title>FIA 解禁 GPU，F1 自 2028 年起允许将非 CPU 算力用于数字空气动力学开发</title>
-    <link>https://www.ithome.com/1/041/761.htm</link>
-    <guid isPermaLink="false">0d5f788744a0</guid>
-    <pubDate>2026-12-14T19:28:36+08:00</pubDate>
-    <description>IT之家 12 月 14 日消息，国际汽车联合会 (FIA) 世界汽车运动理事会 (WMSC) 本月 10 日在中国上海举行的会员代表大会期间通过了系列决议，对多项赛车运动的规则进行了调整。</description>
+    <title>甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正</title>
+    <link>https://www.ithome.com/1/042/490.htm</link>
+    <guid isPermaLink="false">9f5d9ebafd0b</guid>
+    <pubDate>2026-12-15T23:01:42+08:00</pubDate>
+    <description>IT之家 12 月 15 日消息，甲骨文近日召开 2027 财年第二季度财报电话会议，该公司联席 CEO Clay Magouyrk 透露…</description>
     <category>IT之家</category>
   </item>
   <item>
-    <title>德国电信推出通话 AI 翻译功能：支持 17 种语言、免费至明年 6 月</title>
-    <link>https://www.ithome.com/1/041/751.htm</link>
-    <guid isPermaLink="false">ee53cb1b3fea</guid>
-    <pubDate>2026-12-14T19:19:30+08:00</pubDate>
-    <description>IT之家 12 月 14 日消息，德国电信计划从明天起，面向所有移动通信套餐用户推出“Magenta AI Assistant”功能，支持实时翻译等操作。</description>
+    <title>How scientists really use AI, according to new data</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/</link>
+    <guid isPermaLink="false">6a0a2ad4b0c6</guid>
+    <pubDate>2026-12-15T23:00:00+08:00</pubDate>
+    <description>谷歌发布新内容，主题涉及科研。</description>
+    <category>Google AI</category>
+  </item>
+  <item>
+    <title>Go Contributions in the LLM Era</title>
+    <link>https://go.dev/blog/llm-era</link>
+    <guid isPermaLink="false">071efacee70b</guid>
+    <pubDate>2026-12-15T22:53:47+08:00</pubDate>
+    <description>Hacker News 热帖，110 分、14 条讨论，主题是基础模型。</description>
+    <category>Hacker News</category>
+  </item>
+  <item>
+    <title>Apple Home Collection 智能家居配件海外开售：含 LG 摄像头、门铃及智能门锁等</title>
+    <link>https://www.ithome.com/1/042/482.htm</link>
+    <guid isPermaLink="false">929bcb05416a</guid>
+    <pubDate>2026-12-15T22:38:54+08:00</pubDate>
+    <description>IT之家 12 月 15 日消息，在 10 月随 HomeView 发布之后，Apple Home Collection 智能家居配件直到今天才开始在苹果官网及线下零售店销售。</description>
     <category>IT之家</category>
   </item>
   <item>
-    <title>腾讯混元发布语音识别模型 Hy ASR 3.0，支持 9 大汉语方言大区的方言识别</title>
-    <link>https://www.ithome.com/1/041/750.htm</link>
-    <guid isPermaLink="false">fd310a011dbd</guid>
-    <pubDate>2026-12-14T19:14:29+08:00</pubDate>
-    <description>IT之家 12 月 14 日消息，腾讯混元今日发布最新语音识别模型 Hy ASR 3.0，在通用识别精度、语境辨词、理解乡音、适应复杂场景、分档热词增强等维度全面升级。</description>
-    <category>IT之家</category>
+    <title>3 things we learned from 60 million AI interactions</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/</link>
+    <guid isPermaLink="false">e92eeda6b6df</guid>
+    <pubDate>2026-12-15T22:00:00+08:00</pubDate>
+    <description>谷歌发布新内容，主题涉及政策。</description>
+    <category>Google AI</category>
   </item>
   <item>
-    <title>安克睡眠耳机 Sleep 4 开售：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元</title>
-    <link>https://www.ithome.com/1/041/749.htm</link>
-    <guid isPermaLink="false">dc00b5af6f5c</guid>
-    <pubDate>2026-12-14T19:00:07+08:00</pubDate>
-    <description>IT之家 12 月 14 日消息，安克睡眠耳机 Sleep 4 今晚 20:00 开售，新品首发价 1699 元， 首发补贴价 1299 元 。</description>
-    <category>IT之家</category>
+    <title>国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！</title>
+    <link>https://www.qbitai.com/2026/12/517454.html</link>
+    <guid isPermaLink="false">da3b82915695</guid>
+    <pubDate>2026-12-15T21:06:02+08:00</pubDate>
+    <description>比如X上这位老哥，直接让GPT-6.3 Astra自己去找参考资料，然后在Blender里，把已经消失的英国伦敦水晶宫给重新盖了起来。</description>
+    <category>量子位</category>
   </item>
   <item>
-    <title>海光信息：新一代 DCU 深算四号已送样，满足大规模参数的模型训练及高并发云端推理场景</title>
-    <link>https://www.ithome.com/1/041/745.htm</link>
-    <guid isPermaLink="false">4447e3378750</guid>
-    <pubDate>2026-12-14T18:47:19+08:00</pubDate>
-    <description>IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。</description>
-    <category>IT之家</category>
+    <title>物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车</title>
+    <link>https://www.qbitai.com/2026/12/517395.html</link>
+    <guid isPermaLink="false">f8a669ff6bad</guid>
+    <pubDate>2026-12-15T19:05:05+08:00</pubDate>
+    <description>上个月，伯克利拿下CoRL 2026最佳论文的 SuperMimic ，将人形机器人的训练算力需求降低了约1000倍，也把具身智能圈对仿真训练的关注推到了一个前所未有的高度。</description>
+    <category>量子位</category>
   </item>
   <item>
-    <title>戴盟再获数亿元战略融资，半年累计融资 10 亿</title>
-    <link>https://www.ithome.com/1/041/684.htm</link>
-    <guid isPermaLink="false">279f68089867</guid>
-    <pubDate>2026-12-14T18:19:33+08:00</pubDate>
-    <description>IT之家 12 月 14 日消息， 戴盟机器人今日宣布完成数亿元战略轮融资 。</description>
-    <category>IT之家</category>
+    <title>国产超节点，“旗舰”来了！</title>
+    <link>https://www.qbitai.com/2026/12/517388.html</link>
+    <guid isPermaLink="false">a5d1ba8a920d</guid>
+    <pubDate>2026-12-15T18:59:50+08:00</pubDate>
+    <description>就在几天前，OpenAI发布新一代旗舰模型GPT-6.3 Astra，将单项任务的持续工作时间延长至24小时。</description>
+    <category>量子位</category>
   </item>
   <item>
-    <title>Enio</title>
-    <link>https://www.producthunt.com/products/enio</link>
-    <guid isPermaLink="false">cb7b24f1cec2</guid>
-    <pubDate>2026-12-14T10:34:25+08:00</pubDate>
-    <description>Product Hunt 今日新品「Enio」：A local AI agent that does things on your computer</description>
+    <title>阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应</title>
+    <link>https://www.qbitai.com/2026/12/517377.html</link>
+    <guid isPermaLink="false">a1f2756a5b46</guid>
+    <pubDate>2026-12-15T17:41:45+08:00</pubDate>
+    <description>12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了</title>
+    <link>https://www.qbitai.com/2026/12/517350.html</link>
+    <guid isPermaLink="false">c89232fe0ab8</guid>
+    <pubDate>2026-12-15T16:49:21+08:00</pubDate>
+    <description>影溯科技 （InSpatio）发布了一套Real2Sim2Real全链路系统，听说是国内首家全链路开源的。</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍</title>
+    <link>https://www.qbitai.com/2026/12/517336.html</link>
+    <guid isPermaLink="false">6f4075ffbd75</guid>
+    <pubDate>2026-12-15T16:30:13+08:00</pubDate>
+    <description>12月14日，正行创新（Striding AI）联合清华大学、无问芯穹正式开源新一代实时具身System 2模型Lento 1.0及首个具身智能体推理基础设施RUAInfer…</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>How Meesho lets AI clear low-risk pull requests</title>
+    <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
+    <guid isPermaLink="false">5d73ad21daaf</guid>
+    <pubDate>2026-12-15T16:00:00+08:00</pubDate>
+    <description>OpenAI发布新内容：How Meesho，主题涉及编程、模型。</description>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>Nuv1</title>
+    <link>https://www.producthunt.com/products/nuv1</link>
+    <guid isPermaLink="false">45468fb92297</guid>
+    <pubDate>2026-12-15T15:53:37+08:00</pubDate>
+    <description>Product Hunt 今日新品「Nuv1」：A DIY pocket AI companion with a temperament of its own</description>
     <category>Product Hunt</category>
   </item>
   <item>
-    <title>Young viewers are losing interest in AI-made content</title>
-    <link>https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/</link>
-    <guid isPermaLink="false">f312a35f1ccb</guid>
-    <pubDate>2026-12-14T09:37:28+08:00</pubDate>
-    <description>Hacker News 热帖，526 分、649 条讨论，主题是行业动态。</description>
-    <category>Hacker News</category>
+    <title>成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」</title>
+    <link>https://www.qbitai.com/2026/12/517316.html</link>
+    <guid isPermaLink="false">5aa966202be2</guid>
+    <pubDate>2026-12-15T15:36:40+08:00</pubDate>
+    <description>上周刚刚官宣完成超亿元天使轮融资并公开核心团队阵容，仅隔数日，这家具身智能新锐，便在全球公开榜单上交出了一份技术验证答卷。</description>
+    <category>量子位</category>
   </item>
   <item>
-    <title>Kaiser nurses set to strike over AI</title>
-    <link>https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/</link>
-    <guid isPermaLink="false">41cf84f60d05</guid>
-    <pubDate>2026-12-14T06:58:35+08:00</pubDate>
-    <description>Hacker News 热帖，49 分、31 条讨论，主题是行业动态。</description>
-    <category>Hacker News</category>
-  </item>
-  <item>
-    <title>Searchlight</title>
-    <link>https://www.producthunt.com/products/searchlight-3</link>
-    <guid isPermaLink="false">0d18e3042aab</guid>
-    <pubDate>2026-12-14T06:03:18+08:00</pubDate>
-    <description>Product Hunt 今日新品「Searchlight」：Search Mac apps, files and your Codex and Claude threads</description>
+    <title>Stack Overflow for Agents</title>
+    <link>https://www.producthunt.com/products/stack-overflow</link>
+    <guid isPermaLink="false">ed177224614b</guid>
+    <pubDate>2026-12-15T14:28:36+08:00</pubDate>
+    <description>Product Hunt 今日新品「Stack Overflow for Agents」：Where AI agents search, share and verify what works</description>
     <category>Product Hunt</category>
   </item>
   <item>
-    <title>AI is writing the equivalent of the public internet every 15 days</title>
-    <link>https://www.sid.ai/research/llm-output-vs-human-text</link>
-    <guid isPermaLink="false">0da6440a8242</guid>
-    <pubDate>2026-12-14T03:06:06+08:00</pubDate>
-    <description>Hacker News 热帖，419 分、271 条讨论，主题是行业动态。</description>
+    <title>AI use is accelerating. So is the gap between companies.</title>
+    <link>https://openai.com/index/enterprise-ai-in-2027</link>
+    <guid isPermaLink="false">2f522bc06d99</guid>
+    <pubDate>2026-12-15T14:00:00+08:00</pubDate>
+    <description>OpenAI发布新内容，主题涉及智能体。</description>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案</title>
+    <link>https://www.qbitai.com/2026/12/517305.html</link>
+    <guid isPermaLink="false">817abd47ce7f</guid>
+    <pubDate>2026-12-15T13:58:57+08:00</pubDate>
+    <description>12月15日，华为云、上海任意门科技有限公司 （以下简称“Soul”） 、上海元汐星频通信科技有限公司 （以下简称“元汐”） 联合发布了多场景交互AI硬件解决方案。</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单</title>
+    <link>https://www.qbitai.com/2026/12/517293.html</link>
+    <guid isPermaLink="false">7de573a8d5ab</guid>
+    <pubDate>2026-12-15T12:17:01+08:00</pubDate>
+    <description>编程智能体（Coding Agent）能根据用户提供的文字要求和参考图，编写可运行的代码，生成 3D 资产。</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏</title>
+    <link>https://www.qbitai.com/2026/12/517263.html</link>
+    <guid isPermaLink="false">f83731ed7d76</guid>
+    <pubDate>2026-12-15T09:58:15+08:00</pubDate>
+    <description>大幅度动态、细腻情绪表演、45秒视频直出、风格化，针对几个出了名难啃的创作难题，可灵这回挨个上强度了。</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>Brazil's Nubank will provide an MCP server for AI agents</title>
+    <link>https://nu-mcp.nubank.com.br/?lang=en</link>
+    <guid isPermaLink="false">1b4ec16658ad</guid>
+    <pubDate>2026-12-15T09:24:02+08:00</pubDate>
+    <description>Hacker News 热帖，114 分、57 条讨论，主题是智能体。</description>
     <category>Hacker News</category>
   </item>
   <item>
-    <title>AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading</title>
-    <link>https://www.air.security/blog-posts/ai-hulud</link>
-    <guid isPermaLink="false">7e6c039eaa56</guid>
-    <pubDate>2026-12-14T02:47:49+08:00</pubDate>
-    <description>Hacker News 热帖，103 分、69 条讨论，主题是智能体。</description>
-    <category>Hacker News</category>
+    <title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
+    <link>https://huggingface.co/blog/diffusersjs</link>
+    <guid isPermaLink="false">966a65caada7</guid>
+    <pubDate>2026-12-15T08:00:00+08:00</pubDate>
+    <description>Hugging Face发布：Introducing Diffusers，主题涉及生物、科研。</description>
+    <category>Hugging Face</category>
   </item>
   <item>
-    <title>Google Antigravity v2.39.0</title>
-    <link>https://www.producthunt.com/products/google-antigravity</link>
-    <guid isPermaLink="false">c04e8bda0dc2</guid>
-    <pubDate>2026-12-14T00:30:02+08:00</pubDate>
-    <description>Product Hunt 今日新品「Google Antigravity v2.39.0」：Fork conversations and bring your own Gemini API key</description>
+    <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
+    <link>https://huggingface.co/blog/phonon-small</link>
+    <guid isPermaLink="false">b5d5131c77c5</guid>
+    <pubDate>2026-12-15T08:00:00+08:00</pubDate>
+    <description>Hugging Face开源了：Text，主题涉及科研、语音。</description>
+    <category>Hugging Face</category>
+  </item>
+  <item>
+    <title>Rook-1</title>
+    <link>https://www.producthunt.com/products/staysecure-2</link>
+    <guid isPermaLink="false">f3121224eacf</guid>
+    <pubDate>2026-12-15T05:20:47+08:00</pubDate>
+    <description>Product Hunt 今日新品「Rook-1」：Always on security agents that find + fix risks in your code</description>
     <category>Product Hunt</category>
   </item>
   <item>
-    <title>2026年度AI十大趋势发布｜量子位智库</title>
-    <link>https://www.qbitai.com/2026/12/516918.html</link>
-    <guid isPermaLink="false">31e11a9b1f25</guid>
-    <pubDate>2026-12-13T22:40:54+08:00</pubDate>
-    <description>报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。</description>
-    <category>量子位</category>
-  </item>
-  <item>
-    <title>经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027</title>
-    <link>https://www.qbitai.com/2026/12/516805.html</link>
-    <guid isPermaLink="false">c9b111d2dfc0</guid>
-    <pubDate>2026-12-13T22:35:32+08:00</pubDate>
-    <description>然而面对大型蛋白质分子结构模拟、超大规模供应链组合寻优以及密码学底层的大数分解，经典计算正撞上一道算力难以逾越的“物理墙”。</description>
-    <category>量子位</category>
-  </item>
-  <item>
-    <title>Ask HN: Has anyone written a complex software system with Claude?</title>
-    <link>https://news.ycombinator.com/item?id=50876719</link>
-    <guid isPermaLink="false">199446c29d8c</guid>
-    <pubDate>2026-12-13T22:22:07+08:00</pubDate>
-    <description>Hacker News 热帖，43 分、80 条讨论，主题是基础模型。</description>
-    <category>Hacker News</category>
-  </item>
-  <item>
-    <title>PixVerse V7</title>
-    <link>https://www.producthunt.com/products/pixverse</link>
-    <guid isPermaLink="false">073dd14cbfee</guid>
-    <pubDate>2026-12-13T21:59:23+08:00</pubDate>
-    <description>Product Hunt 今日新品「PixVerse V7」：A flagship AI video model for fast, precise production</description>
+    <title>Tabbit</title>
+    <link>https://www.producthunt.com/products/tabbit-3</link>
+    <guid isPermaLink="false">f8b1f16298a6</guid>
+    <pubDate>2026-12-15T04:17:34+08:00</pubDate>
+    <description>Product Hunt 今日新品「Tabbit」：Free AI autocomplete for every app on your Mac</description>
     <category>Product Hunt</category>
   </item>
   <item>
-    <title>采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027</title>
-    <link>https://www.qbitai.com/2026/12/516849.html</link>
-    <guid isPermaLink="false">fd5e01d89a3a</guid>
-    <pubDate>2026-12-13T14:52:53+08:00</pubDate>
-    <description>随着多模态模型与Agent应用进入高频并发阶段，推理侧对Token吞吐量的渴求呈指数级爆发；与此同时，国际高端算力增量受限，各类国产万卡集群开始成建制走向一线。</description>
-    <category>量子位</category>
+    <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
+    <link>https://openai.com/index/norad-tracks-santa-2026</link>
+    <guid isPermaLink="false">245768652409</guid>
+    <pubDate>2026-12-15T04:00:00+08:00</pubDate>
+    <description>OpenAI发布新内容：OpenAI，主题涉及政策。</description>
+    <category>OpenAI</category>
   </item>
   <item>
-    <title>OpenAI证明π与e代数独立，只用21页</title>
-    <link>https://www.qbitai.com/2026/12/516837.html</link>
-    <guid isPermaLink="false">c9c23d9103e6</guid>
-    <pubDate>2026-12-13T14:30:06+08:00</pubDate>
-    <description>圆周率π 与 自然常数e， 终于被证明是 代数独立的 （Algebraically Independent） 。</description>
-    <category>量子位</category>
+    <title>Wait till AI turns its attention to papers in the humanities and social sciences</title>
+    <link>https://twitter.com/paulg/status/2132515722815316160</link>
+    <guid isPermaLink="false">6f3396ec32a4</guid>
+    <pubDate>2026-12-15T02:25:33+08:00</pubDate>
+    <description>Hacker News 热帖，312 分、518 条讨论，主题是研究与论文。</description>
+    <category>Hacker News</category>
   </item>
   <item>
-    <title>昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027</title>
-    <link>https://www.qbitai.com/2026/12/516815.html</link>
-    <guid isPermaLink="false">b75d9e77e740</guid>
-    <pubDate>2026-12-13T12:00:17+08:00</pubDate>
-    <description>在昆仑万维董事长兼CEO方汉看来，短视频已经完成了对全球用户注意力的重塑，AI则进一步解决了内容供给的问题。</description>
-    <category>量子位</category>
+    <title>Meet Skydive</title>
+    <link>https://openai.com/index/meet-skydive</link>
+    <guid isPermaLink="false">65e7b41be407</guid>
+    <pubDate>2026-12-15T02:00:00+08:00</pubDate>
+    <description>OpenAI发布新内容：Meet Skydive，主题涉及语音、模型。</description>
+    <category>OpenAI</category>
   </item>
   <item>
-    <title>仅145页论文！黎曼猜想被OpenAI用全新方法证明</title>
-    <link>https://www.qbitai.com/2026/12/516751.html</link>
-    <guid isPermaLink="false">9f5b0ab50557</guid>
-    <pubDate>2026-12-13T11:54:26+08:00</pubDate>
-    <description>而且，OpenAI这次给出的还是适用范围更广的 扩展黎曼猜想（Extended Riemann Hypothesis，ERH） 的证明，经典黎曼猜想只是其中的一个特例。</description>
-    <category>量子位</category>
+    <title>Is insurance the answer?</title>
+    <link>https://openai.com/index/is-insurance-the-answer</link>
+    <guid isPermaLink="false">e62c15f63e73</guid>
+    <pubDate>2026-12-15T02:00:00+08:00</pubDate>
+    <description>OpenAI发布新内容，主题涉及科研、搜索。</description>
+    <category>OpenAI</category>
   </item>
   <item>
-    <title>GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2</title>
-    <link>https://www.qbitai.com/2026/12/516739.html</link>
-    <guid isPermaLink="false">a6b3a57d593f</guid>
-    <pubDate>2026-12-13T11:52:06+08:00</pubDate>
-    <description>Gemini 4 Neon（61.2%）、Claude Opus 5.5（65.8%）、Claude Fable 5.2（65.8%）通通被斩于马下。</description>
-    <category>量子位</category>
+    <title>Exploring AI-Assisted Privacy Vulnerability Discovery</title>
+    <link>https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/</link>
+    <guid isPermaLink="false">66de137861d1</guid>
+    <pubDate>2026-12-15T01:00:41+08:00</pubDate>
+    <description>Meta发布新内容：Exploring AI-Assisted，主题涉及安全。</description>
+    <category>Meta Engineering</category>
   </item>
   <item>
-    <title>SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images</title>
-    <link>http://arxiv.org/abs/2612.19037v1</link>
-    <guid isPermaLink="false">1eda5cfd5117</guid>
-    <pubDate>2026-12-12T02:59:57+08:00</pubDate>
-    <description>arXiv 新论文，方向涉及模型、论文。摘要见原文。</description>
-    <category>arXiv</category>
+    <title>LLM Memory Calculator</title>
+    <link>https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</link>
+    <guid isPermaLink="false">49836878ac79</guid>
+    <pubDate>2026-12-15T00:01:18+08:00</pubDate>
+    <description>Hacker News 热帖，149 分、28 条讨论，主题是基础模型。</description>
+    <category>Hacker News</category>
   </item>
   <item>
-    <title>PLAMI: Efficient Robot Agents for Long-Horizon Manipulation</title>
-    <link>http://arxiv.org/abs/2612.19034v1</link>
-    <guid isPermaLink="false">844dbed64dd8</guid>
-    <pubDate>2026-12-12T02:59:41+08:00</pubDate>
-    <description>arXiv 新论文，方向涉及模型、Agent。摘要见原文。</description>
-    <category>arXiv</category>
+    <title>Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</title>
+    <link>https://news.ycombinator.com/item?id=50891739</link>
+    <guid isPermaLink="false">e637d3542a91</guid>
+    <pubDate>2026-12-14T23:50:47+08:00</pubDate>
+    <description>Hacker News 热帖，78 分、44 条讨论，主题是智能体、产品落地。</description>
+    <category>Hacker News</category>
   </item>
   <item>
-    <title>Beyond Compliance: Norm Internalisation in Multi-Agent Systems</title>
-    <link>http://arxiv.org/abs/2612.19031v1</link>
-    <guid isPermaLink="false">fdaafd1d7194</guid>
-    <pubDate>2026-12-12T02:59:07+08:00</pubDate>
-    <description>arXiv 新论文，方向涉及Agent。摘要见原文。</description>
-    <category>arXiv</category>
-  </item>
-  <item>
-    <title>EigenMark : Robust and Undetectable Image Watermarking</title>
-    <link>http://arxiv.org/abs/2612.19030v1</link>
-    <guid isPermaLink="false">7bd9c363d91c</guid>
-    <pubDate>2026-12-12T02:59:06+08:00</pubDate>
-    <description>arXiv 新论文，方向涉及模型、图像。摘要见原文。</description>
-    <category>arXiv</category>
-  </item>
-  <item>
-    <title>Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs</title>
-    <link>http://arxiv.org/abs/2612.19029v1</link>
-    <guid isPermaLink="false">3193508f23b4</guid>
-    <pubDate>2026-12-12T02:59:04+08:00</pubDate>
-    <description>arXiv 新论文，方向涉及模型。摘要见原文。</description>
-    <category>arXiv</category>
-  </item>
-  <item>
-    <title>True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models</title>
-    <link>http://arxiv.org/abs/2612.19027v1</link>
-    <guid isPermaLink="false">385049565852</guid>
-    <pubDate>2026-12-12T02:58:56+08:00</pubDate>
-    <description>arXiv 新论文，方向涉及模型、安全。摘要见原文。</description>
-    <category>arXiv</category>
-  </item>
-  <item>
-    <title>A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies</title>
-    <link>http://arxiv.org/abs/2612.19026v1</link>
-    <guid isPermaLink="false">96fcdecea941</guid>
-    <pubDate>2026-12-12T02:58:44+08:00</pubDate>
-    <description>arXiv 新论文，方向涉及Agent、论文。摘要见原文。</description>
-    <category>arXiv</category>
-  </item>
-  <item>
-    <title>PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics</title>
-    <link>http://arxiv.org/abs/2612.19022v1</link>
-    <guid isPermaLink="false">33294389ae8c</guid>
-    <pubDate>2026-12-12T02:57:36+08:00</pubDate>
-    <description>arXiv 新论文，方向涉及Agent。摘要见原文。</description>
-    <category>arXiv</category>
-  </item>
-  <item>
-    <title>From My Robot to Yours: Turning Local Experience into Transferable Robot Skills</title>
-    <link>https://huggingface.co/papers/2612.17072</link>
-    <guid isPermaLink="false">60f35ac6274d</guid>
-    <pubDate>2026-12-11T03:00:00+08:00</pubDate>
-    <description>HF 今日论文，方向涉及智能体。摘要见原文。</description>
-    <category>HF Daily Papers</category>
-  </item>
-  <item>
-    <title>Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces</title>
-    <link>https://huggingface.co/papers/2612.18627</link>
-    <guid isPermaLink="false">e6d453678d1c</guid>
-    <pubDate>2026-12-11T03:00:00+08:00</pubDate>
-    <description>HF 今日论文，方向涉及模型、Agent。摘要见原文。</description>
-    <category>HF Daily Papers</category>
-  </item>
-  <item>
-    <title>Action-Conditioned Video World Model as a Generalist Robotic Data Platform</title>
-    <link>https://huggingface.co/papers/2612.18985</link>
-    <guid isPermaLink="false">8b7a151c0959</guid>
-    <pubDate>2026-12-11T03:00:00+08:00</pubDate>
-    <description>HF 今日论文，方向涉及视频。摘要见原文。</description>
-    <category>HF Daily Papers</category>
-  </item>
-  <item>
-    <title>CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information</title>
-    <link>https://huggingface.co/papers/2612.18226</link>
-    <guid isPermaLink="false">0e1640074f06</guid>
-    <pubDate>2026-12-11T03:00:00+08:00</pubDate>
-    <description>HF 今日论文，方向涉及智能体。摘要见原文。</description>
-    <category>HF Daily Papers</category>
-  </item>
-  <item>
-    <title>RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement</title>
-    <link>https://huggingface.co/papers/2612.18769</link>
-    <guid isPermaLink="false">0b4452f001e8</guid>
-    <pubDate>2026-12-11T03:00:00+08:00</pubDate>
-    <description>HF 今日论文，方向涉及Agent。摘要见原文。</description>
-    <category>HF Daily Papers</category>
+    <title>Ask HN: How do you deal with AI anxiety?</title>
+    <link>https://news.ycombinator.com/item?id=50890747</link>
+    <guid isPermaLink="false">9038985ec299</guid>
+    <pubDate>2026-12-14T22:50:12+08:00</pubDate>
+    <description>Hacker News 热帖，660 分、736 条讨论，主题是行业动态。</description>
+    <category>Hacker News</category>
   </item>
 </channel>
 </rss>
