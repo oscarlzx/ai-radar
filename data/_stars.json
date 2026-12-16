@@ -72,19 +72,27 @@
   "date": "2026-12-14"
  },
  "walidboulanouar/freefall": {
-  "stars": 4732,
+  "stars": 12694,
   "date": "2026-12-16"
  },
  "hg552/magpie-armor": {
-  "stars": 184,
+  "stars": 210,
   "date": "2026-12-16"
  },
  "Carm1ne6/jailbreak-every-ai": {
-  "stars": 123,
+  "stars": 126,
   "date": "2026-12-16"
  },
  "Sasha-xdd/llm-jailbreak-hub": {
   "stars": 115,
+  "date": "2026-12-16"
+ },
+ "TianyuCodings/NanoSkydive": {
+  "stars": 109,
+  "date": "2026-12-16"
+ },
+ "bimproxy/bimproxy-mcp": {
+  "stars": 97,
   "date": "2026-12-16"
  }
 }

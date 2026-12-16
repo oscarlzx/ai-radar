@@ -5,7 +5,103 @@
   <link>https://example.github.io/ai-radar/</link>
   <description>每日 AI 事件与项目聚合</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 16 Dec 2026 02:37:58 +0800</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 19:12:28 +0800</lastBuildDate>
+  <item>
+    <title>bimproxy/bimproxy-mcp</title>
+    <link>https://github.com/bimproxy/bimproxy-mcp</link>
+    <guid isPermaLink="false">04f9d3f93372</guid>
+    <pubDate>2026-12-16T19:12:28.755116+08:00</pubDate>
+    <description>新开源项目 bimproxy/bimproxy-mcp，当前 97 星，涉及基础模型、智能体。</description>
+    <category>GitHub</category>
+  </item>
+  <item>
+    <title>TianyuCodings/NanoSkydive</title>
+    <link>https://github.com/TianyuCodings/NanoSkydive</link>
+    <guid isPermaLink="false">0e2048b70862</guid>
+    <pubDate>2026-12-16T19:12:27.926866+08:00</pubDate>
+    <description>新开源项目 TianyuCodings/NanoSkydive，当前 109 星，涉及基础模型、智能体。</description>
+    <category>GitHub</category>
+  </item>
+  <item>
+    <title>Carm1ne6/jailbreak-every-ai</title>
+    <link>https://github.com/Carm1ne6/jailbreak-every-ai</link>
+    <guid isPermaLink="false">838f2d29d5d3</guid>
+    <pubDate>2026-12-16T19:12:27.926858+08:00</pubDate>
+    <description>新开源项目 Carm1ne6/jailbreak-every-ai，当前 126 星，涉及基础模型、智能体。</description>
+    <category>GitHub</category>
+  </item>
+  <item>
+    <title>hg552/magpie-armor</title>
+    <link>https://github.com/hg552/magpie-armor</link>
+    <guid isPermaLink="false">2978d34cc9e1</guid>
+    <pubDate>2026-12-16T19:12:27.926852+08:00</pubDate>
+    <description>新开源项目 hg552/magpie-armor，七日内新增 26 星，涉及安全与对齐。</description>
+    <category>GitHub</category>
+  </item>
+  <item>
+    <title>walidboulanouar/freefall</title>
+    <link>https://github.com/walidboulanouar/freefall</link>
+    <guid isPermaLink="false">fabc7d36dd96</guid>
+    <pubDate>2026-12-16T19:12:27.926763+08:00</pubDate>
+    <description>新开源项目 walidboulanouar/freefall，七日内新增 7,962 星，涉及基础模型、智能体。</description>
+    <category>GitHub</category>
+  </item>
+  <item>
+    <title>Nemotron 3.5 Decision</title>
+    <link>https://www.producthunt.com/products/nvidia</link>
+    <guid isPermaLink="false">ca63aa81ce3c</guid>
+    <pubDate>2026-12-16T12:39:03+08:00</pubDate>
+    <description>Product Hunt 今日新品「Nemotron 3.5 Decision」：Intelligent Decision-Making for AI Agents</description>
+    <category>Product Hunt</category>
+  </item>
+  <item>
+    <title>AI attack tools are making margin calls on tech debt</title>
+    <link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
+    <guid isPermaLink="false">4f2b7baaa49c</guid>
+    <pubDate>2026-12-16T11:26:39+08:00</pubDate>
+    <description>Hacker News 热帖，245 分、163 条讨论，主题是产品落地。</description>
+    <category>Hacker News</category>
+  </item>
+  <item>
+    <title>Way faster lossless compression with LLMs</title>
+    <link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link>
+    <guid isPermaLink="false">380c7bcc277c</guid>
+    <pubDate>2026-12-16T09:42:12+08:00</pubDate>
+    <description>Hacker News 热帖，139 分、70 条讨论，主题是基础模型。</description>
+    <category>Hacker News</category>
+  </item>
+  <item>
+    <title>Can AI models think creatively? Scientists fed them fake universes to find out</title>
+    <link>https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/</link>
+    <guid isPermaLink="false">cba9dce13fc9</guid>
+    <pubDate>2026-12-16T09:02:34+08:00</pubDate>
+    <description>Hacker News 热帖，75 分、82 条讨论，主题是基础模型。</description>
+    <category>Hacker News</category>
+  </item>
+  <item>
+    <title>How Deutsche Telekom turns conversation into connection</title>
+    <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
+    <guid isPermaLink="false">5f7735c12dad</guid>
+    <pubDate>2026-12-16T08:00:00+08:00</pubDate>
+    <description>OpenAI发布新内容：How Deutsche Telekom，主题涉及编程、模型。</description>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>Gemini Decision 2</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
+    <guid isPermaLink="false">660c2cc01ba3</guid>
+    <pubDate>2026-12-16T06:07:20+08:00</pubDate>
+    <description>Hacker News 热帖，449 分、131 条讨论，主题是基础模型。</description>
+    <category>Hacker News</category>
+  </item>
+  <item>
+    <title>AI was cheap until we couldn't work without it</title>
+    <link>https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/</link>
+    <guid isPermaLink="false">05a619b57511</guid>
+    <pubDate>2026-12-16T05:57:34+08:00</pubDate>
+    <description>Hacker News 热帖，258 分、299 条讨论，主题是行业动态。</description>
+    <category>Hacker News</category>
+  </item>
   <item>
     <title>Sasha-xdd/llm-jailbreak-hub</title>
     <link>https://github.com/Sasha-xdd/llm-jailbreak-hub</link>
@@ -13,38 +109,6 @@
     <pubDate>2026-12-16T02:37:57.530137+08:00</pubDate>
     <description>新开源项目 Sasha-xdd/llm-jailbreak-hub，当前 115 星，涉及基础模型、智能体。</description>
     <category>GitHub</category>
-  </item>
-  <item>
-    <title>Carm1ne6/jailbreak-every-ai</title>
-    <link>https://github.com/Carm1ne6/jailbreak-every-ai</link>
-    <guid isPermaLink="false">838f2d29d5d3</guid>
-    <pubDate>2026-12-16T02:37:57.530127+08:00</pubDate>
-    <description>新开源项目 Carm1ne6/jailbreak-every-ai，当前 123 星，涉及基础模型、智能体。</description>
-    <category>GitHub</category>
-  </item>
-  <item>
-    <title>hg552/magpie-armor</title>
-    <link>https://github.com/hg552/magpie-armor</link>
-    <guid isPermaLink="false">2978d34cc9e1</guid>
-    <pubDate>2026-12-16T02:37:57.530119+08:00</pubDate>
-    <description>新开源项目 hg552/magpie-armor，当前 184 星，涉及安全与对齐。</description>
-    <category>GitHub</category>
-  </item>
-  <item>
-    <title>walidboulanouar/freefall</title>
-    <link>https://github.com/walidboulanouar/freefall</link>
-    <guid isPermaLink="false">fabc7d36dd96</guid>
-    <pubDate>2026-12-16T02:37:57.530048+08:00</pubDate>
-    <description>新开源项目 walidboulanouar/freefall，当前 4,732 星，涉及基础模型、智能体。</description>
-    <category>GitHub</category>
-  </item>
-  <item>
-    <title>苹果 visionOS 27.4 开发者预览版 Beta 发布</title>
-    <link>https://www.ithome.com/1/042/521.htm</link>
-    <guid isPermaLink="false">04eb1848fedd</guid>
-    <pubDate>2026-12-16T02:15:39+08:00</pubDate>
-    <description>IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g）…</description>
-    <category>IT之家</category>
   </item>
   <item>
     <title>Lyria 4: Evolving music generation into co-production</title>
@@ -63,14 +127,6 @@
     <category>Hugging Face</category>
   </item>
   <item>
-    <title>The judgement bubble</title>
-    <link>https://openai.com/index/the-judgement-bubble</link>
-    <guid isPermaLink="false">45b73411fa91</guid>
-    <pubDate>2026-12-16T02:00:00+08:00</pubDate>
-    <description>OpenAI发布新内容。</description>
-    <category>OpenAI</category>
-  </item>
-  <item>
     <title>Dynamic Weird Machine Programming</title>
     <link>https://openai.com/index/dynamic-weird-machine-programming</link>
     <guid isPermaLink="false">ec7a01c578a5</guid>
@@ -85,6 +141,14 @@
     <pubDate>2026-12-16T02:00:00+08:00</pubDate>
     <description>谷歌发布新内容：Google Flow，主题涉及生物、音乐。</description>
     <category>Google AI</category>
+  </item>
+  <item>
+    <title>The judgement bubble</title>
+    <link>https://openai.com/index/the-judgement-bubble</link>
+    <guid isPermaLink="false">45b73411fa91</guid>
+    <pubDate>2026-12-16T02:00:00+08:00</pubDate>
+    <description>OpenAI发布新内容。</description>
+    <category>OpenAI</category>
   </item>
   <item>
     <title>How Gemini 4 is helping scientists accelerate their research</title>
@@ -103,35 +167,11 @@
     <category>Hugging Face</category>
   </item>
   <item>
-    <title>谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业</title>
-    <link>https://www.ithome.com/1/042/513.htm</link>
-    <guid isPermaLink="false">37db74be6fee</guid>
-    <pubDate>2026-12-15T23:46:22+08:00</pubDate>
-    <description>IT之家 12 月 15 日消息，谷歌官方今日发布《AI 与经济图谱 2.0》研究报告， 分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去…</description>
-    <category>IT之家</category>
-  </item>
-  <item>
-    <title>OpenAI：2027 年将成为智能体企业元年</title>
-    <link>https://www.ithome.com/1/042/501.htm</link>
-    <guid isPermaLink="false">2398d8017db4</guid>
-    <pubDate>2026-12-15T23:32:08+08:00</pubDate>
-    <description>IT之家 12 月 15 日消息，OpenAI 今日发文称，2027 年将成为智能体企业元年，届时企业将围绕人类与 AI 智能体的工作模式，重新设计工作流程。</description>
-    <category>IT之家</category>
-  </item>
-  <item>
-    <title>《我爱我家》AI 续集因侵权下架：作者致歉称出于喜爱与怀念制作，已第一时间删除</title>
-    <link>https://www.ithome.com/1/042/494.htm</link>
-    <guid isPermaLink="false">cf06c187e214</guid>
-    <pubDate>2026-12-15T23:16:12+08:00</pubDate>
-    <description>IT之家 12 月 15 日消息，国内经典情景喜剧《我爱我家》最近迎来 AI 二创，网友用 AI 给这一剧集制作了续集内容。</description>
-    <category>IT之家</category>
-  </item>
-  <item>
-    <title>Perplexity: The Browser in the Agent API</title>
+    <title>Browser in the Agent API</title>
     <link>https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api</link>
     <guid isPermaLink="false">2613f53991d8</guid>
     <pubDate>2026-12-15T23:13:59+08:00</pubDate>
-    <description>Hacker News 热帖，59 分、33 条讨论，主题是智能体、产品落地。</description>
+    <description>Hacker News 热帖，91 分、57 条讨论，主题是智能体、产品落地。</description>
     <category>Hacker News</category>
   </item>
   <item>
@@ -141,22 +181,6 @@
     <pubDate>2026-12-15T23:13:08+08:00</pubDate>
     <description>Hugging Face发布新内容：Building Robust，主题涉及科研、搜索。</description>
     <category>Hugging Face</category>
-  </item>
-  <item>
-    <title>谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作</title>
-    <link>https://www.ithome.com/1/042/492.htm</link>
-    <guid isPermaLink="false">397627384eef</guid>
-    <pubDate>2026-12-15T23:03:48+08:00</pubDate>
-    <description>IT之家 12 月 15 日消息，谷歌宣布向全球面向 Android 和 iOS 平台用户免费开放 Gemini Live 的高级 AI 智能体功能…</description>
-    <category>IT之家</category>
-  </item>
-  <item>
-    <title>甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正</title>
-    <link>https://www.ithome.com/1/042/490.htm</link>
-    <guid isPermaLink="false">9f5d9ebafd0b</guid>
-    <pubDate>2026-12-15T23:01:42+08:00</pubDate>
-    <description>IT之家 12 月 15 日消息，甲骨文近日召开 2027 财年第二季度财报电话会议，该公司联席 CEO Clay Magouyrk 透露…</description>
-    <category>IT之家</category>
   </item>
   <item>
     <title>How scientists really use AI, according to new data</title>
@@ -171,16 +195,8 @@
     <link>https://go.dev/blog/llm-era</link>
     <guid isPermaLink="false">071efacee70b</guid>
     <pubDate>2026-12-15T22:53:47+08:00</pubDate>
-    <description>Hacker News 热帖，110 分、14 条讨论，主题是基础模型。</description>
+    <description>Hacker News 热帖，446 分、161 条讨论，主题是基础模型。</description>
     <category>Hacker News</category>
-  </item>
-  <item>
-    <title>Apple Home Collection 智能家居配件海外开售：含 LG 摄像头、门铃及智能门锁等</title>
-    <link>https://www.ithome.com/1/042/482.htm</link>
-    <guid isPermaLink="false">929bcb05416a</guid>
-    <pubDate>2026-12-15T22:38:54+08:00</pubDate>
-    <description>IT之家 12 月 15 日消息，在 10 月随 HomeView 发布之后，Apple Home Collection 智能家居配件直到今天才开始在苹果官网及线下零售店销售。</description>
-    <category>IT之家</category>
   </item>
   <item>
     <title>3 things we learned from 60 million AI interactions</title>
@@ -213,6 +229,14 @@
     <pubDate>2026-12-15T18:59:50+08:00</pubDate>
     <description>就在几天前，OpenAI发布新一代旗舰模型GPT-6.3 Astra，将单项任务的持续工作时间延长至24小时。</description>
     <category>量子位</category>
+  </item>
+  <item>
+    <title>Gemini Decision 2: A frontier decision model</title>
+    <link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</link>
+    <guid isPermaLink="false">8c9df161c6f2</guid>
+    <pubDate>2026-12-15T17:55:26+08:00</pubDate>
+    <description>DeepMind发布新内容：Gemini Decision，主题涉及多模态、模型。</description>
+    <category>DeepMind</category>
   </item>
   <item>
     <title>阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应</title>
@@ -303,30 +327,6 @@
     <category>量子位</category>
   </item>
   <item>
-    <title>Brazil's Nubank will provide an MCP server for AI agents</title>
-    <link>https://nu-mcp.nubank.com.br/?lang=en</link>
-    <guid isPermaLink="false">1b4ec16658ad</guid>
-    <pubDate>2026-12-15T09:24:02+08:00</pubDate>
-    <description>Hacker News 热帖，114 分、57 条讨论，主题是智能体。</description>
-    <category>Hacker News</category>
-  </item>
-  <item>
-    <title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
-    <link>https://huggingface.co/blog/diffusersjs</link>
-    <guid isPermaLink="false">966a65caada7</guid>
-    <pubDate>2026-12-15T08:00:00+08:00</pubDate>
-    <description>Hugging Face发布：Introducing Diffusers，主题涉及生物、科研。</description>
-    <category>Hugging Face</category>
-  </item>
-  <item>
-    <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
-    <link>https://huggingface.co/blog/phonon-small</link>
-    <guid isPermaLink="false">b5d5131c77c5</guid>
-    <pubDate>2026-12-15T08:00:00+08:00</pubDate>
-    <description>Hugging Face开源了：Text，主题涉及科研、语音。</description>
-    <category>Hugging Face</category>
-  </item>
-  <item>
     <title>Rook-1</title>
     <link>https://www.producthunt.com/products/staysecure-2</link>
     <guid isPermaLink="false">f3121224eacf</guid>
@@ -351,6 +351,38 @@
     <category>OpenAI</category>
   </item>
   <item>
+    <title>AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue</title>
+    <link>https://huggingface.co/papers/2612.11004</link>
+    <guid isPermaLink="false">ccb8ef274be8</guid>
+    <pubDate>2026-12-15T03:00:00+08:00</pubDate>
+    <description>HF 今日论文，方向涉及论文、语音。摘要见原文。</description>
+    <category>HF Daily Papers</category>
+  </item>
+  <item>
+    <title>Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation</title>
+    <link>https://huggingface.co/papers/2612.24800</link>
+    <guid isPermaLink="false">436932c24244</guid>
+    <pubDate>2026-12-15T03:00:00+08:00</pubDate>
+    <description>HF 今日论文，方向涉及论文。摘要见原文。</description>
+    <category>HF Daily Papers</category>
+  </item>
+  <item>
+    <title>Finding scientific opportunities for artificial intelligence</title>
+    <link>https://huggingface.co/papers/2612.23625</link>
+    <guid isPermaLink="false">2b7cf692e11f</guid>
+    <pubDate>2026-12-15T03:00:00+08:00</pubDate>
+    <description>HF 今日论文，摘要见原文。</description>
+    <category>HF Daily Papers</category>
+  </item>
+  <item>
+    <title>Hierarchical Policy Learning for Dexterous Manipulation: Status and Future</title>
+    <link>https://huggingface.co/papers/2612.24999</link>
+    <guid isPermaLink="false">a6290b4473c9</guid>
+    <pubDate>2026-12-15T03:00:00+08:00</pubDate>
+    <description>HF 今日论文，方向涉及强化学习。摘要见原文。</description>
+    <category>HF Daily Papers</category>
+  </item>
+  <item>
     <title>Wait till AI turns its attention to papers in the humanities and social sciences</title>
     <link>https://twitter.com/paulg/status/2132515722815316160</link>
     <guid isPermaLink="false">6f3396ec32a4</guid>
@@ -373,38 +405,6 @@
     <pubDate>2026-12-15T02:00:00+08:00</pubDate>
     <description>OpenAI发布新内容，主题涉及科研、搜索。</description>
     <category>OpenAI</category>
-  </item>
-  <item>
-    <title>Exploring AI-Assisted Privacy Vulnerability Discovery</title>
-    <link>https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/</link>
-    <guid isPermaLink="false">66de137861d1</guid>
-    <pubDate>2026-12-15T01:00:41+08:00</pubDate>
-    <description>Meta发布新内容：Exploring AI-Assisted，主题涉及安全。</description>
-    <category>Meta Engineering</category>
-  </item>
-  <item>
-    <title>LLM Memory Calculator</title>
-    <link>https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</link>
-    <guid isPermaLink="false">49836878ac79</guid>
-    <pubDate>2026-12-15T00:01:18+08:00</pubDate>
-    <description>Hacker News 热帖，149 分、28 条讨论，主题是基础模型。</description>
-    <category>Hacker News</category>
-  </item>
-  <item>
-    <title>Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</title>
-    <link>https://news.ycombinator.com/item?id=50891739</link>
-    <guid isPermaLink="false">e637d3542a91</guid>
-    <pubDate>2026-12-14T23:50:47+08:00</pubDate>
-    <description>Hacker News 热帖，78 分、44 条讨论，主题是智能体、产品落地。</description>
-    <category>Hacker News</category>
-  </item>
-  <item>
-    <title>Ask HN: How do you deal with AI anxiety?</title>
-    <link>https://news.ycombinator.com/item?id=50890747</link>
-    <guid isPermaLink="false">9038985ec299</guid>
-    <pubDate>2026-12-14T22:50:12+08:00</pubDate>
-    <description>Hacker News 热帖，660 分、736 条讨论，主题是行业动态。</description>
-    <category>Hacker News</category>
   </item>
 </channel>
 </rss>
