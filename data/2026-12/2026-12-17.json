@@ -1,0 +1,1094 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T12:53:47+08:00",
+ "count": 41,
+ "picks": [
+  "a08770f47ef2",
+  "4eb8194a7004",
+  "949d81ee1470"
+ ],
+ "items": [
+  {
+   "id": "5b3244459398",
+   "title": "Joker-x-dev/DeftHand",
+   "url": "https://github.com/Joker-x-dev/DeftHand",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent"
+   ],
+   "published_at": "2026-12-17T12:53:46.969662+08:00",
+   "heat": {
+    "stars": 95
+   },
+   "excerpt": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
+   "topics": [
+    "ai-agent",
+    "android",
+    "automation",
+    "jetpack-compose",
+    "kotlin",
+    "llm"
+   ],
+   "repo": "Joker-x-dev/DeftHand",
+   "summary_zh": "新开源项目 Joker-x-dev/DeftHand，当前 95 星，涉及基础模型、智能体。",
+   "summary_kind": "machine",
+   "score": 10.51,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "f3b4282a1f8b",
+   "title": "xuliang2024/lowb",
+   "url": "https://github.com/xuliang2024/lowb",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent",
+    "产品"
+   ],
+   "published_at": "2026-12-17T12:53:47.730393+08:00",
+   "heat": {
+    "stars": 83
+   },
+   "excerpt": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-pricing",
+    "ai-subscription",
+    "api-relay",
+    "chatgpt"
+   ],
+   "repo": "xuliang2024/lowb",
+   "summary_zh": "新开源项目 xuliang2024/lowb，当前 83 星，涉及基础模型、智能体。",
+   "summary_kind": "machine",
+   "score": 10.437,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "a08770f47ef2",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "source": "Google AI",
+   "source_id": "googleai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-17T00:00:00+08:00",
+   "heat": {},
+   "excerpt": "Gemini Titanium logo on a metallic blue background",
+   "summary_zh": "谷歌发布新内容：Gemini Titanium，主题涉及模型。",
+   "summary_kind": "machine",
+   "score": 9.581,
+   "related": [
+    {
+     "source": "DeepMind",
+     "title": "Advancing frontier cyber defense with Gemini Titanium",
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    },
+    {
+     "source": "Hacker News",
+     "title": "Gemini Titanium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    }
+   ],
+   "also_reported": 2
+  },
+  {
+   "id": "4eb8194a7004",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-17T07:02:25+08:00",
+   "heat": {
+    "points": 195,
+    "comments": 45
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50927560",
+   "summary_zh": "Hacker News 热帖，195 分、45 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 8.897,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "c18d2d13348b",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "DeepMind",
+   "source_id": "deepmind",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "产品",
+    "视频"
+   ],
+   "published_at": "2026-12-17T04:03:38+08:00",
+   "heat": {},
+   "excerpt": "Google launches Gemini Live 1 and Gemini Live Duplex 1 to power real-time, full-duplex audio and video conversations. Get the details.",
+   "summary_zh": "DeepMind发布新内容：Gemini Live，主题涉及视频、语音。",
+   "summary_kind": "machine",
+   "score": 8.816,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "63147797f78c",
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-16T23:54:59+08:00",
+   "heat": {
+    "points": 577,
+    "comments": 226
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50921426",
+   "summary_zh": "Hacker News 热帖，577 分、226 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 8.751,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "e221b2fc995f",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "产品"
+   ],
+   "published_at": "2026-12-16T08:00:00+08:00",
+   "heat": {},
+   "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "summary_zh": "OpenAI发布新内容：How Brex，主题涉及安全。",
+   "summary_kind": "machine",
+   "score": 7.155,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "c192f7a087c6",
+   "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+   "url": "https://huggingface.co/papers/2612.26190",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent",
+    "视频"
+   ],
+   "published_at": "2026-12-16T03:00:00+08:00",
+   "heat": {
+    "upvotes": 14
+   },
+   "excerpt": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive.",
+   "keywords": [
+    "Video Large Language Models (VideoLLMs)",
+    "agentic pipelines",
+    "LLM-based agents",
+    "self-evolving agentic data engine",
+    "video collection"
+   ],
+   "summary_zh": "HF 今日论文，方向涉及视频、智能体。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 7.005,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "a8f030be3f27",
+   "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+   "url": "https://huggingface.co/papers/2612.26079",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "Agent",
+    "论文",
+    "芯片"
+   ],
+   "published_at": "2026-12-16T03:00:00+08:00",
+   "heat": {
+    "upvotes": 11
+   },
+   "excerpt": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically.",
+   "keywords": [
+    "frontier AI agents",
+    "static visual reasoning",
+    "passive perception",
+    "manipulation",
+    "long-horizon planning"
+   ],
+   "summary_zh": "HF 今日论文，方向涉及智能体、推理。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 6.882,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "8fca7656449d",
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "source": "Hugging Face",
+   "source_id": "hfblog",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "融资"
+   ],
+   "published_at": "2026-12-16T20:20:44+08:00",
+   "heat": {},
+   "excerpt": "A Blog post by Hugging Face on Hugging Face",
+   "summary_zh": "Hugging Face发布新内容：Hugging Face Memo，主题涉及资本动向。",
+   "summary_kind": "machine",
+   "score": 6.431,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "f8c3f6817197",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "Hugging Face",
+   "source_id": "hfblog",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "开源"
+   ],
+   "published_at": "2026-12-16T08:00:00+08:00",
+   "heat": {},
+   "excerpt": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "summary_zh": "Hugging Face发布新内容：Faster，主题涉及科研、开源。",
+   "summary_kind": "machine",
+   "score": 5.724,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "949d81ee1470",
+   "title": "李连杰，已经在用Seedance 2.6了！",
+   "url": "https://www.qbitai.com/2026/12/517567.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "产品",
+    "视频"
+   ],
+   "published_at": "2026-12-16T18:43:47+08:00",
+   "heat": {},
+   "excerpt": "就在刚刚，字节在今年的火山引擎FORCE大会上，正式发布了新一代视频生成模型—— Seedance 2.6 。",
+   "summary_zh": "就在刚刚，字节在今年的火山引擎FORCE大会上，正式发布了新一代视频生成模型—— Seedance 2.6 。",
+   "summary_kind": "excerpt",
+   "score": 4.74,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "7b5489e63151",
+   "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+   "url": "https://www.qbitai.com/2026/12/517585.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-16T18:42:32+08:00",
+   "heat": {},
+   "excerpt": "单看官方放出的街景演示，确实丝滑得挑不出什么毛病。毕竟过去一年里，AI海报再惊艳，运营一句“换道菜、改个价”，就得推倒重抽。",
+   "summary_zh": "单看官方放出的街景演示，确实丝滑得挑不出什么毛病。",
+   "summary_kind": "excerpt",
+   "score": 4.739,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "973f9ae92076",
+   "title": "三星公布 AI 与通用内存路线图：2030 年前过渡到 DDR6/LPDDR7，警告 KV Cache 或耗尽全球 DRAM 和 NAND 供应",
+   "url": "https://www.ithome.com/1/043/332.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-17T12:21:45+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 17 日消息，三星公布了其在 AI 与通用内存领域的规划，确认将在 2030 年前推出 DDR6 与 LPDDR7，并介绍了 HBM5 内存及各类定制化设计方案。 当地时间 12 月 16 日，在第七届人工智能半导体未来技术大会（AISFC）上，三星常务董事崔璋石透露， AI 内存的需求正以空前的规模增长。 据崔璋石介绍，每日的 Token 消耗量已从 2026 年 1 月的 230 万亿个激增至 2026 年 12 月的 500 万亿个。其背后的原因是成本：随着 Token 生成成本的降低，其消耗率随之上升，而上述数据甚至还未将各大企业内部生成的 Token 计算在内。",
+   "summary_zh": "IT之家 12 月 17 日消息，三星公布了其在 AI 与通用内存领域的规划，确认将在 2030 年前推出 DDR6 与 LPDDR7，并介绍了 HBM5 内存及各类定制化设计方案。",
+   "summary_kind": "excerpt",
+   "score": 3.969,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "5f7ce3b4c4a1",
+   "title": "kendrekaran/glide",
+   "url": "https://github.com/kendrekaran/glide",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent",
+    "开源"
+   ],
+   "published_at": "2026-12-17T12:53:46.969673+08:00",
+   "heat": {
+    "stars": 71
+   },
+   "excerpt": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+   "topics": [
+    "accessibility",
+    "ai-agent",
+    "computer-use",
+    "llm",
+    "macos",
+    "swift"
+   ],
+   "repo": "kendrekaran/glide",
+   "summary_zh": "新开源项目 kendrekaran/glide，当前 71 星，涉及基础模型、智能体。",
+   "summary_kind": "machine",
+   "score": 10.352,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "0782dc2b033a",
+   "title": "SaschaHeyer/model-bunker",
+   "url": "https://github.com/SaschaHeyer/model-bunker",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent"
+   ],
+   "published_at": "2026-12-17T12:53:46.969706+08:00",
+   "heat": {
+    "stars": 70
+   },
+   "excerpt": "Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.",
+   "topics": [
+    "agent-skills",
+    "gemma4",
+    "llama-cpp",
+    "llm",
+    "local-ai",
+    "ollama"
+   ],
+   "repo": "SaschaHeyer/model-bunker",
+   "summary_zh": "新开源项目 SaschaHeyer/model-bunker，当前 70 星，涉及基础模型、智能体。",
+   "summary_kind": "machine",
+   "score": 10.344,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "f48bdd6fa894",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-17T04:07:25+08:00",
+   "heat": {
+    "points": 265,
+    "comments": 104
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50925298",
+   "summary_zh": "Hacker News 热帖，265 分、104 条讨论，主题是基础模型。",
+   "summary_kind": "machine",
+   "score": 8.743,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "b7ec6400ecfb",
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "url": "https://www.allstate.com/serviceupdate",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "产品"
+   ],
+   "published_at": "2026-12-17T00:22:03+08:00",
+   "heat": {
+    "points": 458,
+    "comments": 348
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50921788",
+   "summary_zh": "Hacker News 热帖，458 分、348 条讨论，主题是产品落地。",
+   "summary_kind": "machine",
+   "score": 8.662,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "ed6e0d7fb35e",
+   "title": "AI undermines decades of research on effective problem solving",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-17T00:23:17+08:00",
+   "heat": {
+    "points": 423,
+    "comments": 190
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50921804",
+   "summary_zh": "Hacker News 热帖，423 分、190 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 8.618,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "1e5d37b4eb06",
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-16T19:02:32+08:00",
+   "heat": {
+    "points": 561,
+    "comments": 341
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50917761",
+   "summary_zh": "Hacker News 热帖，561 分、341 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 8.269,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "a1d4db3cd919",
+   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "论文"
+   ],
+   "published_at": "2026-12-17T00:53:55+08:00",
+   "heat": {
+    "points": 214,
+    "comments": 89
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50922254",
+   "summary_zh": "Hacker News 热帖，214 分、89 条讨论，主题是基础模型、研究与论文。",
+   "summary_kind": "machine",
+   "score": 8.268,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "2213a788893a",
+   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-17T00:24:50+08:00",
+   "heat": {
+    "points": 202,
+    "comments": 200
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50921838",
+   "summary_zh": "Hacker News 热帖，202 分、200 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 8.186,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "5e15f38982c7",
+   "title": "Grounding Dexterous World Action Models in Physical Representations",
+   "url": "https://huggingface.co/papers/2612.24998",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "视频"
+   ],
+   "published_at": "2026-12-15T03:00:00+08:00",
+   "heat": {
+    "upvotes": 9
+   },
+   "excerpt": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly.",
+   "keywords": [
+    "world action models (WAMs)",
+    "robot policies",
+    "video generators",
+    "dexterous manipulation",
+    "dexterous hands"
+   ],
+   "summary_zh": "HF 今日论文，方向涉及机器人、视频。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 6.009,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "f5e9ce2e034f",
+   "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+   "url": "https://huggingface.co/papers/2612.24625",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent"
+   ],
+   "published_at": "2026-12-15T03:00:00+08:00",
+   "heat": {
+    "upvotes": 9
+   },
+   "excerpt": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, overwrite older entr…",
+   "summary_zh": "HF 今日论文，方向涉及模型、Agent。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 6.009,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "9955eb4fdbc8",
+   "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+   "url": "https://huggingface.co/papers/2612.21936",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "论文",
+    "安全"
+   ],
+   "published_at": "2026-12-14T03:00:00+08:00",
+   "heat": {
+    "upvotes": 19
+   },
+   "excerpt": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance do…",
+   "summary_zh": "HF 今日论文，方向涉及论文、安全。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 5.992,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "b6c8363d7c72",
+   "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+   "url": "https://huggingface.co/papers/2612.24280",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent"
+   ],
+   "published_at": "2026-12-15T03:00:00+08:00",
+   "heat": {
+    "upvotes": 7
+   },
+   "excerpt": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap.",
+   "keywords": [
+    "LLM multi-agent systems",
+    "hidden-profile trap",
+    "echo dependence",
+    "back-channel",
+    "8-byte fingerprints"
+   ],
+   "summary_zh": "HF 今日论文，方向涉及智能体。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 5.9,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "7fbc2f3834d2",
+   "title": "Theta: A Foundation Model of Neural Networks",
+   "url": "https://huggingface.co/papers/2612.25075",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "图像"
+   ],
+   "published_at": "2026-12-15T03:00:00+08:00",
+   "heat": {
+    "upvotes": 6
+   },
+   "excerpt": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly.",
+   "keywords": [
+    "foundation model",
+    "transformer autoencoders",
+    "weight tokens",
+    "open-weight models",
+    "neural network weights"
+   ],
+   "summary_zh": "HF 今日论文，方向涉及代码。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 5.834,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "51f41087ed9f",
+   "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+   "url": "https://huggingface.co/papers/2612.22634",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent",
+    "论文"
+   ],
+   "published_at": "2026-12-14T03:00:00+08:00",
+   "heat": {
+    "upvotes": 11
+   },
+   "excerpt": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks.",
+   "keywords": [
+    "agentic systems",
+    "System-One decision models",
+    "agent-native benchmark",
+    "agent lifecycle",
+    "skill selection"
+   ],
+   "summary_zh": "HF 今日论文，方向涉及智能体、基准测试。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 5.756,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "fbf52aaf8bcb",
+   "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+   "url": "https://www.qbitai.com/2026/12/517538.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "芯片"
+   ],
+   "published_at": "2026-12-16T17:43:28+08:00",
+   "heat": {},
+   "excerpt": "这句话的背后是芯片制造的高风险与高门槛。一颗先进制程芯片，流片一次上千万美元，周期几个月。前期设计出错，这批几千万美元的晶圆可能就直接变成了一堆“昂贵的沙子”，只能推倒重来，很多初创企业就是因为一次流片失败而资金链断裂，直接倒闭。",
+   "summary_zh": "这句话的背后是芯片制造的高风险与高门槛。一颗先进制程芯片，流片一次上千万美元，周期几个月。前期设计出错，这批几千万美元的晶圆可能就直接变成了一堆“昂贵的沙子”，只能推倒重来…",
+   "summary_kind": "excerpt",
+   "score": 4.691,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "db966f25e8e6",
+   "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+   "url": "https://www.qbitai.com/2026/12/517531.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品"
+   ],
+   "published_at": "2026-12-16T15:33:27+08:00",
+   "heat": {},
+   "excerpt": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+   "summary_zh": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+   "summary_kind": "excerpt",
+   "score": 4.59,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "654a4f78b10b",
+   "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+   "url": "https://www.qbitai.com/2026/12/517527.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品"
+   ],
+   "published_at": "2026-12-16T15:17:20+08:00",
+   "heat": {},
+   "excerpt": "华为云与上海任意门科技有限公司（简称“任意门”）、上海元汐星频通信科技有限公司（简称“元汐”）联合发布多场景交互AI硬件解决方案，该方案落地的首款AI硬件“元力星星”在发布会上亮相。",
+   "summary_zh": "华为云与上海任意门科技有限公司（简称“任意门”）、上海元汐星频通信科技有限公司（简称“元汐”）联合发布多场景交互AI硬件解决方案，该方案落地的首款AI硬件“元力星星”在发布会上亮相。",
+   "summary_kind": "excerpt",
+   "score": 4.578,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "53c30bd09677",
+   "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+   "url": "https://www.qbitai.com/2026/12/517519.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "开源"
+   ],
+   "published_at": "2026-12-16T09:45:06+08:00",
+   "heat": {},
+   "excerpt": "它不仅逻辑跟Skydive一模一样，而且完全开放，能直接在 Mac、Windows 和 Linux 三端跑起来。",
+   "summary_zh": "它不仅逻辑跟Skydive一模一样，而且完全开放，能直接在 Mac、Windows 和 Linux 三端跑起来。",
+   "summary_kind": "excerpt",
+   "score": 4.355,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "3e45d4fed636",
+   "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+   "url": "https://www.qbitai.com/2026/12/517511.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "Agent",
+    "芯片"
+   ],
+   "published_at": "2026-12-16T09:18:27+08:00",
+   "heat": {},
+   "excerpt": "刚刚，SemiAnalysis公布了OpenAI首款自研AI芯片Jalapeño （墨西哥辣椒） 的首份AgentX成绩。",
+   "summary_zh": "刚刚，SemiAnalysis公布了OpenAI首款自研AI芯片Jalapeño （墨西哥辣椒） 的首份AgentX成绩。",
+   "summary_kind": "excerpt",
+   "score": 4.339,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "fbf2a4751006",
+   "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+   "url": "https://www.qbitai.com/2026/12/517503.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "产品"
+   ],
+   "published_at": "2026-12-16T08:30:35+08:00",
+   "heat": {},
+   "excerpt": "2026年，OpenAI在 GPT-6 Astra 中引入循环深度；智谱也在11月23日发布的 GLM-5.4 中，将 LoopTransformer 放进750B模型。",
+   "summary_zh": "2026年，OpenAI在 GPT-6 Astra 中引入循环深度；智谱也在11月23日发布的 GLM-5.4 中，将 LoopTransformer 放进750B模型。",
+   "summary_kind": "excerpt",
+   "score": 4.31,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "76732f35aff9",
+   "title": "影响 31 个品牌、303 款显示器！研究员借助 AI 撕开 HDMI 保护，成功录制 4K Netflix 视频",
+   "url": "https://www.ithome.com/1/043/329.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "开源",
+    "产品",
+    "视频"
+   ],
+   "published_at": "2026-12-17T11:56:24+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 17 日消息，科技媒体 Wccftech 昨日（12 月 16 日）发布博文，报道称开发者 Xusheng Li 借助 AI 工具， 在公开的显示器固件中发现了 HDCP 加密密钥，涉及 31 个品牌的 303 款显示器型号。 IT之家查询公开资料，Xusheng Li 是私营网络安全公司 Vector 35 的软件工程师和安全研究员，也是逆向工程工具 Binary Ninja 的核心开发者之一，负责调试器的开发，包括集成时间旅行调试（TTD）。 目前公开的个人主页、学术文献、GitHub 与新闻报道中，该开发者均使用 Xusheng Li 英文拼音方式，暂未查询到公开的中文汉字姓名。",
+   "summary_zh": "IT之家 12 月 17 日消息，科技媒体 Wccftech 昨日（12 月 16 日）发布博文，报道称开发者 Xusheng Li 借助 AI 工具…",
+   "summary_kind": "excerpt",
+   "score": 3.943,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "db33a3446955",
+   "title": "阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式，号称实现银幕级质感成片交付",
+   "url": "https://www.ithome.com/1/043/324.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "产品",
+    "视频"
+   ],
+   "published_at": "2026-12-17T11:39:04+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 17 日消息，12 月 16 日晚，阿里巴巴新一代视频大模型 HappyWan 上线 4K 与 4K HDR 模式，虎鲸文娱旗下 AI 影视内容制作与管理平台鲸锐 AI 同步联合首发接入。 根据介绍，本次模型升级面向影视与品牌广告等场景，支持 原生 UHD 和 DCI 4K 直出 ，既能适配电视 / 大屏的 16:9，也能适配影院的更宽画幅。用户登录鲸锐 AI 平台，即可将 HappyWan 原生 4K 能力带入 AI 影视制作流程，配合鲸锐 AI 平台的精准控制与专业后期处理套件共同使用，能更高质量实现 银幕级质感成片交付 。",
+   "summary_zh": "IT之家 12 月 17 日消息，12 月 16 日晚，阿里巴巴新一代视频大模型 HappyWan 上线 4K 与 4K HDR 模式…",
+   "summary_kind": "excerpt",
+   "score": 3.926,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "4c5e8e8d1d68",
+   "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+   "url": "https://www.ithome.com/1/043/322.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品",
+    "安全"
+   ],
+   "published_at": "2026-12-17T11:26:49+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 17 日消息，据央视新闻今日报道，市场监管总局批准发布《机器人产品标识码》国家标准， 于 2027 年 2 月 1 日起实施 。 随着产业快速发展，工业、服务、特种机器人广泛应用于生产生活各类场景。由于产品类型多样、技术形态差异大、应用领域相互交叉，质量追溯与安全监管面临突出挑战。 针对上述行业痛点，该标准明确了机器人产品标识码的编制原则，规定了标识码编码规则、标识方式和标识位置等要求。",
+   "summary_zh": "IT之家 12 月 17 日消息，据央视新闻今日报道，市场监管总局批准发布《机器人产品标识码》国家标准， 于 2027 年 2 月 1 日起实施 。",
+   "summary_kind": "excerpt",
+   "score": 3.913,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "b65c4c83d349",
+   "title": "让汽车知道乘客“困不困”，奥迪新专利拟用头枕监测脑电波",
+   "url": "https://www.ithome.com/1/043/320.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-17T11:25:10+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 17 日消息，当地时间 16 日，据外媒 Carscoops 报道，奥迪 12 月 3 日公布了一份专利申请，提出利用汽车头枕上的传感器监测乘员的脑电波，根据乘员的精神状态调整车内设置。 这项专利申请名为“评估乘客某项生命体征的方法、系统及机动车”。根据申请文件，头枕上的传感器用于采集脑电信号，生成脑电图（EEG），车内摄像头则负责识别乘员的行为。系统结合两者采集的数据，判断乘员 是否困倦、紧张、放松或注意力集中 ，但无法读取具体想法。 例如，乘员看书时，如果脑电活动显示乘员有了睡意， 车辆可以调亮车内灯光，帮助乘员集中注意力，也可以调暗灯光，方便乘员休息 。",
+   "summary_zh": "IT之家 12 月 17 日消息，当地时间 16 日，据外媒 Carscoops 报道，奥迪 12 月 3 日公布了一份专利申请，提出利用汽车头枕上的传感器监测乘员的脑电波…",
+   "summary_kind": "excerpt",
+   "score": 3.912,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "3ba59ab0a28c",
+   "title": "Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务",
+   "url": "https://www.ithome.com/1/043/311.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "Agent",
+    "语音",
+    "多模态"
+   ],
+   "published_at": "2026-12-17T11:20:55+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 17 日消息，正如今年秋季早些时候官方所承诺的那样，Meta 的 AI 智能体 Muse 现已开始向 Meta 智能眼镜推送。该功能初期将以测试版（Beta）形式面向美国用户开放，允许智能眼镜佩戴者像在其他设备上一样，通过自然语音对话与 Muse 进行交互。 该智能体将通过唤醒词激活，用户可以为自己的 Muse 自定义任意名称。此外，它还能访问用户在其他设备上的对话历史记录，并知晓当前已有哪些可用的连接器（第三方服务接口）。 据IT之家了解，在引入 Muse 之前，Meta 的智能眼镜已经通过多模态和对话功能提供了 AI 辅助。但 Muse 带来了更强的个性化体验、跨设备的对话连续性，以及连接第三方服务的能力。",
+   "summary_zh": "IT之家 12 月 17 日消息，正如今年秋季早些时候官方所承诺的那样，Meta 的 AI 智能体 Muse 现已开始向 Meta 智能眼镜推送。",
+   "summary_kind": "excerpt",
+   "score": 3.908,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "d5d985695e95",
+   "title": "黄仁勋绯闻女主“休假”后，英伟达提拔新副总接手",
+   "url": "https://www.ithome.com/1/043/310.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品",
+    "芯片"
+   ],
+   "published_at": "2026-12-17T11:20:50+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 17 日消息，彭博社今天（12 月 17 日）发布博文，报道称 在副总裁金伯利 · 鲍威尔（Kimberly Powell）与首席执行官黄仁勋的婚外情曝光后 ， 英伟达已将她的部分职责暂时交由其他高管接手。 IT之家援引博文介绍，在婚外情曝光前，鲍威尔负责英伟达的全球医疗保健业务，包括加速计算、AI 和可视化的硬件与软件平台，这些平台支撑医疗影像、生命科学、药物研发和医疗分析等生态。 在婚外情曝光之后， 鲍威尔处于自愿休假状态 。而根据领英（LinkedIn）上的最新动态，罗里 · 凯莱赫（Rory Kelleher）已接手鲍威尔的相关工作。",
+   "summary_zh": "IT之家 12 月 17 日消息，彭博社今天（12 月 17 日）发布博文，报道称 在副总裁金伯利 · 鲍威尔（Kimberly Powell）与首席执行官黄仁勋的婚外情曝光后…",
+   "summary_kind": "excerpt",
+   "score": 3.908,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "b18e220ce93a",
+   "title": "腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型",
+   "url": "https://www.ithome.com/1/043/296.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "Agent",
+    "产品"
+   ],
+   "published_at": "2026-12-17T11:06:40+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 17 日消息，腾讯混元今天（17 日）上午宣布推出支持 Agentic 创作的专业图像生成模型 ——Hy Image 3.5（混元图像 3.5），这是一款可实现精准编辑的高性价比专业级生图模型，在可控性、一致性和交付质量上全面提升。腾讯内部盲测显示，Hy Image3.5 较上一代 Hy Image3.5 preview 综合能力提升超过 30%。 Hy Image3.5 支持文生图和图生图，单次最多可上传 5 张图作为参考，多种尺寸比例输出，最高 2K 分辨率，并支持基于历史上下文的连续创作与编辑。模型面向专业级视觉设计场景，图生图和文生图等基础能力全面升级，并新增 透明生成、组图生成、视觉指代 三项新能力。",
+   "summary_zh": "IT之家 12 月 17 日消息，腾讯混元今天（17 日）上午宣布推出支持 Agentic 创作的专业图像生成模型 ——Hy Image 3.5（混元图像 3.5）…",
+   "summary_kind": "excerpt",
+   "score": 3.894,
+   "related": [],
+   "also_reported": 0
+  }
+ ]
+}
