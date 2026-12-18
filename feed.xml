@@ -5,333 +5,365 @@
   <link>https://example.github.io/ai-radar/</link>
   <description>每日 AI 事件与项目聚合</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 17 Dec 2026 12:53:47 +0800</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 12:13:08 +0800</lastBuildDate>
   <item>
-    <title>xuliang2024/lowb</title>
-    <link>https://github.com/xuliang2024/lowb</link>
-    <guid isPermaLink="false">f3b4282a1f8b</guid>
-    <pubDate>2026-12-17T12:53:47.730393+08:00</pubDate>
-    <description>新开源项目 xuliang2024/lowb，当前 83 星，涉及基础模型、智能体。</description>
+    <title>kyegomez/Open-Neon</title>
+    <link>https://github.com/kyegomez/Open-Neon</link>
+    <guid isPermaLink="false">a9a07a3759cb</guid>
+    <pubDate>2026-12-18T12:13:08.511054+08:00</pubDate>
+    <description>新开源项目 kyegomez/Open-Neon，当前 107 星，涉及基础模型。</description>
     <category>GitHub</category>
   </item>
   <item>
-    <title>SaschaHeyer/model-bunker</title>
-    <link>https://github.com/SaschaHeyer/model-bunker</link>
-    <guid isPermaLink="false">0782dc2b033a</guid>
-    <pubDate>2026-12-17T12:53:46.969706+08:00</pubDate>
-    <description>新开源项目 SaschaHeyer/model-bunker，当前 70 星，涉及基础模型、智能体。</description>
+    <title>deepfates/inky</title>
+    <link>https://github.com/deepfates/inky</link>
+    <guid isPermaLink="false">41a4b2fa63dd</guid>
+    <pubDate>2026-12-18T12:13:07.915823+08:00</pubDate>
+    <description>新开源项目 deepfates/inky，当前 65 星，涉及基础模型、产品落地。</description>
     <category>GitHub</category>
   </item>
   <item>
-    <title>kendrekaran/glide</title>
-    <link>https://github.com/kendrekaran/glide</link>
-    <guid isPermaLink="false">5f7ce3b4c4a1</guid>
-    <pubDate>2026-12-17T12:53:46.969673+08:00</pubDate>
-    <description>新开源项目 kendrekaran/glide，当前 71 星，涉及基础模型、智能体。</description>
+    <title>NHTanvir/awesome-ai-dev-tools</title>
+    <link>https://github.com/NHTanvir/awesome-ai-dev-tools</link>
+    <guid isPermaLink="false">8baf0650c359</guid>
+    <pubDate>2026-12-18T12:13:07.915812+08:00</pubDate>
+    <description>新开源项目 NHTanvir/awesome-ai-dev-tools，当前 66 星，涉及智能体、产品落地。</description>
     <category>GitHub</category>
   </item>
   <item>
-    <title>Joker-x-dev/DeftHand</title>
-    <link>https://github.com/Joker-x-dev/DeftHand</link>
-    <guid isPermaLink="false">5b3244459398</guid>
-    <pubDate>2026-12-17T12:53:46.969662+08:00</pubDate>
-    <description>新开源项目 Joker-x-dev/DeftHand，当前 95 星，涉及基础模型、智能体。</description>
+    <title>zach0028/oxil</title>
+    <link>https://github.com/zach0028/oxil</link>
+    <guid isPermaLink="false">3431c0d6e85b</guid>
+    <pubDate>2026-12-18T12:13:07.915803+08:00</pubDate>
+    <description>新开源项目 zach0028/oxil，当前 67 星，涉及基础模型、产品落地。</description>
     <category>GitHub</category>
   </item>
   <item>
-    <title>三星公布 AI 与通用内存路线图：2030 年前过渡到 DDR6/LPDDR7，警告 KV Cache 或耗尽全球 DRAM 和 NAND 供应</title>
-    <link>https://www.ithome.com/1/043/332.htm</link>
-    <guid isPermaLink="false">973f9ae92076</guid>
-    <pubDate>2026-12-17T12:21:45+08:00</pubDate>
-    <description>IT之家 12 月 17 日消息，三星公布了其在 AI 与通用内存领域的规划，确认将在 2030 年前推出 DDR6 与 LPDDR7，并介绍了 HBM5 内存及各类定制化设计方案。</description>
+    <title>Abhishek764/opensky</title>
+    <link>https://github.com/Abhishek764/opensky</link>
+    <guid isPermaLink="false">e1f40956fc1e</guid>
+    <pubDate>2026-12-18T12:13:07.915790+08:00</pubDate>
+    <description>新开源项目 Abhishek764/opensky，当前 71 星，涉及基础模型、智能体。</description>
+    <category>GitHub</category>
+  </item>
+  <item>
+    <title>ChatGPT 智能体 Dots 登陆苹果 Apple Watch</title>
+    <link>https://www.ithome.com/1/043/973.htm</link>
+    <guid isPermaLink="false">335296da765b</guid>
+    <pubDate>2026-12-18T12:11:31+08:00</pubDate>
+    <description>IT之家 12 月 18 日消息，今年 9 月，OpenAI 推出新型常驻 AI 智能体 Dots，可全天候为用户工作。</description>
     <category>IT之家</category>
   </item>
   <item>
-    <title>影响 31 个品牌、303 款显示器！研究员借助 AI 撕开 HDMI 保护，成功录制 4K Netflix 视频</title>
-    <link>https://www.ithome.com/1/043/329.htm</link>
-    <guid isPermaLink="false">76732f35aff9</guid>
-    <pubDate>2026-12-17T11:56:24+08:00</pubDate>
-    <description>IT之家 12 月 17 日消息，科技媒体 Wccftech 昨日（12 月 16 日）发布博文，报道称开发者 Xusheng Li 借助 AI 工具…</description>
+    <title>湖北重拳整治涉企网络黑嘴：一批 AI 造假抹黑、恶意拉踩账号依法遭罚</title>
+    <link>https://www.ithome.com/1/043/946.htm</link>
+    <guid isPermaLink="false">137869e29ec4</guid>
+    <pubDate>2026-12-18T11:55:17+08:00</pubDate>
+    <description>IT之家 12 月 18 日消息，“网信湖北”公众号今天（12 月 18 日）公布了“清朗荆楚 · 优化营商网络环境整治恶意炒作涉企信息”专项行动治理成果…</description>
     <category>IT之家</category>
   </item>
   <item>
-    <title>阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式，号称实现银幕级质感成片交付</title>
-    <link>https://www.ithome.com/1/043/324.htm</link>
-    <guid isPermaLink="false">db33a3446955</guid>
-    <pubDate>2026-12-17T11:39:04+08:00</pubDate>
-    <description>IT之家 12 月 17 日消息，12 月 16 日晚，阿里巴巴新一代视频大模型 HappyWan 上线 4K 与 4K HDR 模式…</description>
+    <title>好莱坞影星本 · 阿弗莱克认为 AI 并无意识：说到底只是浮点运算、线性代数</title>
+    <link>https://www.ithome.com/1/043/940.htm</link>
+    <guid isPermaLink="false">d6315111464c</guid>
+    <pubDate>2026-12-18T11:53:31+08:00</pubDate>
+    <description>IT之家 12 月 18 日消息，据《商业内幕》报道，当地时间 16 日，主业是演戏、业余爱好是钻研 AI 的好莱坞影星本 · 阿弗莱克在播客节目中谈到了 AI 模型究竟有没有感知能力的争议。</description>
     <category>IT之家</category>
   </item>
   <item>
-    <title>机器人将有数字身份，《机器人产品标识码》国标正式发布</title>
-    <link>https://www.ithome.com/1/043/322.htm</link>
-    <guid isPermaLink="false">4c5e8e8d1d68</guid>
-    <pubDate>2026-12-17T11:26:49+08:00</pubDate>
-    <description>IT之家 12 月 17 日消息，据央视新闻今日报道，市场监管总局批准发布《机器人产品标识码》国家标准， 于 2027 年 2 月 1 日起实施 。</description>
+    <title>比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书</title>
+    <link>https://www.ithome.com/1/043/939.htm</link>
+    <guid isPermaLink="false">0a007e76d489</guid>
+    <pubDate>2026-12-18T11:52:01+08:00</pubDate>
+    <description>IT之家 12 月 18 日消息，开发者 @openmys 今天（12 月 18 日）在 X 平台发布推文， 宣布开源 Poki 智能体项目，是一款在 iPhone 上运行的开源智能体项目…</description>
     <category>IT之家</category>
   </item>
   <item>
-    <title>让汽车知道乘客“困不困”，奥迪新专利拟用头枕监测脑电波</title>
-    <link>https://www.ithome.com/1/043/320.htm</link>
-    <guid isPermaLink="false">b65c4c83d349</guid>
-    <pubDate>2026-12-17T11:25:10+08:00</pubDate>
-    <description>IT之家 12 月 17 日消息，当地时间 16 日，据外媒 Carscoops 报道，奥迪 12 月 3 日公布了一份专利申请，提出利用汽车头枕上的传感器监测乘员的脑电波…</description>
+    <title>AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办</title>
+    <link>https://www.ithome.com/1/043/936.htm</link>
+    <guid isPermaLink="false">506e65cdbfab</guid>
+    <pubDate>2026-12-18T11:45:33+08:00</pubDate>
+    <description>IT之家 12 月 18 日消息，火山引擎和赛力斯投资的赛豆科技 AIVA 宣布，将于 12 月 21 日 14:00 举行“AIVA 生命进化日”活动…</description>
     <category>IT之家</category>
   </item>
   <item>
-    <title>Muse AI 智能体登陆 Meta 智能眼镜，支持语音唤醒、连接第三方服务</title>
-    <link>https://www.ithome.com/1/043/311.htm</link>
-    <guid isPermaLink="false">3ba59ab0a28c</guid>
-    <pubDate>2026-12-17T11:20:55+08:00</pubDate>
-    <description>IT之家 12 月 17 日消息，正如今年秋季早些时候官方所承诺的那样，Meta 的 AI 智能体 Muse 现已开始向 Meta 智能眼镜推送。</description>
+    <title>地平线余凯发布征程 7P 智驾芯片：迈向 L4 级自动驾驶的超级计算平台，2027 年推向市场</title>
+    <link>https://www.ithome.com/1/043/934.htm</link>
+    <guid isPermaLink="false">1e0dd1ab8943</guid>
+    <pubDate>2026-12-18T11:36:27+08:00</pubDate>
+    <description>IT之家 12 月 18 日消息，2026 地平线技术生态大会于今日（12 月 18 日）举行，地平线创始人兼 CEO 余凯正式发布 征程 7P 智驾芯片 。</description>
     <category>IT之家</category>
   </item>
   <item>
-    <title>黄仁勋绯闻女主“休假”后，英伟达提拔新副总接手</title>
-    <link>https://www.ithome.com/1/043/310.htm</link>
-    <guid isPermaLink="false">d5d985695e95</guid>
-    <pubDate>2026-12-17T11:20:50+08:00</pubDate>
-    <description>IT之家 12 月 17 日消息，彭博社今天（12 月 17 日）发布博文，报道称 在副总裁金伯利 · 鲍威尔（Kimberly Powell）与首席执行官黄仁勋的婚外情曝光后…</description>
+    <title>Mistral 预览 DeepSeek V4.1 Flash 1214 同档性能模型，仅需 55% 参数</title>
+    <link>https://www.ithome.com/1/043/930.htm</link>
+    <guid isPermaLink="false">a071af473f0a</guid>
+    <pubDate>2026-12-18T11:26:05+08:00</pubDate>
+    <description>IT之家 12 月 18 日消息，法国人工智能企业 Mistral AI 当地时间 17 日发布了其最新高效开源模型 Mistral 5 Nano / Flash 的预览版。</description>
     <category>IT之家</category>
   </item>
   <item>
-    <title>腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型</title>
-    <link>https://www.ithome.com/1/043/296.htm</link>
-    <guid isPermaLink="false">b18e220ce93a</guid>
-    <pubDate>2026-12-17T11:06:40+08:00</pubDate>
-    <description>IT之家 12 月 17 日消息，腾讯混元今天（17 日）上午宣布推出支持 Agentic 创作的专业图像生成模型 ——Hy Image 3.5（混元图像 3.5）…</description>
+    <title>美国一男子听信 Grok 赌博建议输光积蓄后自杀，遗属把 xAI 告上法庭</title>
+    <link>https://www.ithome.com/1/043/929.htm</link>
+    <guid isPermaLink="false">9580d71a04b9</guid>
+    <pubDate>2026-12-18T11:25:59+08:00</pubDate>
+    <description>IT之家 12 月 18 日消息，据彭博社报道，美国马里兰州 27 岁男子理查德 · 韦布五世的家人将马斯克旗下的 xAI 告上法庭，称其 听信聊天机器人 Grok 的赌博建议…</description>
     <category>IT之家</category>
   </item>
   <item>
-    <title>Show HN: I'm 80 and built a wisdom playground with AI</title>
-    <link>https://wisdomtable.ai/</link>
-    <guid isPermaLink="false">4eb8194a7004</guid>
-    <pubDate>2026-12-17T07:02:25+08:00</pubDate>
-    <description>Hacker News 热帖，195 分、45 条讨论，主题是行业动态。</description>
-    <category>Hacker News</category>
-  </item>
-  <item>
-    <title>Gemini Live 1 and Gemini Live Duplex 1</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
-    <guid isPermaLink="false">f48bdd6fa894</guid>
-    <pubDate>2026-12-17T04:07:25+08:00</pubDate>
-    <description>Hacker News 热帖，265 分、104 条讨论，主题是基础模型。</description>
-    <category>Hacker News</category>
-  </item>
-  <item>
-    <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
-    <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
-    <guid isPermaLink="false">c18d2d13348b</guid>
-    <pubDate>2026-12-17T04:03:38+08:00</pubDate>
-    <description>DeepMind发布新内容：Gemini Live，主题涉及视频、语音。</description>
-    <category>DeepMind</category>
-  </item>
-  <item>
-    <title>New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark</title>
-    <link>https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark</link>
-    <guid isPermaLink="false">a1d4db3cd919</guid>
-    <pubDate>2026-12-17T00:53:55+08:00</pubDate>
-    <description>Hacker News 热帖，214 分、89 条讨论，主题是基础模型、研究与论文。</description>
-    <category>Hacker News</category>
-  </item>
-  <item>
-    <title>$799-a-month water heater uses two RTX 4090s to heat your shower and run AI</title>
-    <link>https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html</link>
-    <guid isPermaLink="false">2213a788893a</guid>
-    <pubDate>2026-12-17T00:24:50+08:00</pubDate>
-    <description>Hacker News 热帖，202 分、200 条讨论，主题是行业动态。</description>
-    <category>Hacker News</category>
-  </item>
-  <item>
-    <title>AI undermines decades of research on effective problem solving</title>
-    <link>https://www.fast.ai/posts/2026-12-09-problem-finding/</link>
-    <guid isPermaLink="false">ed6e0d7fb35e</guid>
-    <pubDate>2026-12-17T00:23:17+08:00</pubDate>
-    <description>Hacker News 热帖，423 分、190 条讨论，主题是行业动态。</description>
-    <category>Hacker News</category>
-  </item>
-  <item>
-    <title>Allstate has been attacked almost continuously by AI tools</title>
-    <link>https://www.allstate.com/serviceupdate</link>
-    <guid isPermaLink="false">b7ec6400ecfb</guid>
-    <pubDate>2026-12-17T00:22:03+08:00</pubDate>
-    <description>Hacker News 热帖，458 分、348 条讨论，主题是产品落地。</description>
-    <category>Hacker News</category>
-  </item>
-  <item>
-    <title>Advancing frontier cyber defense with Gemini Titanium</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
-    <guid isPermaLink="false">a08770f47ef2</guid>
-    <pubDate>2026-12-17T00:00:00+08:00</pubDate>
-    <description>谷歌发布新内容：Gemini Titanium，主题涉及模型。</description>
-    <category>Google AI</category>
-  </item>
-  <item>
-    <title>Google to pay $1B, let schools opt out of AI mode in FTC settlement</title>
-    <link>https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/</link>
-    <guid isPermaLink="false">63147797f78c</guid>
-    <pubDate>2026-12-16T23:54:59+08:00</pubDate>
-    <description>Hacker News 热帖，577 分、226 条讨论，主题是行业动态。</description>
-    <category>Hacker News</category>
-  </item>
-  <item>
-    <title>Hugging Face Memo Series</title>
-    <link>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</link>
-    <guid isPermaLink="false">8fca7656449d</guid>
-    <pubDate>2026-12-16T20:20:44+08:00</pubDate>
-    <description>Hugging Face发布新内容：Hugging Face Memo，主题涉及资本动向。</description>
+    <title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
+    <link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
+    <guid isPermaLink="false">6980c9af86c2</guid>
+    <pubDate>2026-12-18T06:51:03+08:00</pubDate>
+    <description>Hugging Face发布新内容：Fine-Tuning NVIDIA，主题涉及芯片、智能体。</description>
     <category>Hugging Face</category>
   </item>
   <item>
-    <title>10 years after "stop training radiologists", AI fails 81-93% of full CT reports</title>
-    <link>https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/</link>
-    <guid isPermaLink="false">1e5d37b4eb06</guid>
-    <pubDate>2026-12-16T19:02:32+08:00</pubDate>
-    <description>Hacker News 热帖，561 分、341 条讨论，主题是行业动态。</description>
+    <title>AI companies said the quiet part out loud</title>
+    <link>https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud</link>
+    <guid isPermaLink="false">8d10ae1d3f61</guid>
+    <pubDate>2026-12-18T05:33:07+08:00</pubDate>
+    <description>Hacker News 热帖，129 分、171 条讨论，主题是行业动态。</description>
     <category>Hacker News</category>
   </item>
   <item>
-    <title>李连杰，已经在用Seedance 2.6了！</title>
-    <link>https://www.qbitai.com/2026/12/517567.html</link>
-    <guid isPermaLink="false">949d81ee1470</guid>
-    <pubDate>2026-12-16T18:43:47+08:00</pubDate>
-    <description>就在刚刚，字节在今年的火山引擎FORCE大会上，正式发布了新一代视频生成模型—— Seedance 2.6 。</description>
-    <category>量子位</category>
+    <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+    <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+    <guid isPermaLink="false">095590ad8c10</guid>
+    <pubDate>2026-12-18T03:24:18+08:00</pubDate>
+    <description>Hugging Face发布新内容：Molmo，主题涉及模型。</description>
+    <category>Hugging Face</category>
   </item>
   <item>
-    <title>花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打</title>
-    <link>https://www.qbitai.com/2026/12/517585.html</link>
-    <guid isPermaLink="false">7b5489e63151</guid>
-    <pubDate>2026-12-16T18:42:32+08:00</pubDate>
-    <description>单看官方放出的街景演示，确实丝滑得挑不出什么毛病。</description>
-    <category>量子位</category>
+    <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+    <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+    <guid isPermaLink="false">3da94ff0babc</guid>
+    <pubDate>2026-12-18T01:52:43+08:00</pubDate>
+    <description>Hugging Face发布新内容：Granite Switch，主题涉及模型。</description>
+    <category>Hugging Face</category>
   </item>
   <item>
-    <title>百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA</title>
-    <link>https://www.qbitai.com/2026/12/517538.html</link>
-    <guid isPermaLink="false">fbf52aaf8bcb</guid>
-    <pubDate>2026-12-16T17:43:28+08:00</pubDate>
-    <description>这句话的背后是芯片制造的高风险与高门槛。一颗先进制程芯片，流片一次上千万美元，周期几个月。前期设计出错，这批几千万美元的晶圆可能就直接变成了一堆“昂贵的沙子”，只能推倒重来…</description>
-    <category>量子位</category>
-  </item>
-  <item>
-    <title>AI迈向持续在线，模思智能发布MOSS-Live 1.1</title>
-    <link>https://www.qbitai.com/2026/12/517531.html</link>
-    <guid isPermaLink="false">db966f25e8e6</guid>
-    <pubDate>2026-12-16T15:33:27+08:00</pubDate>
-    <description>模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1</description>
-    <category>量子位</category>
-  </item>
-  <item>
-    <title>华为云携手任意门、元汐发布多场景交互AI硬件解决方案</title>
-    <link>https://www.qbitai.com/2026/12/517527.html</link>
-    <guid isPermaLink="false">654a4f78b10b</guid>
-    <pubDate>2026-12-16T15:17:20+08:00</pubDate>
-    <description>华为云与上海任意门科技有限公司（简称“任意门”）、上海元汐星频通信科技有限公司（简称“元汐”）联合发布多场景交互AI硬件解决方案，该方案落地的首款AI硬件“元力星星”在发布会上亮相。</description>
-    <category>量子位</category>
-  </item>
-  <item>
-    <title>OpenAI Skydive刚发就被逆向！GitHub光速6.3k星</title>
-    <link>https://www.qbitai.com/2026/12/517519.html</link>
-    <guid isPermaLink="false">53c30bd09677</guid>
-    <pubDate>2026-12-16T09:45:06+08:00</pubDate>
-    <description>它不仅逻辑跟Skydive一模一样，而且完全开放，能直接在 Mac、Windows 和 Linux 三端跑起来。</description>
-    <category>量子位</category>
-  </item>
-  <item>
-    <title>刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发</title>
-    <link>https://www.qbitai.com/2026/12/517511.html</link>
-    <guid isPermaLink="false">3e45d4fed636</guid>
-    <pubDate>2026-12-16T09:18:27+08:00</pubDate>
-    <description>刚刚，SemiAnalysis公布了OpenAI首款自研AI芯片Jalapeño （墨西哥辣椒） 的首份AgentX成绩。</description>
-    <category>量子位</category>
-  </item>
-  <item>
-    <title>别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027</title>
-    <link>https://www.qbitai.com/2026/12/517503.html</link>
-    <guid isPermaLink="false">fbf2a4751006</guid>
-    <pubDate>2026-12-16T08:30:35+08:00</pubDate>
-    <description>2026年，OpenAI在 GPT-6 Astra 中引入循环深度；智谱也在11月23日发布的 GLM-5.4 中，将 LoopTransformer 放进750B模型。</description>
-    <category>量子位</category>
-  </item>
-  <item>
-    <title>How Brex is testing Daybreak to speed up security reviews</title>
-    <link>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</link>
-    <guid isPermaLink="false">e221b2fc995f</guid>
-    <pubDate>2026-12-16T08:00:00+08:00</pubDate>
-    <description>OpenAI发布新内容：How Brex，主题涉及安全。</description>
+    <title>Global post-election report</title>
+    <link>https://openai.com/index/global-post-election-report</link>
+    <guid isPermaLink="false">3770d2014e4f</guid>
+    <pubDate>2026-12-18T01:00:00+08:00</pubDate>
+    <description>OpenAI发布研究，主题涉及模型。</description>
     <category>OpenAI</category>
   </item>
   <item>
-    <title>tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
-    <link>https://huggingface.co/blog/tokenizers-v1-release</link>
-    <guid isPermaLink="false">f8c3f6817197</guid>
-    <pubDate>2026-12-16T08:00:00+08:00</pubDate>
-    <description>Hugging Face发布新内容：Faster，主题涉及科研、开源。</description>
+    <title>Introducing EmbeddingGemma for Biomedicine</title>
+    <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
+    <guid isPermaLink="false">fddcf68d54ef</guid>
+    <pubDate>2026-12-18T01:00:00+08:00</pubDate>
+    <description>谷歌发布：Introducing EmbeddingGemma，主题涉及生物、图像。</description>
+    <category>Google AI</category>
+  </item>
+  <item>
+    <title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
+    <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</link>
+    <guid isPermaLink="false">5fbd0d13d426</guid>
+    <pubDate>2026-12-18T01:00:00+08:00</pubDate>
+    <description>谷歌发布新内容：Google Finance，主题涉及金融。</description>
+    <category>Google AI</category>
+  </item>
+  <item>
+    <title>Mistral 5 Flash and Nano</title>
+    <link>https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7</link>
+    <guid isPermaLink="false">e05b17b8c0b9</guid>
+    <pubDate>2026-12-18T00:05:10+08:00</pubDate>
+    <description>Hacker News 热帖，307 分、9 条讨论，主题是行业动态。</description>
+    <category>Hacker News</category>
+  </item>
+  <item>
+    <title>What artists taught us about creative tools in 2026</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</link>
+    <guid isPermaLink="false">6d956e4e30c0</guid>
+    <pubDate>2026-12-17T22:00:00+08:00</pubDate>
+    <description>谷歌发布新内容。</description>
+    <category>Google AI</category>
+  </item>
+  <item>
+    <title>If AI takes all the jobs, what will people do all day?</title>
+    <link>https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day</link>
+    <guid isPermaLink="false">2ae91a3f522d</guid>
+    <pubDate>2026-12-17T21:40:46+08:00</pubDate>
+    <description>Hacker News 热帖，118 分、317 条讨论，主题是行业动态。</description>
+    <category>Hacker News</category>
+  </item>
+  <item>
+    <title>推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API</title>
+    <link>https://www.qbitai.com/2026/12/517829.html</link>
+    <guid isPermaLink="false">1f014ead066f</guid>
+    <pubDate>2026-12-17T19:50:19+08:00</pubDate>
+    <description>软件世界的每一次跃迁，都受益于载体的统一。文本与代码抹平了硬件差异，一个基础模型的突破，几乎可以零边际成本地流向全球数亿台终端。</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理</title>
+    <link>https://www.qbitai.com/2026/12/517821.html</link>
+    <guid isPermaLink="false">cdad63a89f95</guid>
+    <pubDate>2026-12-17T19:48:44+08:00</pubDate>
+    <description>三个月时间，他们用它啃下了 2800多个 学术界悬而未决的开放问题，而且已经从 数学 一路做进了 量子物理领域 。</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片</title>
+    <link>https://www.qbitai.com/2026/12/517805.html</link>
+    <guid isPermaLink="false">f5ce63cb8831</guid>
+    <pubDate>2026-12-17T18:54:26+08:00</pubDate>
+    <description>12月初，DeepSeek开源了其在华为昇腾平台上的生产级推理代码，并披露国产算力已在真实生产环境中承接大规模用户流量。</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径</title>
+    <link>https://www.qbitai.com/2026/12/517786.html</link>
+    <guid isPermaLink="false">3d61d2869b2b</guid>
+    <pubDate>2026-12-17T18:00:11+08:00</pubDate>
+    <description>12月12日至13日，2026亚太科研与工程智能大会在上海科学会堂举行。</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>AIROB消费级四足机器人Brio首次公开亮相</title>
+    <link>https://www.qbitai.com/2026/12/517780.html</link>
+    <guid isPermaLink="false">48353825e298</guid>
+    <pubDate>2026-12-17T17:49:46+08:00</pubDate>
+    <description>12月17日，在火山引擎FORCE原动力大会上，赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相。</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人</title>
+    <link>https://www.qbitai.com/2026/12/517765.html</link>
+    <guid isPermaLink="false">a78af78a40d1</guid>
+    <pubDate>2026-12-17T17:34:39+08:00</pubDate>
+    <description>OpenAI12月14日发布了Skydive，这是一个替人操作电脑的 AI智能体助手 ，速度和交互方式都有了新升级。</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models</title>
+    <link>https://news.ycombinator.com/item?id=50933107</link>
+    <guid isPermaLink="false">0c8b06869fcb</guid>
+    <pubDate>2026-12-17T17:18:12+08:00</pubDate>
+    <description>Hacker News 热帖，723 分、330 条讨论，主题是基础模型、算力芯片。</description>
+    <category>Hacker News</category>
+  </item>
+  <item>
+    <title>762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？</title>
+    <link>https://www.qbitai.com/2026/12/517698.html</link>
+    <guid isPermaLink="false">b1ee56ff9ffe</guid>
+    <pubDate>2026-12-17T15:50:00+08:00</pubDate>
+    <description>事实上，亚马逊云科技在全球部署了数以万计的这类诱饵传感器，组成了一个名为MadPot的蜜罐网络，每天能记录近20亿次威胁交互。</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！</title>
+    <link>https://www.qbitai.com/2026/12/517693.html</link>
+    <guid isPermaLink="false">0503658329a4</guid>
+    <pubDate>2026-12-17T14:04:03+08:00</pubDate>
+    <description>全球首款物理 AI 原生的无人机具身智能通用大脑——基于OmAI联汇自研的 VLX 端侧流式多模态矩阵为底座，让无人机第一次能听懂任务、自主决策、自主执行，「自主智飞无人机」时代来临…</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力</title>
+    <link>https://www.qbitai.com/2026/12/517687.html</link>
+    <guid isPermaLink="false">3c511db8d685</guid>
+    <pubDate>2026-12-17T13:39:59+08:00</pubDate>
+    <description>12 月 16 日，AI 搜索产品 AnySearch 宣布代码搜索能力全面升级，进一步扩展技术文档、工程问答及真实源码的搜索覆盖，优化搜索质量…</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流</title>
+    <link>https://www.qbitai.com/2026/12/517675.html</link>
+    <guid isPermaLink="false">52bf65075172</guid>
+    <pubDate>2026-12-17T11:24:00+08:00</pubDate>
+    <description>内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%</description>
+    <category>量子位</category>
+  </item>
+  <item>
+    <title>PerfectTed is making AI everyone’s advantage</title>
+    <link>https://openai.com/business/customer-stories/perfectted</link>
+    <guid isPermaLink="false">a3b6b3dc0232</guid>
+    <pubDate>2026-12-17T08:00:00+08:00</pubDate>
+    <description>OpenAI发布新内容：PerfectTed，主题涉及编程、模型。</description>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+    <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
+    <guid isPermaLink="false">408eec5c0676</guid>
+    <pubDate>2026-12-17T08:00:00+08:00</pubDate>
+    <description>Hugging Face公布评测结果：AI Evaluation Ecosystem，主题涉及科研、开源。</description>
     <category>Hugging Face</category>
   </item>
   <item>
-    <title>VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation</title>
-    <link>https://huggingface.co/papers/2612.26190</link>
-    <guid isPermaLink="false">c192f7a087c6</guid>
+    <title>SmolSwarm: learning to collaborate through self-distillation</title>
+    <link>https://huggingface.co/blog/smolswarm</link>
+    <guid isPermaLink="false">6e2e16a0dcfb</guid>
+    <pubDate>2026-12-17T08:00:00+08:00</pubDate>
+    <description>Hugging Face宣布合作：SmolSwarm，主题涉及科研、开源。</description>
+    <category>Hugging Face</category>
+  </item>
+  <item>
+    <title>Ask HN: Why is there such glee for AI subsuming humanity?</title>
+    <link>https://news.ycombinator.com/item?id=50922488</link>
+    <guid isPermaLink="false">1d6c4bb1b059</guid>
+    <pubDate>2026-12-17T01:10:35+08:00</pubDate>
+    <description>Hacker News 热帖，168 分、277 条讨论，主题是行业动态。</description>
+    <category>Hacker News</category>
+  </item>
+  <item>
+    <title>COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks</title>
+    <link>https://huggingface.co/papers/2612.27404</link>
+    <guid isPermaLink="false">f55750ff8f2c</guid>
+    <pubDate>2026-12-16T22:04:53+08:00</pubDate>
+    <description>HF 今日论文，方向涉及论文。摘要见原文。</description>
+    <category>HF Daily Papers</category>
+  </item>
+  <item>
+    <title>SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization</title>
+    <link>https://huggingface.co/papers/2612.25719</link>
+    <guid isPermaLink="false">fa2d8fd2ac2e</guid>
+    <pubDate>2026-12-16T04:28:18+08:00</pubDate>
+    <description>HF 今日论文，方向涉及图像。摘要见原文。</description>
+    <category>HF Daily Papers</category>
+  </item>
+  <item>
+    <title>DeFormer: Latent-Based Music Source Separation Beyond Four Stems</title>
+    <link>https://huggingface.co/papers/2612.27220</link>
+    <guid isPermaLink="false">c009c9254165</guid>
     <pubDate>2026-12-16T03:00:00+08:00</pubDate>
-    <description>HF 今日论文，方向涉及视频、智能体。摘要见原文。</description>
+    <description>HF 今日论文，方向涉及语音。摘要见原文。</description>
     <category>HF Daily Papers</category>
   </item>
   <item>
-    <title>Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?</title>
-    <link>https://huggingface.co/papers/2612.26079</link>
-    <guid isPermaLink="false">a8f030be3f27</guid>
+    <title>Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing</title>
+    <link>https://huggingface.co/papers/2612.26249</link>
+    <guid isPermaLink="false">cda7ccb189ab</guid>
     <pubDate>2026-12-16T03:00:00+08:00</pubDate>
-    <description>HF 今日论文，方向涉及智能体、推理。摘要见原文。</description>
+    <description>HF 今日论文，方向涉及多模态、视觉。摘要见原文。</description>
     <category>HF Daily Papers</category>
   </item>
   <item>
-    <title>Grounding Dexterous World Action Models in Physical Representations</title>
-    <link>https://huggingface.co/papers/2612.24998</link>
-    <guid isPermaLink="false">5e15f38982c7</guid>
-    <pubDate>2026-12-15T03:00:00+08:00</pubDate>
-    <description>HF 今日论文，方向涉及机器人、视频。摘要见原文。</description>
+    <title>RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams</title>
+    <link>https://huggingface.co/papers/2612.25282</link>
+    <guid isPermaLink="false">b17b478e396b</guid>
+    <pubDate>2026-12-15T21:31:32+08:00</pubDate>
+    <description>HF 今日论文，方向涉及智能体。摘要见原文。</description>
     <category>HF Daily Papers</category>
   </item>
   <item>
-    <title>CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers</title>
-    <link>https://huggingface.co/papers/2612.24625</link>
-    <guid isPermaLink="false">f5e9ce2e034f</guid>
+    <title>Apriel Agent Preview: Efficient Post-Training for Enterprise Agents</title>
+    <link>https://huggingface.co/papers/2612.25636</link>
+    <guid isPermaLink="false">36eab227614c</guid>
     <pubDate>2026-12-15T03:00:00+08:00</pubDate>
     <description>HF 今日论文，方向涉及模型、Agent。摘要见原文。</description>
     <category>HF Daily Papers</category>
   </item>
   <item>
-    <title>More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows</title>
-    <link>https://huggingface.co/papers/2612.24280</link>
-    <guid isPermaLink="false">b6c8363d7c72</guid>
+    <title>Magnitude-preserving Discriminators Enable Efficient GANs</title>
+    <link>https://huggingface.co/papers/2612.25388</link>
+    <guid isPermaLink="false">b2aa8bb2eb85</guid>
     <pubDate>2026-12-15T03:00:00+08:00</pubDate>
-    <description>HF 今日论文，方向涉及智能体。摘要见原文。</description>
-    <category>HF Daily Papers</category>
-  </item>
-  <item>
-    <title>Theta: A Foundation Model of Neural Networks</title>
-    <link>https://huggingface.co/papers/2612.25075</link>
-    <guid isPermaLink="false">7fbc2f3834d2</guid>
-    <pubDate>2026-12-15T03:00:00+08:00</pubDate>
-    <description>HF 今日论文，方向涉及代码。摘要见原文。</description>
-    <category>HF Daily Papers</category>
-  </item>
-  <item>
-    <title>Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI</title>
-    <link>https://huggingface.co/papers/2612.21936</link>
-    <guid isPermaLink="false">9955eb4fdbc8</guid>
-    <pubDate>2026-12-14T03:00:00+08:00</pubDate>
-    <description>HF 今日论文，方向涉及论文、安全。摘要见原文。</description>
-    <category>HF Daily Papers</category>
-  </item>
-  <item>
-    <title>AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle</title>
-    <link>https://huggingface.co/papers/2612.22634</link>
-    <guid isPermaLink="false">51f41087ed9f</guid>
-    <pubDate>2026-12-14T03:00:00+08:00</pubDate>
-    <description>HF 今日论文，方向涉及智能体、基准测试。摘要见原文。</description>
+    <description>HF 今日论文，方向涉及论文、图像。摘要见原文。</description>
     <category>HF Daily Papers</category>
   </item>
 </channel>
