@@ -130,5 +130,25 @@
  "deepfates/inky": {
   "stars": 65,
   "date": "2026-12-18"
+ },
+ "ftooling/fcode": {
+  "stars": 176,
+  "date": "2026-12-19"
+ },
+ "gmidave/ai-motion-studio": {
+  "stars": 126,
+  "date": "2026-12-19"
+ },
+ "jaredfreellm/ai-key-checker": {
+  "stars": 104,
+  "date": "2026-12-19"
+ },
+ "yyexee/stocks-agent": {
+  "stars": 103,
+  "date": "2026-12-19"
+ },
+ "bharinosha/best-ai-stocks": {
+  "stars": 102,
+  "date": "2026-12-19"
  }
 }
