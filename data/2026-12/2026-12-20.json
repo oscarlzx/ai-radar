@@ -1,0 +1,516 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T11:54:09+08:00",
+ "count": 21,
+ "picks": [
+  "dd0aa9fe2bb0",
+  "9080c9cad7c5",
+  "9bb96fadbbde"
+ ],
+ "items": [
+  {
+   "id": "dd0aa9fe2bb0",
+   "title": "Cancel Claude and Keep AI Research Open",
+   "url": "https://dumpclaude.com/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-20T05:29:21+08:00",
+   "heat": {
+    "points": 237,
+    "comments": 57
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50970379",
+   "summary_zh": "Hacker News 热帖，237 分、57 条讨论，主题是基础模型。",
+   "summary_kind": "machine",
+   "score": 8.951,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "3a6bb0545a22",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "Agent",
+    "开源",
+    "产品"
+   ],
+   "published_at": "2026-12-20T00:58:16+08:00",
+   "heat": {
+    "points": 100,
+    "comments": 27
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50967147",
+   "summary_zh": "Hacker News 热帖，100 分、27 条讨论，主题是智能体、开源。",
+   "summary_kind": "machine",
+   "score": 7.923,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "9bb96fadbbde",
+   "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+   "url": "https://huggingface.co/papers/2612.28290",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "Agent"
+   ],
+   "published_at": "2026-12-17T12:52:55+08:00",
+   "heat": {
+    "upvotes": 12
+   },
+   "excerpt": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps.",
+   "keywords": [
+    "search agents",
+    "post-training",
+    "SFT",
+    "asynchronous RL",
+    "outcome-gated reward"
+   ],
+   "summary_zh": "HF 今日论文，方向涉及智能体。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 5.914,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "9080c9cad7c5",
+   "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+   "url": "https://www.qbitai.com/2026/12/518011.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-19T23:59:08+08:00",
+   "heat": {},
+   "excerpt": "在探索宇宙底层规律的数学界，悬而未决百余年的猜想被Claude摘获；在构筑万物的代码世界里，程序员安身立命之物正被AI大规模接管；连集技术、审美与想象力于一身的第九艺术，也感受到了前所未有的冲击，强如冯骥亦难掩焦虑。",
+   "summary_zh": "在探索宇宙底层规律的数学界，悬而未决百余年的猜想被Claude摘获；在构筑万物的代码世界里，程序员安身立命之物正被AI大规模接管…",
+   "summary_kind": "excerpt",
+   "score": 5.088,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "4ce1c862bb42",
+   "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+   "url": "https://www.qbitai.com/2026/12/518009.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-19T23:56:44+08:00",
+   "heat": {},
+   "excerpt": "完事儿GPT-6.3 Astra还手搓了一个交互式3D模型，把零件怎么坏的、为什么会发出这种声音，都给演示了一遍。",
+   "summary_zh": "完事儿GPT-6.3 Astra还手搓了一个交互式3D模型，把零件怎么坏的、为什么会发出这种声音，都给演示了一遍。",
+   "summary_kind": "excerpt",
+   "score": 5.085,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "997e21a8f88b",
+   "title": "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用",
+   "url": "https://www.ithome.com/1/044/686.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "产品"
+   ],
+   "published_at": "2026-12-20T11:04:43+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 20 日消息，微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题，因为他相信，随着 AI 不断进步，所有人的创造力都将得到极大提升。 在接受阿莫尔 · 拉詹（Amol Rajan）采访时，他还透露，自己最近利用 Anthropic 的 Claude 开发了一款个性化播客应用。 苏莱曼相信 AI 将释放人类创造力，无须担忧垃圾内容泛滥 IT之家注意到，在当地时间 12 月 17 日发布的《The Amol Rajan Connection》节目中，这场长达 70 分钟的访谈接近尾声时，拉詹向苏莱曼提出了一个问题。",
+   "summary_zh": "IT之家 12 月 20 日消息，微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题…",
+   "summary_kind": "excerpt",
+   "score": 3.95,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "dbb7bff72a99",
+   "title": "特朗普说芯片不卖中国很荒唐",
+   "url": "https://www.ithome.com/1/044/680.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "芯片"
+   ],
+   "published_at": "2026-12-20T10:25:41+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 20 日消息，据央视新闻报道，当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时， 多次强调芯片是在中国生产的 。 特朗普表示，美国几乎不生产芯片，准确地说，芯片是在台湾生产的，是在中国生产的。特朗普说，“ 我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。 ” 据IT之家此前援引环球时报报道，当地时间 12 月 14 日，美国总统特朗普在佛罗里达州出席活动期间，就芯片出口管制问题接受记者提问。他转述美国国内的一种观点： 如果美国不卖，中国“很快就能造出非常好的芯片”，并表示他支持放松相关管制 。",
+   "summary_zh": "IT之家 12 月 20 日消息，据央视新闻报道，当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时， 多次强调芯片是在中国生产的 。",
+   "summary_kind": "excerpt",
+   "score": 3.911,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "66f82cdbdd64",
+   "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+   "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-20T04:04:52+08:00",
+   "heat": {
+    "points": 59,
+    "comments": 15
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50969502",
+   "summary_zh": "Hacker News 热帖，59 分、15 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 7.921,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "3fea9fa244a1",
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "开源"
+   ],
+   "published_at": "2026-12-20T01:41:33+08:00",
+   "heat": {
+    "points": 74,
+    "comments": 8
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50967788",
+   "summary_zh": "Hacker News 热帖，74 分、8 条讨论，主题是开源。",
+   "summary_kind": "machine",
+   "score": 7.814,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "a108bc5b71f6",
+   "title": "Linux in the Land of LLMs [video]",
+   "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "视频"
+   ],
+   "published_at": "2026-12-20T00:08:32+08:00",
+   "heat": {
+    "points": 73,
+    "comments": 9
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50966500",
+   "summary_zh": "Hacker News 热帖，73 分、9 条讨论，主题是基础模型、视频生成。",
+   "summary_kind": "machine",
+   "score": 7.657,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "d0e66124eee6",
+   "title": "How we moved 80% of our AI workload to a 4B model",
+   "url": "https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-19T02:19:38+08:00",
+   "heat": {
+    "points": 27,
+    "comments": 2
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50955200",
+   "summary_zh": "Hacker News 热帖，27 分、2 条讨论，主题是基础模型。",
+   "summary_kind": "machine",
+   "score": 5.755,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "495e2d48afee",
+   "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+   "url": "https://www.qbitai.com/2026/12/517999.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-19T15:39:59+08:00",
+   "heat": {},
+   "excerpt": "就在刚刚，Anthropic CEO Dario接受了著名科技博主Cleo Abram长达一小时的专访，谈及Anthropic的竞争策略、下一代模型研发进展，以及近期备受关注的AI破解密码学事件。",
+   "summary_zh": "就在刚刚，Anthropic CEO Dario接受了著名科技博主Cleo Abram长达一小时的专访，谈及Anthropic的竞争策略、下一代模型研发进展…",
+   "summary_kind": "excerpt",
+   "score": 4.64,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "a9c412035dab",
+   "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+   "url": "https://www.qbitai.com/2026/12/517993.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-19T08:48:24+08:00",
+   "heat": {},
+   "excerpt": "从预测蛋白质结构，到从头设计蛋白质，再到赋予分子特定的功能，AI在生命科学领域正在迎来一次关键跃迁。",
+   "summary_zh": "从预测蛋白质结构，到从头设计蛋白质，再到赋予分子特定的功能，AI在生命科学领域正在迎来一次关键跃迁。",
+   "summary_kind": "excerpt",
+   "score": 4.356,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "49ec051ad95d",
+   "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+   "url": "https://www.qbitai.com/2026/12/517995.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "论文"
+   ],
+   "published_at": "2026-12-19T08:44:48+08:00",
+   "heat": {},
+   "excerpt": "最新消息，2014年菲尔兹奖得主、普林斯顿大学数学教授Manjul Bhargava一天内接连上传了三篇由Claude Fable和ChatGPT辅助完成的数学论文。",
+   "summary_zh": "最新消息，2014年菲尔兹奖得主、普林斯顿大学数学教授Manjul Bhargava一天内接连上传了三篇由Claude Fable和ChatGPT辅助完成的数学论文。",
+   "summary_kind": "excerpt",
+   "score": 4.354,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "d44ae14d8bb3",
+   "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+   "url": "https://www.qbitai.com/2026/12/517989.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "产品"
+   ],
+   "published_at": "2026-12-19T08:38:55+08:00",
+   "heat": {},
+   "excerpt": "刚刚，谷歌发布 Gemini Helium （氦） ，又是个新Flash模型 。距离上一代Gemini 4 Hydrogen （氢） 发布，才过去一个多月……",
+   "summary_zh": "刚刚，谷歌发布 Gemini Helium （氦） ，又是个新Flash模型 。",
+   "summary_kind": "excerpt",
+   "score": 4.351,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "1ede9da87707",
+   "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+   "url": "https://www.ithome.com/1/044/675.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "Agent"
+   ],
+   "published_at": "2026-12-20T10:03:00+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 20 日消息，据英国《金融时报》报道，随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。企业对具备 AI 工具使用经验的人才需求激增，而对其他开发人员的招聘需求依然低迷。 据招聘人员和求职者透露，在各行各业， 那些能够证明自己如何利用 Anthropic 的 Claude Code 或 OpenAI 的 Codex 等 AI 智能体提高工作效率或开发新产品的人，往往能够获得远高于同行的薪酬 。",
+   "summary_zh": "IT之家 12 月 20 日消息，据英国《金融时报》报道，随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。",
+   "summary_kind": "excerpt",
+   "score": 3.889,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "5fca0f4c421e",
+   "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
+   "url": "https://www.ithome.com/1/044/673.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "Agent"
+   ],
+   "published_at": "2026-12-20T09:49:17+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款。 具体来看，Bixby 将通过一个名为 viv.spay.WalletAgentPay 的新操作，将订单信息发送至 Samsung Wallet，其中包括商家名称、订单编号、商品清单、商品价格及订单总金额等。 在 Samsung Wallet 收到信息后，会检查相关订单数据，并弹出支付界面，供用户选择批准或取消交易。",
+   "summary_zh": "IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时…",
+   "summary_kind": "excerpt",
+   "score": 3.876,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "2028b266664c",
+   "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
+   "url": "https://www.ithome.com/1/044/671.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "Agent"
+   ],
+   "published_at": "2026-12-20T09:35:48+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 Grok Bot 设置使用额度限制的原因。 马斯克表示：“关于 Grok Bot 的使用额度限制，我们遵循的原则是，要么收入至少能够覆盖成本，要么用户必须允许 Grok 使用相关数据进行训练。” “既要亏钱，又无法利用这些数据进行训练、让 Grok 变得更好，这显然是不可持续的。”他补充道。 Grok Bot 是一款能够自主执行复杂任务的 AI 智能体，拥有独立的虚拟计算机，可以代替用户操作应用程序、访问网站，并全天候执行各类任务。",
+   "summary_zh": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文…",
+   "summary_kind": "excerpt",
+   "score": 3.863,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "cc3c3ff50fab",
+   "title": "Cloudflare CEO 预警未来数年网安领域将出现大动荡，部分金融机构可能因未及时修复漏洞蒙受重大损失",
+   "url": "https://www.ithome.com/1/044/665.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "安全"
+   ],
+   "published_at": "2026-12-20T09:17:50+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 20 日消息，Cloudflare 首席执行官 Matthew Prince 于当地时间 12 月 14 日参加财经节目《Mad Money》。 在接受主持人 Jim Cramer 采访时，Matthew Prince 认为，随着 AI 技术不断提升漏洞发现能力，一些长期存在却被忽视或遗忘的软件安全缺陷可能被集中暴露，导致银行等重要机构面临更大的网络攻击风险。 因此，Prince 预测，未来数年将是网络安全领域动荡较为明显的时期，部分机构可能因此蒙受重大损失。 不过，随着企业和机构逐步增加安全投入、更新数字基础设施，并采取必要的防护措施，这一轮冲击有望在两年后逐渐缓解 。",
+   "summary_zh": "IT之家 12 月 20 日消息，Cloudflare 首席执行官 Matthew Prince 于当地时间 12 月 14 日参加财经节目《Mad Money》。",
+   "summary_kind": "excerpt",
+   "score": 3.846,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "8ae622bf3d51",
+   "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
+   "url": "https://www.ithome.com/1/044/664.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "Agent",
+    "产品"
+   ],
+   "published_at": "2026-12-20T09:06:51+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，支持从 OpenAI Codex 和 Anthropic Claude Code 迁移现有开发配置，方便用户在同一个应用中整合开展 AI 辅助编程工作。",
+   "summary_zh": "IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering…",
+   "summary_kind": "excerpt",
+   "score": 3.835,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "ba13777549b1",
+   "title": "斯坦福大学研究：三星 Galaxy Watch 对中重度睡眠呼吸暂停的检出率达 94%",
+   "url": "https://www.ithome.com/1/044/663.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-20T09:06:28+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 20 日消息，智能手表日益先进的监测工具究竟有多可靠？斯坦福大学医学院的一项研究发现，在患有中重度睡眠呼吸暂停综合征的受试者中，三星 Galaxy Watch 成功识别出了其中 94% 的患者所表现出的相关症状。 三星当地时间 12 月 17 日公布了这项研究成果。这项由三星提供资金支持的研究历时 12 个月，共有 152 名成年人参与。 受试者首先佩戴 Galaxy Watch，在医院接受一整晚的常规睡眠监测。随后，他们回到家中继续佩戴手表睡眠至少三个晚上，之后再返回医院接受第二次睡眠监测。所有受试者在睡眠实验室的累计睡眠时间达到 1850 小时。",
+   "summary_zh": "IT之家 12 月 20 日消息，智能手表日益先进的监测工具究竟有多可靠？",
+   "summary_kind": "excerpt",
+   "score": 3.835,
+   "related": [],
+   "also_reported": 0
+  }
+ ]
+}
