@@ -72,8 +72,8 @@
   "date": "2026-12-14"
  },
  "walidboulanouar/freefall": {
-  "stars": 12694,
-  "date": "2026-12-16"
+  "stars": 36585,
+  "date": "2026-12-21"
  },
  "hg552/magpie-armor": {
   "stars": 210,
@@ -88,8 +88,8 @@
   "date": "2026-12-16"
  },
  "TianyuCodings/NanoSkydive": {
-  "stars": 109,
-  "date": "2026-12-16"
+  "stars": 169,
+  "date": "2026-12-21"
  },
  "bimproxy/bimproxy-mcp": {
   "stars": 97,
@@ -150,5 +150,13 @@
  "bharinosha/best-ai-stocks": {
   "stars": 102,
   "date": "2026-12-19"
+ },
+ "Sudhendra/pretrain-index": {
+  "stars": 1083,
+  "date": "2026-12-21"
+ },
+ "vunokfertoas/ai-stocks": {
+  "stars": 394,
+  "date": "2026-12-21"
  }
 }
