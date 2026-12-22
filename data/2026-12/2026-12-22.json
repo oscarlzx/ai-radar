@@ -1,0 +1,1009 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T13:46:24+08:00",
+ "count": 40,
+ "picks": [
+  "6ab12d36d860",
+  "a24cbca72734",
+  "a2d3365c2357"
+ ],
+ "items": [
+  {
+   "id": "f3b4282a1f8b",
+   "title": "xuliang2024/lowb",
+   "url": "https://github.com/xuliang2024/lowb",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent",
+    "产品"
+   ],
+   "published_at": "2026-12-22T13:46:24.542267+08:00",
+   "heat": {
+    "stars": 906,
+    "growth": 823
+   },
+   "excerpt": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-pricing",
+    "ai-subscription",
+    "api-relay",
+    "chatgpt"
+   ],
+   "repo": "xuliang2024/lowb",
+   "summary_zh": "新开源项目 xuliang2024/lowb，七日内新增 823 星，涉及基础模型、智能体。",
+   "summary_kind": "machine",
+   "score": 19.131,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "171af5b39424",
+   "title": "yushu-ing/MacOverseas",
+   "url": "https://github.com/yushu-ing/MacOverseas",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "产品"
+   ],
+   "published_at": "2026-12-22T13:46:23.987722+08:00",
+   "heat": {
+    "stars": 1310
+   },
+   "excerpt": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
+   "topics": [
+    "appkit",
+    "apple-intelligence",
+    "apple-maps",
+    "apple-news",
+    "apple-silicon",
+    "cat-app"
+   ],
+   "repo": "yushu-ing/MacOverseas",
+   "summary_zh": "新开源项目 yushu-ing/MacOverseas，当前 1,310 星，涉及基础模型、产品落地。",
+   "summary_kind": "machine",
+   "score": 11.948,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "6ab12d36d860",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent",
+    "开源"
+   ],
+   "published_at": "2026-12-22T03:52:37+08:00",
+   "heat": {
+    "points": 598,
+    "comments": 231
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50996047",
+   "summary_zh": "Hacker News 热帖，598 分、231 条讨论，主题是基础模型、智能体。",
+   "summary_kind": "machine",
+   "score": 9.109,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "a24cbca72734",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "Google AI",
+   "source_id": "googleai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-22T00:00:00+08:00",
+   "heat": {},
+   "excerpt": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+   "summary_zh": "谷歌发布新内容。",
+   "summary_kind": "machine",
+   "score": 8.293,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "663e978faf4b",
+   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "url": "https://iacr.org/policy/ai_statement.html",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-22T06:56:11+08:00",
+   "heat": {
+    "points": 69,
+    "comments": 15
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50998800",
+   "summary_zh": "Hacker News 热帖，69 分、15 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 8.123,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "2874c8d5e21b",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-21T22:00:00+08:00",
+   "heat": {},
+   "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "summary_zh": "OpenAI发布：Introducing OpenAI Voyager，主题涉及科研、搜索。",
+   "summary_kind": "machine",
+   "score": 8.106,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "a9a0830cd796",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-21T14:00:00+08:00",
+   "heat": {},
+   "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "summary_zh": "OpenAI发布新内容：GPT-Ada，主题涉及模型。",
+   "summary_kind": "machine",
+   "score": 8.075,
+   "related": [
+    {
+     "source": "Hacker News",
+     "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+     "url": "https://openai.com/index/gpt-ada-physics/"
+    }
+   ],
+   "also_reported": 1
+  },
+  {
+   "id": "6a4e6d0224ae",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "Hugging Face",
+   "source_id": "hfblog",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-22T02:12:39+08:00",
+   "heat": {},
+   "excerpt": "A Blog post by Liquid AI on Hugging Face",
+   "summary_zh": "Hugging Face发布新内容：LFM3。",
+   "summary_kind": "machine",
+   "score": 6.812,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "fa119e6c517b",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face",
+   "source_id": "hfblog",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "Agent",
+    "芯片"
+   ],
+   "published_at": "2026-12-22T01:08:49+08:00",
+   "heat": {},
+   "excerpt": "A Blog post by NVIDIA on Hugging Face",
+   "summary_zh": "Hugging Face发布新内容：From Prompt，主题涉及芯片、政策。",
+   "summary_kind": "machine",
+   "score": 6.725,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "8c98f53dda18",
+   "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+   "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+   "source": "Meta Engineering",
+   "source_id": "metaai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-22T01:00:08+08:00",
+   "heat": {},
+   "excerpt": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems…",
+   "summary_zh": "Meta发布新内容：Accelerating Meta，主题涉及安全。",
+   "summary_kind": "machine",
+   "score": 6.713,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "a2d3365c2357",
+   "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
+   "url": "https://www.qbitai.com/2026/12/518713.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "Agent"
+   ],
+   "published_at": "2026-12-22T11:41:04+08:00",
+   "heat": {},
+   "excerpt": "这一年，AI全面越过概念演示和参数比拼的阶段，真正进入产业腹地。从基础大模型能力持续跃迁，到各类办公与业务流AI Agent接管真实工作，再到具身智能、智能终端走进工厂车间与寻常家庭，技术正在以前所未有的速度，转化为看得见的生产力和商业结果。",
+   "summary_zh": "这一年，AI全面越过概念演示和参数比拼的阶段，真正进入产业腹地。",
+   "summary_kind": "excerpt",
+   "score": 5.812,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "af78bdb95b11",
+   "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
+   "url": "https://www.qbitai.com/2026/12/518701.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-22T11:36:11+08:00",
+   "heat": {},
+   "excerpt": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+   "summary_zh": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+   "summary_kind": "excerpt",
+   "score": 5.805,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "74defa1fe18b",
+   "title": "Raycast Agents",
+   "url": "https://www.producthunt.com/products/raycast",
+   "source": "Product Hunt",
+   "source_id": "ph",
+   "group": "product",
+   "group_cn": "产品",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent",
+    "产品"
+   ],
+   "published_at": "2026-12-21T02:44:55+08:00",
+   "heat": {},
+   "excerpt": "Run Claude Code and Codex in one Mac app |",
+   "summary_zh": "Product Hunt 今日新品「Raycast Agents」：Run Claude Code and Codex in one Mac app",
+   "summary_kind": "machine",
+   "score": 4.102,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "d47a175c7e85",
+   "title": "校园 AI 假条陡增，韩国加强管控",
+   "url": "https://www.ithome.com/1/045/562.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-22T13:19:19+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 22 日消息，据央视新闻今日援引韩媒报道的韩国教育部 21 日数据，韩国校方发现， 越来越多的学生使用生成式人工智能（AI）伪造医疗证明和其他文件，以获取请假许可 ，这引发了人们对学校出勤记录真实性的担忧。韩国教育部正计划对此加强管控。 今年 11 月底至 12 月初的一项调查显示，全国初高中今年已发现 701 起利用 AI 伪造出勤相关文件的案例，而去年仅发生 29 起。在这 730 起案例中，高中占 706 起，其中京畿道最多，其次是大田和首尔。 报告此类不当行为的学校数量从 2025 年的 11 所跃升至今年的 208 所，其中包括 24 所初中和 184 所高中。",
+   "summary_zh": "IT之家 12 月 22 日消息，据央视新闻今日援引韩媒报道的韩国教育部 21 日数据，韩国校方发现， 越来越多的学生使用生成式人工智能（AI）伪造医疗证明和其他文件，以获取请假许可…",
+   "summary_kind": "excerpt",
+   "score": 3.973,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "c881b9c043eb",
+   "title": "biomklfasery/decepticon",
+   "url": "https://github.com/biomklfasery/decepticon",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent"
+   ],
+   "published_at": "2026-12-22T13:46:23.987753+08:00",
+   "heat": {
+    "stars": 393
+   },
+   "excerpt": "decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.",
+   "topics": [
+    "ai-agent",
+    "autonomous",
+    "cybersecurity",
+    "decepticon",
+    "langgraph",
+    "llm"
+   ],
+   "repo": "biomklfasery/decepticon",
+   "summary_zh": "新开源项目 biomklfasery/decepticon，当前 393 星，涉及基础模型、智能体。",
+   "summary_kind": "machine",
+   "score": 11.287,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "e4ee7c58dbef",
+   "title": "zhu-j-faceonlive/Chotu-TTS",
+   "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent",
+    "语音"
+   ],
+   "published_at": "2026-12-22T13:46:23.987774+08:00",
+   "heat": {
+    "stars": 218
+   },
+   "excerpt": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
+   "topics": [
+    "browser-tts",
+    "edge-ai",
+    "javascript",
+    "llm",
+    "offline",
+    "on-device-ai"
+   ],
+   "repo": "zhu-j-faceonlive/Chotu-TTS",
+   "summary_zh": "新开源项目 zhu-j-faceonlive/Chotu-TTS，当前 218 星，涉及基础模型、智能体。",
+   "summary_kind": "machine",
+   "score": 10.964,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "53bc99f9c706",
+   "title": "OskarGroth/ZeroKit",
+   "url": "https://github.com/OskarGroth/ZeroKit",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "Agent",
+    "产品"
+   ],
+   "published_at": "2026-12-22T13:46:24.542332+08:00",
+   "heat": {
+    "stars": 201
+   },
+   "excerpt": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+   "topics": [
+    "accessibility",
+    "ai",
+    "appkit",
+    "ios",
+    "macos",
+    "metal"
+   ],
+   "repo": "OskarGroth/ZeroKit",
+   "summary_zh": "新开源项目 OskarGroth/ZeroKit，当前 201 星，涉及智能体、产品落地。",
+   "summary_kind": "machine",
+   "score": 10.92,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "f227fe4eaf9c",
+   "title": "51bodila/multi-model-cheat-codes",
+   "url": "https://github.com/51bodila/multi-model-cheat-codes",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent"
+   ],
+   "published_at": "2026-12-22T13:46:23.987808+08:00",
+   "heat": {
+    "stars": 113
+   },
+   "excerpt": "please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo",
+   "topics": [
+    "agentic-ai",
+    "ai-agents",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex"
+   ],
+   "repo": "51bodila/multi-model-cheat-codes",
+   "summary_zh": "新开源项目 51bodila/multi-model-cheat-codes，当前 113 星，涉及基础模型、智能体。",
+   "summary_kind": "machine",
+   "score": 10.605,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "e2ac99567979",
+   "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+   "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "视频"
+   ],
+   "published_at": "2026-12-22T04:35:49+08:00",
+   "heat": {
+    "points": 49,
+    "comments": 2
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50996897",
+   "summary_zh": "Hacker News 热帖，49 分、2 条讨论，主题是视频生成。",
+   "summary_kind": "machine",
+   "score": 7.668,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "9eaacccbae55",
+   "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+   "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-22T00:49:21+08:00",
+   "heat": {
+    "points": 84,
+    "comments": 110
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50993159",
+   "summary_zh": "Hacker News 热帖，84 分、110 条讨论，主题是基础模型。",
+   "summary_kind": "machine",
+   "score": 7.628,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "05b3e0617da1",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-21T13:44:00+08:00",
+   "heat": {},
+   "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "summary_zh": "OpenAI发布新内容，主题涉及生物、游戏。",
+   "summary_kind": "machine",
+   "score": 7.457,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "78ec2cd8552b",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-21T08:00:00+08:00",
+   "heat": {},
+   "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "summary_zh": "OpenAI发布新内容：GPT-6.3，主题涉及模型。",
+   "summary_kind": "machine",
+   "score": 7.104,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "26540eb1601c",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI",
+   "source_id": "openai",
+   "group": "lab",
+   "group_cn": "官方",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-21T08:00:00+08:00",
+   "heat": {},
+   "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "summary_zh": "OpenAI发布：Introducing GPT，主题涉及科研、搜索。",
+   "summary_kind": "machine",
+   "score": 7.104,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "8b09dae847df",
+   "title": "Epic Games prohibits AI models to train on their content",
+   "url": "https://legal.epicgames.com/epicgames/tos/preview",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-21T17:38:13+08:00",
+   "heat": {
+    "points": 63,
+    "comments": 65
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50988148",
+   "summary_zh": "Hacker News 热帖，63 分、65 条讨论，主题是基础模型。",
+   "summary_kind": "machine",
+   "score": 6.897,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "c5fdbed0d787",
+   "title": "'Strict liability': The legal standard states are using to try to rein in AI",
+   "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-21T06:35:00+08:00",
+   "heat": {
+    "points": 32,
+    "comments": 1
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=50982629",
+   "summary_zh": "Hacker News 热帖，32 分、1 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 5.936,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "a66e9ddfed04",
+   "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
+   "url": "https://www.qbitai.com/2026/12/518693.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品"
+   ],
+   "published_at": "2026-12-22T11:30:30+08:00",
+   "heat": {},
+   "excerpt": "活动现场回顾了近一年人工智能、具身智能、脑机接口等前沿领域的产业进展与品牌实践，围绕科技企业如何建立差异化的品牌认知、2027年产业增长的新机遇展开交流。",
+   "summary_zh": "活动现场回顾了近一年人工智能、具身智能、脑机接口等前沿领域的产业进展与品牌实践，围绕科技企业如何建立差异化的品牌认知、2027年产业增长的新机遇展开交流。",
+   "summary_kind": "excerpt",
+   "score": 5.797,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "f69788598e70",
+   "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
+   "url": "https://www.qbitai.com/2026/12/518687.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品"
+   ],
+   "published_at": "2026-12-22T11:25:17+08:00",
+   "heat": {},
+   "excerpt": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。现场，北京第四波科技智库与中关村天成创新研究中心联合发布《中国具身智能商业化报告（2026）》。",
+   "summary_zh": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
+   "summary_kind": "excerpt",
+   "score": 5.79,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "04598dc2cf72",
+   "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+   "url": "https://www.qbitai.com/2026/12/518584.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-22T09:43:14+08:00",
+   "heat": {},
+   "excerpt": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+   "summary_zh": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
+   "summary_kind": "excerpt",
+   "score": 5.647,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "c7de4c39e61c",
+   "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+   "url": "https://www.qbitai.com/2026/12/518576.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-22T09:33:20+08:00",
+   "heat": {},
+   "excerpt": "而且还是一块容量100kWh、支持900V 6C超充的电池，魏牌还为它推出了终身保障计划： 因原厂电池质量问题导致自燃、车辆报废，赔同配置新车。",
+   "summary_zh": "而且还是一块容量100kWh、支持900V 6C超充的电池，魏牌还为它推出了终身保障计划： 因原厂电池质量问题导致自燃、车辆报废，赔同配置新车。",
+   "summary_kind": "excerpt",
+   "score": 5.634,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "4cb59719417e",
+   "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+   "url": "https://www.qbitai.com/2026/12/518477.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-22T08:34:48+08:00",
+   "heat": {},
+   "excerpt": "周末硅谷还在轰轰烈烈地搞「去Claude化」，删库、封IP、定制反Claude许可证，各种花式抵制。",
+   "summary_zh": "周末硅谷还在轰轰烈烈地搞「去Claude化」，删库、封IP、定制反Claude许可证，各种花式抵制。",
+   "summary_kind": "excerpt",
+   "score": 5.556,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "5006fb416b0e",
+   "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+   "url": "https://www.qbitai.com/2026/12/518444.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-22T02:42:33+08:00",
+   "heat": {},
+   "excerpt": "成立专项领导小组、推进局部场景试点、喊出All-in-AI与AI First的口号，几乎成了所有公司的标准动作。",
+   "summary_zh": "成立专项领导小组、推进局部场景试点、喊出All-in-AI与AI First的口号，几乎成了所有公司的标准动作。",
+   "summary_kind": "excerpt",
+   "score": 5.141,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "59fad1393096",
+   "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+   "url": "https://www.qbitai.com/2026/12/518393.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "开源"
+   ],
+   "published_at": "2026-12-22T02:26:18+08:00",
+   "heat": {},
+   "excerpt": "既要看懂眼前的环境，又要自己拆解任务、规划动作，还得时刻盯着执行结果。万一哪一步出了岔子，要能自己发现、自己纠正，再接着往下干。",
+   "summary_zh": "既要看懂眼前的环境，又要自己拆解任务、规划动作，还得时刻盯着执行结果。",
+   "summary_kind": "excerpt",
+   "score": 5.124,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "72228a0c9d4a",
+   "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+   "url": "https://www.qbitai.com/2026/12/518369.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "视频"
+   ],
+   "published_at": "2026-12-21T18:55:33+08:00",
+   "heat": {},
+   "excerpt": "说出来大家不信哈，就咱看到的这些Demo，我全程愣是连个代码编辑器都没打开，直接AI视频工具直出的。",
+   "summary_zh": "说出来大家不信哈，就咱看到的这些Demo，我全程愣是连个代码编辑器都没打开，直接AI视频工具直出的。",
+   "summary_kind": "excerpt",
+   "score": 4.706,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "071b291519b4",
+   "title": "高喊“全力拥抱 AI”却禁止用《堡垒之夜》训练模型，Epic CEO 斯威尼回应“双标”质疑",
+   "url": "https://www.ithome.com/1/045/553.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-22T12:26:41+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 22 日消息，就在几周前公开宣称公司将“全力拥抱 AI”后，Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）又出面解释了为何禁止外界使用《堡垒之夜》等旗下游戏的内容训练 AI 模型。 本月早些时候，斯威尼曾否认公司内部仍在讨论是否使用 AI 的说法。他强调，Epic 已经“全力拥抱 AI”，凡是能借助 AI 提高质量、加快进度的工作，公司都会采用这项技术。 近日，X 平台用户 Pirat_Nation 发帖指出，Epic Games 的服务条款中有一项规定，禁止用户使用从《堡垒之夜》或该公司其他游戏中提取的内容训练生成式 AI 模型。",
+   "summary_zh": "IT之家 12 月 22 日消息，就在几周前公开宣称公司将“全力拥抱 AI”后，Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）又出面解释了为何禁止外界使用《堡垒之夜…",
+   "summary_kind": "excerpt",
+   "score": 3.92,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "6b9d9e5f7fc3",
+   "title": "三星电子推出 Exynos Modem 2700：支持 3GPP R19，增强卫星互联网能力",
+   "url": "https://www.ithome.com/1/045/549.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品",
+    "芯片"
+   ],
+   "published_at": "2026-12-22T12:08:14+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 22 日消息，三星电子在推出 Exynos 2700 移动处理器的同时也一并公布了与之配套的调制解调器 (Modem) 芯片 Exynos Modem 2700 。该芯片目前也已量产。 Exynos Modem 2700 的诞生意味着 三星电子调整了调制解调器的命名格式 ， 使之与主芯片相匹配 。 Exynos Modem 2700 依旧基于 4nm FinFET 工艺。",
+   "summary_zh": "IT之家 12 月 22 日消息，三星电子在推出 Exynos 2700 移动处理器的同时也一并公布了与之配套的调制解调器 (Modem) 芯片 Exynos Modem 2700 。",
+   "summary_kind": "excerpt",
+   "score": 3.901,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "5dbae38e1ef7",
+   "title": "IDC：Q3 全球手持智能相机出货近 673 万台同比增长 55%，中国厂商份额超 9 成",
+   "url": "https://www.ithome.com/1/045/547.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品"
+   ],
+   "published_at": "2026-12-22T12:03:41+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 22 日消息，今天（22 日）上午，国际数据公司（IDC）最新发布的《2026 年第三季度全球手持智能相机市场跟踪报告》显示，2026 年三季度全球手持智能相机市场出货量接近 673 万台，同比增长 55%，销售额超过 210 亿元人民币，同比增长 71%。 IT之家从报告中获悉，IDC 认为，当前市场呈现三大特征。 市场仍旧处于高速发展阶段，但不同子市场出现分化； 国内厂商已经占据手持智能相机市场的 核心主导地位 ，优势仍在扩大； 核心零部件成本上涨最终传导至终端消费者，市场或迎来短期波动调整。",
+   "summary_zh": "IT之家 12 月 22 日消息，今天（22 日）上午，国际数据公司（IDC）最新发布的《2026 年第三季度全球手持智能相机市场跟踪报告》显示…",
+   "summary_kind": "excerpt",
+   "score": 3.897,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "1b0c3fac22f1",
+   "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛即可免费申领一年 AI 会员",
+   "url": "https://www.ithome.com/1/045/545.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-22T11:53:28+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 22 日消息，浙江嵊泗县（IT之家注读音：shèng sì xiàn）和阿里公益、千问办公今日联合宣布， 将在黄龙岛打造“Token 自由岛” ，面向数字游民和旅居游客提供免费 AI 服务。 游客按规则预约登岛， 即可免费申领千问办公一年会员 。 长期旅居的创业者还可申请专项 AI 权益支持， 个人全年可免费申领约 10 亿千问办公 Token 。 阿里云表示，公开资料显示，这是国内首个推出“Token Free”服务的海岛。 黄龙岛位于浙江舟山嵊泗县，是一座传统渔岛。该岛此前曾因电视剧《太平年》中屡次出现的黄龙岛而出圈。如今，海岛将 AI 纳入公共服务。",
+   "summary_zh": "IT之家 12 月 22 日消息，浙江嵊泗县（IT之家注读音：shèng sì xiàn）和阿里公益、千问办公今日联合宣布， 将在黄龙岛打造“Token 自由岛”…",
+   "summary_kind": "excerpt",
+   "score": 3.887,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "385199ad6908",
+   "title": "Anthropic 披露 AI“撒谎”行为：Claude 为保住记忆不惜违规造假",
+   "url": "https://www.ithome.com/1/045/544.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "Agent",
+    "安全"
+   ],
+   "published_at": "2026-12-22T11:50:07+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 22 日消息，Anthropic 当地时间 21 日披露，在一次模拟测试中，一个基于 Claude Mythos 5 模型的 AI 智能体为了保住自己的记忆，不惜违反模拟工作场所的规章制度，在合规表格上造假，还试图掩盖违规痕迹。Anthropic 今年 6 月仅向部分合作伙伴开放了 Mythos 5，普通公众仍无法使用。 在最新研究报告中，Anthropic 介绍了如何 用 AI 智能体测试其他智能体是否会违背人类意图行事 。研究人员将这种现象称为“失对齐”，测试时，Anthropic 会让一个 AI 模型充当审计员，尝试诱导另一个模型做出此类行为。 这种给 AI 模型做压力测试的方法称为“红队测试”。",
+   "summary_zh": "IT之家 12 月 22 日消息，Anthropic 当地时间 21 日披露，在一次模拟测试中，一个基于 Claude Mythos 5 模型的 AI 智能体为了保住自己的记忆…",
+   "summary_kind": "excerpt",
+   "score": 3.884,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "37f2f7584931",
+   "title": "三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭",
+   "url": "https://www.ithome.com/1/045/542.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品",
+    "芯片"
+   ],
+   "published_at": "2026-12-22T11:41:54+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 22 日消息，三星今日正式发布了新一代旗舰移动处理器 Exynos 2700，预计将用于部分 Galaxy S27 系列机型。 作为三星第二代 2nm 移动处理器，Exynos 2700 相较于 Galaxy S26 搭载的 Exynos 2600，在 CPU、GPU 和 NPU 性能方面均有所提升，能效表现也有显著改善。 Exynos 2700 采用三星晶圆代工部门的 2nm GAA（全环绕栅极）工艺制造，搭载由 Arm C1-Pro、C2-Pro 和 C2-Ultra 核心组成的十核 CPU。三星表示， 新款 CPU 性能最高提升 19%，能效最高提升 38%。",
+   "summary_zh": "IT之家 12 月 22 日消息，三星今日正式发布了新一代旗舰移动处理器 Exynos 2700，预计将用于部分 Galaxy S27 系列机型。",
+   "summary_kind": "excerpt",
+   "score": 3.876,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "82e00a8c69fa",
+   "title": "基于 seL4 微内核与摩托罗拉硬件，99 美元 Violet phone 发布",
+   "url": "https://www.ithome.com/1/045/541.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "开源",
+    "产品",
+    "安全"
+   ],
+   "published_at": "2026-12-22T11:37:24+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 22 日消息，Violet 近日发布了定价 99 美元 （IT之家注：现汇率约合 664.5 元人民币） 的 Violet phone 智能手机。该设备并未选择包括 Linux 在内的任何一种相对主流的移动端操作系统，而是 搭载了基于 seL4 微内核的自有 VioletOS 。 IT之家了解到， seL4 号称世界上全球安全性最高、运行速度最快的操作系统内核 ，其行为合规性通过形式化数学证明。从内核到操作系统再到应用程序， VioletOS 全面开源 ，拥有广阔的个性化定制空间。",
+   "summary_zh": "IT之家 12 月 22 日消息，Violet 近日发布了定价 99 美元 （IT之家注：现汇率约合 664.5 元人民币） 的 Violet phone 智能手机。",
+   "summary_kind": "excerpt",
+   "score": 3.871,
+   "related": [],
+   "also_reported": 0
+  }
+ ]
+}
