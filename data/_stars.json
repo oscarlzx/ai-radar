@@ -210,5 +210,21 @@
  "valvo2999/claude-jailbreak": {
   "stars": 129,
   "date": "2026-12-24"
+ },
+ "zeeekh35k/deepseek-pojia": {
+  "stars": 551,
+  "date": "2026-12-25"
+ },
+ "bharinosha/deepseek-harness-pojia": {
+  "stars": 253,
+  "date": "2026-12-25"
+ },
+ "cscsearching/ai-api-price-calculator": {
+  "stars": 225,
+  "date": "2026-12-25"
+ },
+ "hawerjamon/gpt-pojia": {
+  "stars": 186,
+  "date": "2026-12-25"
  }
 }

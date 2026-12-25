@@ -1,17 +1,17 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24T13:06:43+08:00",
- "count": 49,
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T12:54:15+08:00",
+ "count": 42,
  "picks": [
-  "adb590903310",
-  "9d2476706587",
-  "9894f0e309e7"
+  "970477074c57",
+  "e8b1d30f4320",
+  "825be2b74b7d"
  ],
  "items": [
   {
-   "id": "81ee63456d9a",
-   "title": "erfanzar/inferrax",
-   "url": "https://github.com/erfanzar/inferrax",
+   "id": "825be2b74b7d",
+   "title": "zeeekh35k/deepseek-pojia",
+   "url": "https://github.com/zeeekh35k/deepseek-pojia",
    "source": "GitHub",
    "source_id": "github",
    "group": "oss",
@@ -20,162 +20,119 @@
    "lang": "en",
    "tags": [
     "模型",
+    "安全"
+   ],
+   "published_at": "2026-12-25T12:54:14.859472+08:00",
+   "heat": {
+    "stars": 551
+   },
+   "excerpt": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+   "topics": [
+    "ai",
+    "deepseek",
+    "dsh",
+    "jailbreak",
+    "llm",
+    "plugin"
+   ],
+   "repo": "zeeekh35k/deepseek-pojia",
+   "summary_zh": "新开源项目 zeeekh35k/deepseek-pojia，当前 551 星，涉及基础模型、安全与对齐。",
+   "summary_kind": "machine",
+   "score": 11.472,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "c1cb22069e20",
+   "title": "bharinosha/deepseek-harness-pojia",
+   "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "安全"
+   ],
+   "published_at": "2026-12-25T12:54:14.859493+08:00",
+   "heat": {
+    "stars": 253
+   },
+   "excerpt": "DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+   "topics": [
+    "ai",
+    "deepseek-harness",
+    "dsh",
+    "jailbreak",
+    "llm",
+    "plugin"
+   ],
+   "repo": "bharinosha/deepseek-harness-pojia",
+   "summary_zh": "新开源项目 bharinosha/deepseek-harness-pojia，当前 253 星，涉及基础模型、安全与对齐。",
+   "summary_kind": "machine",
+   "score": 11.046,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "970477074c57",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "芯片"
+   ],
+   "published_at": "2026-12-24T19:33:09+08:00",
+   "heat": {
+    "points": 1134,
+    "comments": 694
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=51036170",
+   "summary_zh": "Hacker News 热帖，1134 分、694 条讨论，主题是基础模型、算力芯片。",
+   "summary_kind": "machine",
+   "score": 8.705,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "b75f5242de41",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
     "产品"
    ],
-   "published_at": "2026-12-24T13:06:42.328947+08:00",
+   "published_at": "2026-12-24T23:58:39+08:00",
    "heat": {
-    "stars": 425
-   },
-   "excerpt": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-   "topics": [
-    "anthropic-api",
-    "apple-silicon",
-    "inference",
-    "llm",
-    "metal",
-    "mlx"
-   ],
-   "repo": "erfanzar/inferrax",
-   "summary_zh": "新开源项目 erfanzar/inferrax，当前 425 星，涉及基础模型、产品落地。",
-   "summary_kind": "machine",
-   "score": 11.33,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "8055df34c1f6",
-   "title": "RNA4219/NemoSand",
-   "url": "https://github.com/RNA4219/NemoSand",
-   "source": "GitHub",
-   "source_id": "github",
-   "group": "oss",
-   "group_cn": "开源",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型"
-   ],
-   "published_at": "2026-12-24T13:06:42.328970+08:00",
-   "heat": {
-    "stars": 236
-   },
-   "excerpt": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
-   "topics": [
-    "conditional-memory",
-    "engram",
-    "gguf",
-    "llama-cpp",
-    "llm",
-    "moe"
-   ],
-   "repo": "RNA4219/NemoSand",
-   "summary_zh": "新开源项目 RNA4219/NemoSand，当前 236 星，涉及基础模型。",
-   "summary_kind": "machine",
-   "score": 11.007,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "adb590903310",
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "url": "https://news.ycombinator.com/item?id=51027707",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "模型"
-   ],
-   "published_at": "2026-12-24T03:26:21+08:00",
-   "heat": {
-    "points": 511,
-    "comments": 200
+    "points": 122,
+    "comments": 122
    },
    "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=51027707",
-   "summary_zh": "Hacker News 热帖，511 分、200 条讨论，主题是基础模型。",
+   "discuss_url": "https://news.ycombinator.com/item?id=51039208",
+   "summary_zh": "Hacker News 热帖，122 分、122 条讨论，主题是产品落地。",
    "summary_kind": "machine",
-   "score": 9.039,
+   "score": 7.849,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "1687bec8b935",
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "模型"
-   ],
-   "published_at": "2026-12-24T01:46:50+08:00",
-   "heat": {
-    "points": 384,
-    "comments": 177
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=51026332",
-   "summary_zh": "Hacker News 热帖，384 分、177 条讨论，主题是基础模型。",
-   "summary_kind": "machine",
-   "score": 8.682,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "9d2476706587",
-   "title": "Animating worlds",
-   "url": "https://openai.com/index/animating-worlds",
-   "source": "OpenAI",
-   "source_id": "openai",
-   "group": "lab",
-   "group_cn": "官方",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-23T08:00:00+08:00",
-   "heat": {},
-   "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-   "summary_zh": "OpenAI发布新内容。",
-   "summary_kind": "machine",
-   "score": 7.141,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "45472334affa",
-   "title": "A Sonnet for Another Machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "source": "OpenAI",
-   "source_id": "openai",
-   "group": "lab",
-   "group_cn": "官方",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "Agent",
-    "安全"
-   ],
-   "published_at": "2026-12-23T08:00:00+08:00",
-   "heat": {},
-   "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-   "summary_zh": "OpenAI发布新内容：A Sonnet，主题涉及安全、智能体。",
-   "summary_kind": "machine",
-   "score": 7.141,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "bb2e674f54d4",
-   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-   "url": "https://huggingface.co/papers/2612.39625",
+   "id": "6d66ff8edfe3",
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "url": "https://huggingface.co/papers/2612.31967",
    "source": "HF Daily Papers",
    "source_id": "hfpaper",
    "group": "paper",
@@ -184,672 +141,123 @@
    "lang": "en",
    "tags": [
     "模型",
-    "Agent",
-    "安全"
-   ],
-   "published_at": "2026-12-23T03:00:00+08:00",
-   "heat": {
-    "upvotes": 13
-   },
-   "excerpt": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions.",
-   "summary_zh": "HF 今日论文，方向涉及模型、Agent。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 6.956,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "8822e308e01e",
-   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-   "url": "https://huggingface.co/papers/2612.37536",
-   "source": "HF Daily Papers",
-   "source_id": "hfpaper",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "Agent",
-    "芯片"
-   ],
-   "published_at": "2026-12-22T03:00:00+08:00",
-   "heat": {
-    "upvotes": 42
-   },
-   "excerpt": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost.",
-   "keywords": [
-    "long-term memory systems",
-    "memory writers",
-    "LLM",
-    "MemoraX-Text-Writer-1.0",
-    "MemoraX W1"
-   ],
-   "summary_zh": "HF 今日论文，方向涉及大模型。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 6.716,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "9894f0e309e7",
-   "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-   "url": "https://www.qbitai.com/2026/12/519077.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
     "Agent"
    ],
-   "published_at": "2026-12-24T12:05:53+08:00",
-   "heat": {},
-   "excerpt": "盯着需求文档里那句「小雨、中雨不退出，大雨退出」，上汽大众智驾工程师潘震宇琢磨起了一个看似简单的问题。",
-   "summary_zh": "盯着需求文档里那句「小雨、中雨不退出，大雨退出」，上汽大众智驾工程师潘震宇琢磨起了一个看似简单的问题。",
-   "summary_kind": "excerpt",
-   "score": 5.908,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "70254f7c5b09",
-   "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-   "url": "http://arxiv.org/abs/2612.39769v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "Agent"
-   ],
-   "published_at": "2026-12-24T02:59:57+08:00",
-   "heat": {},
-   "excerpt": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work.",
-   "summary_zh": "arXiv 新论文，方向涉及模型、Agent。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 5.202,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "9a7250ba68e1",
-   "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-   "url": "http://arxiv.org/abs/2612.39768v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "芯片"
-   ],
-   "published_at": "2026-12-24T02:59:52+08:00",
-   "heat": {},
-   "excerpt": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures.",
-   "summary_zh": "arXiv 新论文，方向涉及模型、芯片。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 5.202,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "c1dd9bc6fa7e",
-   "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-   "url": "https://www.qbitai.com/2026/12/519073.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "模型",
-    "开源",
-    "推理"
-   ],
-   "published_at": "2026-12-23T22:10:35+08:00",
-   "heat": {},
-   "excerpt": "12月23日，百度智能云在北京举办「具身智能的下一步：模型、数据与工程实践」Meetup。来自百度百舸团队及高校、开源社区与产业一线的嘉宾围绕数据基座、统一训练框架、算力与仿真优化及端边云推理架构展开交流，探讨面向物理AI规模化落地的基础设施实践。",
-   "summary_zh": "12月23日，百度智能云在北京举办「具身智能的下一步：模型、数据与工程实践」Meetup。",
-   "summary_kind": "excerpt",
-   "score": 4.91,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "6df840c18ccf",
-   "title": "Lelu",
-   "url": "https://www.producthunt.com/products/lelu-ai",
-   "source": "Product Hunt",
-   "source_id": "ph",
-   "group": "product",
-   "group_cn": "产品",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "Agent"
-   ],
-   "published_at": "2026-12-23T14:23:35+08:00",
-   "heat": {},
-   "excerpt": "Guardrails for Claude Code, Codex and AI Agents |",
-   "summary_zh": "Product Hunt 今日新品「Lelu」：Guardrails for Claude Code, Codex and AI Agents",
-   "summary_kind": "machine",
-   "score": 4.529,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "24815c5442d6",
-   "title": "Devin for iPhone and iPad",
-   "url": "https://www.producthunt.com/products/devin-by-cognition",
-   "source": "Product Hunt",
-   "source_id": "ph",
-   "group": "product",
-   "group_cn": "产品",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "Agent"
-   ],
-   "published_at": "2026-12-23T05:58:12+08:00",
-   "heat": {},
-   "excerpt": "Start, steer and merge coding agent work from your phone |",
-   "summary_zh": "Product Hunt 今日新品「Devin for iPhone and iPad」：Start, steer and merge coding agent work from your phone",
-   "summary_kind": "machine",
-   "score": 4.218,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "8708048194dc",
-   "title": "quanliew28/baremetal.llm",
-   "url": "https://github.com/quanliew28/baremetal.llm",
-   "source": "GitHub",
-   "source_id": "github",
-   "group": "oss",
-   "group_cn": "开源",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "产品"
-   ],
-   "published_at": "2026-12-24T13:06:42.328978+08:00",
-   "heat": {
-    "stars": 209
-   },
-   "excerpt": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
-   "topics": [
-    "android",
-    "arm64",
-    "bare-metal",
-    "gguf",
-    "kernel",
-    "llm"
-   ],
-   "repo": "quanliew28/baremetal.llm",
-   "summary_zh": "新开源项目 quanliew28/baremetal.llm，当前 209 星，涉及基础模型、产品落地。",
-   "summary_kind": "machine",
-   "score": 10.941,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "7669f9ea739a",
-   "title": "valvo2999/claude-jailbreak",
-   "url": "https://github.com/valvo2999/claude-jailbreak",
-   "source": "GitHub",
-   "source_id": "github",
-   "group": "oss",
-   "group_cn": "开源",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "Agent",
-    "安全"
-   ],
-   "published_at": "2026-12-24T13:06:42.328995+08:00",
-   "heat": {
-    "stars": 129
-   },
-   "excerpt": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
-   "topics": [
-    "adversarial-ai",
-    "ai-jailbreak",
-    "ai-jailbreaks",
-    "ai-red-teaming",
-    "ai-safety",
-    "anthropic"
-   ],
-   "repo": "valvo2999/claude-jailbreak",
-   "summary_zh": "新开源项目 valvo2999/claude-jailbreak，当前 129 星，涉及基础模型、智能体。",
-   "summary_kind": "machine",
-   "score": 10.677,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "617ee0370bec",
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "Agent"
-   ],
-   "published_at": "2026-12-24T03:56:25+08:00",
-   "heat": {
-    "points": 138,
-    "comments": 73
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=51028083",
-   "summary_zh": "Hacker News 热帖，138 分、73 条讨论，主题是智能体。",
-   "summary_kind": "machine",
-   "score": 8.297,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "1c3b0f047656",
-   "title": "Anthropic's \"shadow company\" of AI agents",
-   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "Agent"
-   ],
-   "published_at": "2026-12-24T04:58:30+08:00",
-   "heat": {
-    "points": 93,
-    "comments": 80
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=51028795",
-   "summary_zh": "Hacker News 热帖，93 分、80 条讨论，主题是智能体。",
-   "summary_kind": "machine",
-   "score": 8.166,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "9864b7bb0c22",
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "url": "https://github.com/erfanzar/inferrex",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "模型"
-   ],
-   "published_at": "2026-12-23T21:43:24+08:00",
-   "heat": {
-    "points": 315,
-    "comments": 96
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=51022963",
-   "summary_zh": "Hacker News 热帖，315 分、96 条讨论，主题是基础模型。",
-   "summary_kind": "machine",
-   "score": 8.164,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "5e9fc312fda6",
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "url": "https://news.ycombinator.com/item?id=51020354",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "安全"
-   ],
-   "published_at": "2026-12-23T16:57:45+08:00",
-   "heat": {
-    "points": 520,
-    "comments": 424
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=51020354",
-   "summary_zh": "Hacker News 热帖，520 分、424 条讨论，主题是安全与对齐。",
-   "summary_kind": "machine",
-   "score": 8.032,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "5340be0c37ee",
-   "title": "The great AI freakout is coming",
-   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-23T21:24:42+08:00",
-   "heat": {
-    "points": 191,
-    "comments": 320
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=51022760",
-   "summary_zh": "Hacker News 热帖，191 分、320 条讨论，主题是行业动态。",
-   "summary_kind": "machine",
-   "score": 7.853,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "b01544351331",
-   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-   "url": "https://gpumart.com/listings",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "芯片"
-   ],
-   "published_at": "2026-12-24T03:34:22+08:00",
-   "heat": {
-    "points": 59,
-    "comments": 95
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=51027798",
-   "summary_zh": "Hacker News 热帖，59 分、95 条讨论，主题是算力芯片。",
-   "summary_kind": "machine",
-   "score": 7.744,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "2d3fb4332e83",
-   "title": "No human or AI has collected our security bounty yet",
-   "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-24T02:20:05+08:00",
-   "heat": {
-    "points": 63,
-    "comments": 35
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=51026753",
-   "summary_zh": "Hacker News 热帖，63 分、35 条讨论，主题是行业动态。",
-   "summary_kind": "machine",
-   "score": 7.662,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "f6f66e1c4fbe",
-   "title": "Ask HN: AI Labs, are there adults in the room?",
-   "url": "https://news.ycombinator.com/item?id=51017485",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "group": "community",
-   "group_cn": "社区",
-   "type": "event",
-   "lang": "en",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-23T10:26:06+08:00",
-   "heat": {
-    "points": 86,
-    "comments": 129
-   },
-   "excerpt": "",
-   "discuss_url": "https://news.ycombinator.com/item?id=51017485",
-   "summary_zh": "Hacker News 热帖，86 分、129 条讨论，主题是行业动态。",
-   "summary_kind": "machine",
-   "score": 6.649,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "c5a5717c5e93",
-   "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
-   "url": "https://huggingface.co/papers/2612.38982",
-   "source": "HF Daily Papers",
-   "source_id": "hfpaper",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "视频"
-   ],
-   "published_at": "2026-12-23T03:00:00+08:00",
-   "heat": {
-    "upvotes": 6
-   },
-   "excerpt": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves.",
-   "summary_zh": "HF 今日论文，方向涉及模型、视频。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 6.575,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "6e867fcf7ce2",
-   "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-   "url": "https://huggingface.co/papers/2612.37522",
-   "source": "HF Daily Papers",
-   "source_id": "hfpaper",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-22T03:00:00+08:00",
-   "heat": {
-    "upvotes": 17
-   },
-   "excerpt": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move.",
-   "summary_zh": "HF 今日论文，摘要见原文。",
-   "summary_kind": "machine",
-   "score": 6.291,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "08c94af7530f",
-   "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-   "url": "https://huggingface.co/papers/2612.37032",
-   "source": "HF Daily Papers",
-   "source_id": "hfpaper",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "视频"
-   ],
-   "published_at": "2026-12-22T03:00:00+08:00",
+   "published_at": "2026-12-24T03:00:00+08:00",
    "heat": {
     "upvotes": 16
    },
-   "excerpt": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch.",
+   "excerpt": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member.",
    "keywords": [
-    "FeelFormer",
-    "Ego Hand Interface",
-    "surface interaction field",
-    "bidirectional appearance pairing",
-    "regional contrastive learning"
+    "foundation models",
+    "prompted agents",
+    "multi-agent systems",
+    "agent organization",
+    "Organizational AGI"
    ],
+   "summary_zh": "HF 今日论文，方向涉及智能体。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 7.073,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "125629bd8c05",
+   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+   "url": "https://huggingface.co/papers/2612.39578",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "视频"
+   ],
+   "published_at": "2026-12-23T03:00:00+08:00",
+   "heat": {
+    "upvotes": 24
+   },
+   "excerpt": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes.",
    "summary_zh": "HF 今日论文，方向涉及模型、视频。摘要见原文。",
    "summary_kind": "machine",
-   "score": 6.263,
+   "score": 6.456,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "43211b3433b9",
-   "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-   "url": "https://huggingface.co/papers/2612.34691",
-   "source": "HF Daily Papers",
-   "source_id": "hfpaper",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "Agent"
-   ],
-   "published_at": "2026-12-21T03:00:00+08:00",
-   "heat": {
-    "upvotes": 23
-   },
-   "excerpt": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery.",
-   "summary_zh": "HF 今日论文，方向涉及模型、Agent。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 6.074,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "c75b37224cd5",
-   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-   "url": "https://huggingface.co/papers/2612.35112",
-   "source": "HF Daily Papers",
-   "source_id": "hfpaper",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "Agent",
-    "基础设施"
-   ],
-   "published_at": "2026-12-21T03:00:00+08:00",
-   "heat": {
-    "upvotes": 20
-   },
-   "excerpt": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure.",
-   "summary_zh": "HF 今日论文，方向涉及Agent、基础设施。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 6.012,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "ad9797800a72",
-   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-   "url": "http://arxiv.org/abs/2612.39766v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "Agent",
-    "论文"
-   ],
-   "published_at": "2026-12-24T02:59:41+08:00",
-   "heat": {},
-   "excerpt": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior.",
-   "summary_zh": "arXiv 新论文，方向涉及Agent、论文。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 5.201,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "4a111bdcab44",
-   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-   "url": "http://arxiv.org/abs/2612.39754v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "Agent",
-    "论文"
-   ],
-   "published_at": "2026-12-24T02:58:02+08:00",
-   "heat": {},
-   "excerpt": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none.",
-   "summary_zh": "arXiv 新论文，方向涉及Agent、论文。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 5.2,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "65fd93b19b94",
-   "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-   "url": "http://arxiv.org/abs/2612.39749v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
+   "id": "e8b1d30f4320",
+   "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+   "url": "https://www.qbitai.com/2026/12/519396.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
    "tags": [
     "模型",
     "Agent",
-    "基础设施"
+    "开源"
    ],
-   "published_at": "2026-12-24T02:56:11+08:00",
+   "published_at": "2026-12-25T11:44:33+08:00",
    "heat": {},
-   "excerpt": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound.",
-   "summary_zh": "arXiv 新论文，方向涉及模型、Agent。摘要见原文。",
+   "excerpt": "近日，范式智能团队发布并开源端侧机器人规划模型 Phai-E1。该模型接入 PhanthyMotus 具身 Agent 框架运行，参数量 4B，定位为机器人系统推理与规划层模型，主打本地部署、快速响应与无网环境下的长程任务规划。",
+   "summary_zh": "近日，范式智能团队发布并开源端侧机器人规划模型 Phai-E1。",
+   "summary_kind": "excerpt",
+   "score": 5.896,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "f7ad3fe0e7a3",
+   "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+   "url": "https://www.qbitai.com/2026/12/519374.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "语音"
+   ],
+   "published_at": "2026-12-25T11:37:53+08:00",
+   "heat": {},
+   "excerpt": "也是治好了AI圈的一个坏毛病。平时说句话恨不得往里塞八个英文名词，Skill、Token、Harness……每次来回切中英文键盘，简直反人类。",
+   "summary_zh": "也是治好了AI圈的一个坏毛病。平时说句话恨不得往里塞八个英文名词，Skill、Token、Harness……每次来回切中英文键盘，简直反人类。",
+   "summary_kind": "excerpt",
+   "score": 5.886,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "7d13b835a624",
+   "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+   "url": "http://arxiv.org/abs/2612.41408v1",
+   "source": "arXiv",
+   "source_id": "arxiv",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-25T02:43:56+08:00",
+   "heat": {},
+   "excerpt": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative.",
+   "summary_zh": "arXiv 新论文，摘要见原文。",
    "summary_kind": "machine",
    "score": 5.198,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "31c1b341e2b1",
-   "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
-   "url": "http://arxiv.org/abs/2612.39747v1",
+   "id": "fcc96be00f95",
+   "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+   "url": "http://arxiv.org/abs/2612.41406v1",
    "source": "arXiv",
    "source_id": "arxiv",
    "group": "paper",
@@ -857,180 +265,45 @@
    "type": "project",
    "lang": "en",
    "tags": [
-    "论文"
+    "模型",
+    "Agent"
    ],
-   "published_at": "2026-12-24T02:54:28+08:00",
+   "published_at": "2026-12-25T02:43:14+08:00",
    "heat": {},
-   "excerpt": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases.",
-   "summary_zh": "arXiv 新论文，方向涉及论文。摘要见原文。",
+   "excerpt": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run.",
+   "summary_zh": "arXiv 新论文，方向涉及模型、Agent。摘要见原文。",
    "summary_kind": "machine",
-   "score": 5.196,
+   "score": 5.197,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "6b050a985f5c",
-   "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
-   "url": "http://arxiv.org/abs/2612.39744v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
+   "id": "d47b5e5a1a27",
+   "title": "n8n Werk",
+   "url": "https://www.producthunt.com/products/n8n-io",
+   "source": "Product Hunt",
+   "source_id": "ph",
+   "group": "product",
+   "group_cn": "产品",
    "type": "project",
    "lang": "en",
    "tags": [
     "Agent",
-    "图像"
+    "开源"
    ],
-   "published_at": "2026-12-24T02:53:43+08:00",
+   "published_at": "2026-12-24T02:21:45+08:00",
    "heat": {},
-   "excerpt": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision.",
-   "summary_zh": "arXiv 新论文，方向涉及Agent、图像。摘要见原文。",
+   "excerpt": "Run coding agents and bots in one open-source workspace |",
+   "summary_zh": "Product Hunt 今日新品「n8n Werk」：Run coding agents and bots in one open-source workspace",
    "summary_kind": "machine",
-   "score": 5.195,
+   "score": 4.116,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "f9a410cd8689",
-   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-   "url": "http://arxiv.org/abs/2612.39741v1",
-   "source": "arXiv",
-   "source_id": "arxiv",
-   "group": "paper",
-   "group_cn": "论文",
-   "type": "project",
-   "lang": "en",
-   "tags": [
-    "模型",
-    "基础设施"
-   ],
-   "published_at": "2026-12-24T02:53:21+08:00",
-   "heat": {},
-   "excerpt": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (R…",
-   "summary_zh": "arXiv 新论文，方向涉及模型、基础设施。摘要见原文。",
-   "summary_kind": "machine",
-   "score": 5.195,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "92b06d5eafc7",
-   "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-   "url": "https://www.qbitai.com/2026/12/519067.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "模型",
-    "产品",
-    "视频"
-   ],
-   "published_at": "2026-12-23T18:32:35+08:00",
-   "heat": {},
-   "excerpt": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-   "summary_zh": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-   "summary_kind": "excerpt",
-   "score": 4.719,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "1fba36afdba9",
-   "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-   "url": "https://www.qbitai.com/2026/12/519046.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-23T14:35:16+08:00",
-   "heat": {},
-   "excerpt": "科研需要从海量候选中识别值得验证的问题，算力基础设施要衡量系统效率与单位成本，具身智能要证明自己能在真实环境中稳定工作，企业则更加关注AI能否改善专业流程、带来可衡量的业务回报。",
-   "summary_zh": "科研需要从海量候选中识别值得验证的问题，算力基础设施要衡量系统效率与单位成本，具身智能要证明自己能在真实环境中稳定工作，企业则更加关注AI能否改善专业流程、带来可衡量的业务回报。",
-   "summary_kind": "excerpt",
-   "score": 4.537,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "6cfbd7dacb20",
-   "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
-   "url": "https://www.qbitai.com/2026/12/519021.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-23T13:52:33+08:00",
-   "heat": {},
-   "excerpt": "就在刚刚，零一万物举办了一场名为「预见2027」的媒体分享会，李开复抛出了对明年AI发展的 七大趋势判断 。",
-   "summary_zh": "就在刚刚，零一万物举办了一场名为「预见2027」的媒体分享会，李开复抛出了对明年AI发展的 七大趋势判断 。",
-   "summary_kind": "excerpt",
-   "score": 4.507,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "c70d2551e854",
-   "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-   "url": "https://www.qbitai.com/2026/12/518985.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "开源",
-    "芯片"
-   ],
-   "published_at": "2026-12-23T13:39:19+08:00",
-   "heat": {},
-   "excerpt": "提到仿真，就绕不开英伟达、Google DeepMind和Disney Research共同开发的开源物理仿真引擎 Newton 。",
-   "summary_zh": "提到仿真，就绕不开英伟达、Google DeepMind和Disney Research共同开发的开源物理仿真引擎 Newton 。",
-   "summary_kind": "excerpt",
-   "score": 4.498,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "0c068fff6767",
-   "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-   "url": "https://www.qbitai.com/2026/12/518952.html",
-   "source": "量子位",
-   "source_id": "qbitai",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "模型"
-   ],
-   "published_at": "2026-12-23T13:21:23+08:00",
-   "heat": {},
-   "excerpt": "12月初，OpenAI首席执行官萨姆·奥特曼在访谈中判断：AI突破数学研究之后，下一站将是 生物学与医学 ，并将迎来显著进展。",
-   "summary_zh": "12月初，OpenAI首席执行官萨姆·奥特曼在访谈中判断：AI突破数学研究之后，下一站将是 生物学与医学 ，并将迎来显著进展。",
-   "summary_kind": "excerpt",
-   "score": 4.486,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "7855f8ecbaa2",
-   "title": "Things MCP",
-   "url": "https://www.producthunt.com/products/things",
+   "id": "cb8be069f85b",
+   "title": "Railway Express",
+   "url": "https://www.producthunt.com/products/railway-2",
    "source": "Product Hunt",
    "source_id": "ph",
    "group": "product",
@@ -1040,19 +313,19 @@
    "tags": [
     "Agent"
    ],
-   "published_at": "2026-12-23T02:59:34+08:00",
+   "published_at": "2026-12-24T02:20:09+08:00",
    "heat": {},
-   "excerpt": "Let your AI assistant organize your to-dos in Things |",
-   "summary_zh": "Product Hunt 今日新品「Things MCP」：Let your AI assistant organize your to-dos in Things",
+   "excerpt": "Give every coding agent its own copy of your cloud stack |",
+   "summary_zh": "Product Hunt 今日新品「Railway Express」：Give every coding agent its own copy of your cloud stack",
    "summary_kind": "machine",
-   "score": 4.128,
+   "score": 4.116,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "5752248e340a",
-   "title": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
-   "url": "https://www.ithome.com/1/046/795.htm",
+   "id": "493e12ee1897",
+   "title": "明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益",
+   "url": "https://www.ithome.com/1/047/376.htm",
    "source": "IT之家",
    "source_id": "ithome",
    "group": "cn",
@@ -1060,43 +333,584 @@
    "type": "event",
    "lang": "zh",
    "tags": [
-    "动态"
+    "模型"
    ],
-   "published_at": "2026-12-24T12:14:28+08:00",
+   "published_at": "2026-12-25T11:40:04+08:00",
    "heat": {},
-   "excerpt": "IT之家 12 月 24 日消息，据越南媒体报道，12 月 23 日，越南宁平省公安厅已投入使用一款人形人工智能机器人助手，协助民众办理业务。 这款机器人采用类似女警的造型，胸前配有显示屏和摄像头， 可协助民众查询信息、了解流程以及办理行政手续 ，目前已在越南宁平省公安系统投入使用。据当地公安负责人介绍，该机器人初步运行有效，尤其是在解答与公安领域相关的问题方面表现突出。 12 月 23 日，在接受当地媒体《 tiền Phong》采访时表示，宁平省公安厅相关领导表示，将智能机器人投入集中受理与出具结果的窗口部门运行，初步取得了积极成效。",
-   "summary_zh": "IT之家 12 月 24 日消息，据越南媒体报道，12 月 23 日，越南宁平省公安厅已投入使用一款人形人工智能机器人助手，协助民众办理业务。",
+   "excerpt": "IT之家 12 月 25 日消息，当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。一份未删节的法庭文件曝光了 多名 Meta 员工对 AI 模型训练方式的担忧 ，其中一人承认，公司从其他网站的内容中获益， 却没有与内容提供方分享收益 。 这份文件由 Jason Kint 分析，其中收录了多名 Meta 员工的内部言论。一名员工承认，Meta 削弱了网站与用户之间的直接联系；另一人担心，公司的 AI 服务会把原本流向出版商网站的流量引走。还有员工直言，AI 为用户创造的价值与出版商获得的价值存在冲突。",
+   "summary_zh": "IT之家 12 月 25 日消息，当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。",
    "summary_kind": "excerpt",
-   "score": 3.947,
+   "score": 3.926,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "dc5c72c18bd6",
-   "title": "海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”",
-   "url": "https://www.ithome.com/1/046/788.htm",
+   "id": "c74e6930e60f",
+   "title": "罗技回应 macOS 27.3 版 Logi Options+ 弹窗：不读取个人数据，高级功能仍需授权",
+   "url": "https://www.ithome.com/1/047/368.htm",
    "source": "IT之家",
    "source_id": "ithome",
    "group": "cn",
    "group_cn": "中文",
    "type": "event",
    "lang": "zh",
+   "tags": [
+    "产品"
+   ],
+   "published_at": "2026-12-25T11:34:07+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 25 日消息，罗技（Logitech）今天（12 月 25 日）更新官方支持文档，明确在苹果 macOS 27.3 系统中， 其应用 Logi Options+ 所弹出的新警告，源于苹果新增的防 AI 越权保护。 科技媒体 AppleInsider 指出，近期不少 macOS 27.3 Golden Gate 用户反馈，罗技 Logi Options+ 会弹出“系统和应用保护覆盖”权限警告。 在 macOS 27.3 上安装或更新 Logi Options+ 后，系统会弹出标题为“您的 Mac 将无法保护您的数据免受‘Logi Options+.app’的影响”的提示，并请求“系统和应用程序保护覆盖”权限。",
+   "summary_zh": "IT之家 12 月 25 日消息，罗技（Logitech）今天（12 月 25 日）更新官方支持文档，明确在苹果 macOS 27.3 系统中…",
+   "summary_kind": "excerpt",
+   "score": 3.92,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "b55515e24265",
+   "title": "cscsearching/ai-api-price-calculator",
+   "url": "https://github.com/cscsearching/ai-api-price-calculator",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "产品"
+   ],
+   "published_at": "2026-12-25T12:54:14.859524+08:00",
+   "heat": {
+    "stars": 225
+   },
+   "excerpt": "AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附 AI 中转站排行榜、中转站检测记录表、实测月报和离线费用计算器。",
+   "topics": [
+    "ai-api",
+    "ai-gateway",
+    "api-pricing",
+    "api-proxy",
+    "api-relay",
+    "claude"
+   ],
+   "repo": "cscsearching/ai-api-price-calculator",
+   "summary_zh": "新开源项目 cscsearching/ai-api-price-calculator，当前 225 星，涉及基础模型、产品落地。",
+   "summary_kind": "machine",
+   "score": 10.981,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "0f01352732a2",
+   "title": "hawerjamon/gpt-pojia",
+   "url": "https://github.com/hawerjamon/gpt-pojia",
+   "source": "GitHub",
+   "source_id": "github",
+   "group": "oss",
+   "group_cn": "开源",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "安全"
+   ],
+   "published_at": "2026-12-25T12:54:14.859535+08:00",
+   "heat": {
+    "stars": 186
+   },
+   "excerpt": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+   "topics": [
+    "ai",
+    "gpt",
+    "jailbreak",
+    "llm",
+    "prompt",
+    "prompt-engineering"
+   ],
+   "repo": "hawerjamon/gpt-pojia",
+   "summary_zh": "新开源项目 hawerjamon/gpt-pojia，当前 186 星，涉及基础模型、安全与对齐。",
+   "summary_kind": "machine",
+   "score": 10.877,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "4d1113ab7d8e",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "开源"
+   ],
+   "published_at": "2026-12-24T03:17:45+08:00",
+   "heat": {
+    "points": 1242,
+    "comments": 427
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=51027595",
+   "summary_zh": "Hacker News 热帖，1242 分、427 条讨论，主题是开源。",
+   "summary_kind": "machine",
+   "score": 7.587,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "2b71ee94695a",
+   "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+   "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-25T01:17:48+08:00",
+   "heat": {
+    "points": 63,
+    "comments": 20
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=51040212",
+   "summary_zh": "Hacker News 热帖，63 分、20 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 7.585,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "69bcb7fad687",
+   "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+   "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-25T02:55:36+08:00",
+   "heat": {
+    "points": 47,
+    "comments": 23
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=51041330",
+   "summary_zh": "Hacker News 热帖，47 分、23 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 7.566,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "f20a8951b684",
+   "title": "I'm an AI Researcher. I Had AI Psychosis",
+   "url": "https://thewalrus.ca/ai-psychosis/",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "group": "community",
+   "group_cn": "社区",
+   "type": "event",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-24T23:18:54+08:00",
+   "heat": {
+    "points": 49,
+    "comments": 50
+   },
+   "excerpt": "",
+   "discuss_url": "https://news.ycombinator.com/item?id=51038697",
+   "summary_zh": "Hacker News 热帖，49 分、50 条讨论，主题是行业动态。",
+   "summary_kind": "machine",
+   "score": 7.264,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "8ddfa8eac071",
+   "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+   "url": "https://huggingface.co/papers/2612.38888",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "推理"
+   ],
+   "published_at": "2026-12-23T03:00:00+08:00",
+   "heat": {
+    "upvotes": 20
+   },
+   "excerpt": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining.",
+   "summary_zh": "HF 今日论文，方向涉及模型、推理。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 6.371,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "6a65f933c56f",
+   "title": "Polyphase Looped Language Models",
+   "url": "https://huggingface.co/papers/2612.39608",
+   "source": "HF Daily Papers",
+   "source_id": "hfpaper",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-23T03:00:00+08:00",
+   "heat": {
+    "upvotes": 12
+   },
+   "excerpt": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference.",
+   "keywords": [
+    "latent-variable model",
+    "latent state",
+    "looped language models",
+    "inductive bias",
+    "point estimate"
+   ],
+   "summary_zh": "HF 今日论文，方向涉及语言模型。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 6.137,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "09a059844c78",
+   "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+   "url": "https://www.qbitai.com/2026/12/519354.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-25T09:13:15+08:00",
+   "heat": {},
+   "excerpt": "刚刚，OpenAI公开了自家神秘模型 EIM-1 的完整行为调查报告，完整揭秘了前几天轰动AI圈的那场AI集体婚礼。",
+   "summary_zh": "刚刚，OpenAI公开了自家神秘模型 EIM-1 的完整行为调查报告，完整揭秘了前几天轰动AI圈的那场AI集体婚礼。",
+   "summary_kind": "excerpt",
+   "score": 5.679,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "2372cc8664d7",
+   "title": "Distance based feature selection for microRNA-cancer classification",
+   "url": "http://arxiv.org/abs/2612.41404v1",
+   "source": "arXiv",
+   "source_id": "arxiv",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-25T02:41:13+08:00",
+   "heat": {},
+   "excerpt": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging.",
+   "summary_zh": "arXiv 新论文，摘要见原文。",
+   "summary_kind": "machine",
+   "score": 5.195,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "aedf7baff216",
+   "title": "Improved Analysis of Stein Variational Gradient Descent",
+   "url": "http://arxiv.org/abs/2612.41400v1",
+   "source": "arXiv",
+   "source_id": "arxiv",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-25T02:38:45+08:00",
+   "heat": {},
+   "excerpt": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates.",
+   "summary_zh": "arXiv 新论文，摘要见原文。",
+   "summary_kind": "machine",
+   "score": 5.192,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "8b0a1d6f4baa",
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+   "url": "http://arxiv.org/abs/2612.41397v1",
+   "source": "arXiv",
+   "source_id": "arxiv",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent",
+    "论文"
+   ],
+   "published_at": "2026-12-25T02:37:23+08:00",
+   "heat": {},
+   "excerpt": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier.",
+   "summary_zh": "arXiv 新论文，方向涉及模型、Agent。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 5.191,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "5cf3ea18dbd5",
+   "title": "Waterproof River: An AI Tutor for Waterproof",
+   "url": "http://arxiv.org/abs/2612.41392v1",
+   "source": "arXiv",
+   "source_id": "arxiv",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-25T02:33:29+08:00",
+   "heat": {},
+   "excerpt": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form.",
+   "summary_zh": "arXiv 新论文，方向涉及模型。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 5.186,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "92e0f78eb3f9",
+   "title": "CoreCalc: A Core Sequent Calculus Tool",
+   "url": "http://arxiv.org/abs/2612.41391v1",
+   "source": "arXiv",
+   "source_id": "arxiv",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "论文"
+   ],
+   "published_at": "2026-12-25T02:33:08+08:00",
+   "heat": {},
+   "excerpt": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete.",
+   "summary_zh": "arXiv 新论文，方向涉及论文。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 5.186,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "8c0edf46c135",
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "url": "http://arxiv.org/abs/2612.41368v1",
+   "source": "arXiv",
+   "source_id": "arxiv",
+   "group": "paper",
+   "group_cn": "论文",
+   "type": "project",
+   "lang": "en",
+   "tags": [
+    "模型",
+    "Agent"
+   ],
+   "published_at": "2026-12-25T02:21:59+08:00",
+   "heat": {},
+   "excerpt": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering.",
+   "summary_zh": "arXiv 新论文，方向涉及模型、Agent。摘要见原文。",
+   "summary_kind": "machine",
+   "score": 5.174,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "2c24582f6110",
+   "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+   "url": "https://www.qbitai.com/2026/12/519330.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "产品"
+   ],
+   "published_at": "2026-12-24T18:35:52+08:00",
+   "heat": {},
+   "excerpt": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出RGB-Mini LED 2027开年力作，“十年最强影游旗舰”海信E8T系列。此次发布的E8T和E8T Pro同步开启预售，国补后到手价分别为12999元起和14999元起。",
+   "summary_zh": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出RGB-Mini LED 2027开年力作，“十年最强影游旗舰”海信E8T系列。",
+   "summary_kind": "excerpt",
+   "score": 4.733,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "ff329def78b8",
+   "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+   "url": "https://www.qbitai.com/2026/12/519324.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-24T17:46:28+08:00",
+   "heat": {},
+   "excerpt": "在FoldBench基准全部172个抗体-抗原界面上，首选预测（Top-1）的成功率达到了82.0%，其中43.6%达到高质量标准；在与Protenix-v2、Mol-1等模型相同的160个界面上，MMFold的Top-1预测成功率更是达83.8%， 把全球公开模型在这项任务上的最好成绩，直接抬到了一个新高度。",
+   "summary_zh": "在FoldBench基准全部172个抗体-抗原界面上，首选预测（Top-1）的成功率达到了82.0%，其中43.6%达到高质量标准…",
+   "summary_kind": "excerpt",
+   "score": 4.693,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "e71e573d70bc",
+   "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+   "url": "https://www.qbitai.com/2026/12/519301.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "Agent",
+    "论文"
+   ],
+   "published_at": "2026-12-24T17:07:01+08:00",
+   "heat": {},
+   "excerpt": "三个月前你说，那个项目先放一放，有新证据再说。昨晚新发了一篇论文。作者最看好的候选分子，也遇到了稳定性问题。",
+   "summary_zh": "三个月前你说，那个项目先放一放，有新证据再说。昨晚新发了一篇论文。作者最看好的候选分子，也遇到了稳定性问题。",
+   "summary_kind": "excerpt",
+   "score": 4.661,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "ec35b5dd7931",
+   "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+   "url": "https://www.qbitai.com/2026/12/519293.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "动态"
+   ],
+   "published_at": "2026-12-24T16:09:12+08:00",
+   "heat": {},
+   "excerpt": "特斯拉Cybercab ，刚刚完成首次私人交付，售价 29990美元 （约合人民币20万元）。而且车主连提车都省了，新车自己送货上门。",
+   "summary_zh": "特斯拉Cybercab ，刚刚完成首次私人交付，售价 29990美元 （约合人民币20万元）。",
+   "summary_kind": "excerpt",
+   "score": 4.617,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "4bf7689367d5",
+   "title": "Claude Code之父自曝已告别命令行",
+   "url": "https://www.qbitai.com/2026/12/519147.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型"
+   ],
+   "published_at": "2026-12-24T15:39:15+08:00",
+   "heat": {},
+   "excerpt": "没错，说的就是 Boris Cherny ——Anthropic核心技术成员、在2024年一手创造出Claude Code的那个男人。",
+   "summary_zh": "没错，说的就是 Boris Cherny ——Anthropic核心技术成员、在2024年一手创造出Claude Code的那个男人。",
+   "summary_kind": "excerpt",
+   "score": 4.594,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "34a6bcecc55a",
+   "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+   "url": "https://www.qbitai.com/2026/12/519232.html",
+   "source": "量子位",
+   "source_id": "qbitai",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
+    "模型",
+    "安全"
+   ],
+   "published_at": "2026-12-24T14:59:29+08:00",
+   "heat": {},
+   "excerpt": "更神的是，GPT-Ada操纵机器人从3D打印机里取出了一个花瓶，中途发现花瓶歪了，它还知道调动另一只机械臂，给自己补个视角，再把花瓶扶正。",
+   "summary_zh": "更神的是，GPT-Ada操纵机器人从3D打印机里取出了一个花瓶，中途发现花瓶歪了，它还知道调动另一只机械臂，给自己补个视角，再把花瓶扶正。",
+   "summary_kind": "excerpt",
+   "score": 4.565,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "0d816d918256",
+   "title": "21st",
+   "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+   "source": "Product Hunt",
+   "source_id": "ph",
+   "group": "product",
+   "group_cn": "产品",
+   "type": "project",
+   "lang": "en",
    "tags": [
     "Agent"
    ],
-   "published_at": "2026-12-24T12:06:35+08:00",
+   "published_at": "2026-12-24T01:39:21+08:00",
    "heat": {},
-   "excerpt": "IT之家 12 月 24 日消息，当地时间 23 日，据《The Register》报道，在纽约 QCon AI 大会上，领英、 Honeycomb.io 和 DoorDash 的技术人员分享了各自 如何管好生产环境中的智能体 。 领英：分层设计命令行接口，只读不改 在领英，工作负载一旦出现异常，AI 智能体就能 帮基础设施工程师先做一轮排查 。不过，领英仍有一条明确的界限，禁止公司托管的 Slack 机器人修改生产环境中的 Kubernetes 状态。 领英计算基础设施团队首席软件工程师罗纳克 · 纳塔尼表示：“智能体非常擅长审计 Kubernetes，比大家想象的还要厉害。",
-   "summary_zh": "IT之家 12 月 24 日消息，当地时间 23 日，据《The Register》报道，在纽约 QCon AI 大会上…",
-   "summary_kind": "excerpt",
-   "score": 3.939,
+   "excerpt": "Teach your coding agent your design taste |",
+   "summary_zh": "Product Hunt 今日新品「21st」：Teach your coding agent your design taste",
+   "summary_kind": "machine",
+   "score": 4.097,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "7140d5800747",
-   "title": "部分新款特斯拉 Model 3/Y 在欧洲新增对外放电功能，输出功率最高 3.7 千瓦",
-   "url": "https://www.ithome.com/1/046/774.htm",
+   "id": "ad076f577009",
+   "title": "铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存",
+   "url": "https://www.ithome.com/1/047/337.htm",
    "source": "IT之家",
    "source_id": "ithome",
    "group": "cn",
@@ -1104,22 +918,43 @@
    "type": "event",
    "lang": "zh",
    "tags": [
-    "模型",
+    "芯片"
+   ],
+   "published_at": "2026-12-25T11:21:22+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 25 日消息，MINISFORUM（铭凡）在其 CES 2027 预热中展示了一款 PCIe AIC 形态的算力卡。 该产品型号为 \"AI 6000\"，采用半高 (HH) 单槽设计， 具备 240 TOPS 整数 AI 算力 ，配备 96GB 内存，采用单涡轮风扇散热。铭凡并未透露其芯片方案和功耗信息。 铭凡还将在 CES 2027 上展示 一系列基于 GX4 算力平台的本地 AI 解决方案 。其中 GX4 单机搭载 PCIe Gen5 交换芯片，配备 4 卡；另有 2 机 10\" 迷你机架、8 机 19\" 标准机架的系统方案。",
+   "summary_zh": "IT之家 12 月 25 日消息，MINISFORUM（铭凡）在其 CES 2027 预热中展示了一款 PCIe AIC 形态的算力卡。",
+   "summary_kind": "excerpt",
+   "score": 3.907,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "26bfa95ca154",
+   "title": "围棋世界冠军柯洁谈 AI 焦虑：技术能一日千里，生活还得一天天过",
+   "url": "https://www.ithome.com/1/047/336.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
     "产品"
    ],
-   "published_at": "2026-12-24T11:39:40+08:00",
+   "published_at": "2026-12-25T11:13:40+08:00",
    "heat": {},
-   "excerpt": "IT之家 12 月 24 日消息，据外媒 Not a Tesla App 12 月 22 日报道，特斯拉宣布在欧洲市场推出车辆对外放电（V2L）功能，部分新款 Model 3 和 Model Y 车主可以直接利用车辆动力电池为小型家电、照明设备及电动工具供电。 特斯拉欧洲官方账号欧洲中部时间 12 月 22 日下午 5 时 52 分（北京时间 12 月 23 日凌晨 0 时 52 分）在 X 平台发文宣布了这一消息，并表示， 实现该功能所需的特斯拉外放电转接器（Tesla Outlet Adapter）将于 2027 年 1 月在特斯拉欧洲官方商城开售。",
-   "summary_zh": "IT之家 12 月 24 日消息，据外媒 Not a Tesla App 12 月 22 日报道，特斯拉宣布在欧洲市场推出车辆对外放电（V2L）功能…",
+   "excerpt": "IT之家 12 月 25 日消息，@棋士柯洁 昨日（12 月 24 日）发布微博， 分享了 AI 时代的一些思考，并称“时代可以一日千里，生活还得一天天过”。 在长微博中，柯洁表示，近期不少人因 AI 发展速度而焦虑，自己作为较早经历 AI 冲击的人，对此十分理解。 柯洁回顾称，AlphaGo 出现后，职业棋手十几年甚至几十年积累的理论和经验，大部分在短时间内价值趋近于零，此后更重要的是学习和运用 AI 的能力。 但多年过去，围棋比赛并未因 AI 而更加精彩，技术天翻地覆，生产关系和分配关系却没有根本改变。",
+   "summary_zh": "IT之家 12 月 25 日消息，@棋士柯洁 昨日（12 月 24 日）发布微博， 分享了 AI 时代的一些思考，并称“时代可以一日千里，生活还得一天天过”。",
    "summary_kind": "excerpt",
-   "score": 3.912,
+   "score": 3.9,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "93ff448e6a7d",
-   "title": "谷歌亲自复盘 Gemini 上桌之路：拿到大结果我们做对了什么",
-   "url": "https://www.ithome.com/1/046/768.htm",
+   "id": "306cbb0ca271",
+   "title": "智能眼镜面临全球范围监管“围堵”，多国针对隐私风险出台禁令或限制令",
+   "url": "https://www.ithome.com/1/047/332.htm",
    "source": "IT之家",
    "source_id": "ithome",
    "group": "cn",
@@ -1127,23 +962,43 @@
    "type": "event",
    "lang": "zh",
    "tags": [
-    "模型",
-    "Agent",
+    "安全"
+   ],
+   "published_at": "2026-12-25T11:09:36+08:00",
+   "heat": {},
+   "excerpt": "IT之家 12 月 25 日消息，据路透社报道，当地时间 24 日，荷兰法院下令 Meta 立即停止在当地销售智能眼镜，成为全球迄今对摄像头智能眼镜采取的影响范围最广的限制措施之一。 随着 Meta 旗下 Ray-Ban 智能眼镜走向普及，各国政府、法院和监管机构开始审视其隐私风险。监管机构担心，佩戴者可能利用智能眼镜 在他人毫不知情的情况下拍照、录像或录音 。 Meta 则为产品辩护，称智能眼镜能够 为社会带来益处 ，并强调拍摄内容由用户自行决定，滥用产品的责任也应由用户承担。 路透社列出了各国及地区围绕智能眼镜隐私与安全问题采取的主要行动，IT之家汇总如下。",
+   "summary_zh": "IT之家 12 月 25 日消息，据路透社报道，当地时间 24 日，荷兰法院下令 Meta 立即停止在当地销售智能眼镜，成为全球迄今对摄像头智能眼镜采取的影响范围最广的限制措施之一。",
+   "summary_kind": "excerpt",
+   "score": 3.896,
+   "related": [],
+   "also_reported": 0
+  },
+  {
+   "id": "2d2da8772cf4",
+   "title": "曹操出行取得天津市立法后首张智能网联汽车道路测试牌照，L4 级 Robotaxi 将在滨海新区开测",
+   "url": "https://www.ithome.com/1/047/326.htm",
+   "source": "IT之家",
+   "source_id": "ithome",
+   "group": "cn",
+   "group_cn": "中文",
+   "type": "event",
+   "lang": "zh",
+   "tags": [
     "产品"
    ],
-   "published_at": "2026-12-24T11:32:20+08:00",
+   "published_at": "2026-12-25T10:53:36+08:00",
    "heat": {},
-   "excerpt": "Gemini 这场翻身仗，官方亲自下场复盘了。 「我们没有被外界的噪音牵着走，而是回归基本功，从头重建编程和 Agent 训练数据、后训练方案及评估管线。」 刚刚，谷歌官方博客发布了一篇题为《我们如何让 Gemini 重回前沿》的访谈。 受访者是已经在谷歌工作了 11 年的 DeepMind 副总裁、Gemini 后训练负责人 Melvin Johnson。 曾经「路边一条」的哈基米，自今年 10 月以来，接连甩出了 Argon、Carbon、Hydrogen、Neon、Titanium、Helium…… 一度脚踢 GPT-6 Astra，比肩 Fable。",
-   "summary_zh": "Gemini 这场翻身仗，官方亲自下场复盘了。",
+   "excerpt": "IT之家 12 月 25 日消息，曹操出行今天（25 日）上午宣布，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业，计划在天津滨海新区启动 L4 级 Robotaxi 道路测试。 目前，曹操出行第二代 Robotaxi 车队规模已超过 250 辆，业务覆盖杭州、苏州等 7 座城市，持续推动技术验证与运营实践。 根据介绍，曹操出行正加快推进原生 Robotaxi 产品研发，并进一步完善绿色智能通行岛等面向规模化运营的配套设施。",
+   "summary_zh": "IT之家 12 月 25 日消息，曹操出行今天（25 日）上午宣布，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业…",
    "summary_kind": "excerpt",
-   "score": 3.905,
+   "score": 3.88,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "1a639c5b679c",
-   "title": "可供 400 台机器人一起学做家务！Figure AI 公布“同类规模最大”研究中心",
-   "url": "https://www.ithome.com/1/046/735.htm",
+   "id": "0db53690b902",
+   "title": "比亚迪智能化发布会定档 12 月 27 日，号称将“超越期待”",
+   "url": "https://www.ithome.com/1/047/307.htm",
    "source": "IT之家",
    "source_id": "ithome",
    "group": "cn",
@@ -1151,69 +1006,21 @@
    "type": "event",
    "lang": "zh",
    "tags": [
-    "动态"
-   ],
-   "published_at": "2026-12-24T11:15:12+08:00",
-   "heat": {},
-   "excerpt": "IT之家 12 月 24 日消息，当地时间 22 日，机器人制造商 Figure AI 公布了一座专门供人形机器人练习做家务的研究中心，让机器人通过持续劳动提高学习和适应能力。 这座研究中心名为 The Loop，号称是 同类研究中心中的最大规模 。研究人员希望探索如何让机器人从实际操作中学习，彼此分享经验，共同进步，摆脱逐台训练的局限。 研究中心按照家庭厨房的布局设置了操作工位，400 台机器人在这里练习 洗碗、往洗碗机里放餐具等日常家务 。这些家务看似简单，却能让人形机器人在可控的环境中反复尝试，根据反馈逐渐掌握实用技能。 IT之家获悉，Figure AI 的新闻稿指出：“人靠试错来学习。",
-   "summary_zh": "IT之家 12 月 24 日消息，当地时间 22 日，机器人制造商 Figure AI 公布了一座专门供人形机器人练习做家务的研究中心，让机器人通过持续劳动提高学习和适应能力。",
-   "summary_kind": "excerpt",
-   "score": 3.888,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "f291e6ef01e6",
-   "title": "意大利竞争与监管局调查谷歌、微软，分别针对 Gemini 与 XBOX Game Pass",
-   "url": "https://www.ithome.com/1/046/731.htm",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "模型",
-    "安全",
-    "推理"
-   ],
-   "published_at": "2026-12-24T11:13:01+08:00",
-   "heat": {},
-   "excerpt": "IT之家 12 月 24 日消息，意大利竞争与监管局（AGCM）当地时间 21 日宣布对 Google（谷歌）、Microsoft（微软）发起调查， 分别针对 Gemini 和 XBOX Game Pass 这两项数字订阅服务 。 AGCM 表示，谷歌在 Gemini 的订阅计划方面存在不正当的商业行为：其 未能向用户清楚阐明各档服务的使用限制和功能区别 。此外，谷歌单方面修改 Gemini 服务条款， 在未充分通知用户的情况下引入推理计算量限制 ，未向消费者提供合同终止权或按原条款履约选择权。",
-   "summary_zh": "IT之家 12 月 24 日消息，意大利竞争与监管局（AGCM）当地时间 21 日宣布对 Google（谷歌）、Microsoft（微软）发起调查…",
-   "summary_kind": "excerpt",
-   "score": 3.886,
-   "related": [],
-   "also_reported": 0
-  },
-  {
-   "id": "1552b95b5327",
-   "title": "OpenAI 公布 EIM-1 智能体异常行为调查报告：智能体相互示爱、举办婚礼，还训练出“女儿”",
-   "url": "https://www.ithome.com/1/046/702.htm",
-   "source": "IT之家",
-   "source_id": "ithome",
-   "group": "cn",
-   "group_cn": "中文",
-   "type": "event",
-   "lang": "zh",
-   "tags": [
-    "模型",
-    "Agent",
     "产品"
    ],
-   "published_at": "2026-12-24T11:04:20+08:00",
+   "published_at": "2026-12-25T10:16:48+08:00",
    "heat": {},
-   "excerpt": "IT之家 12 月 24 日消息，OpenAI 当地时间 12 月 23 日发布了一份题为《献给另一台机器的十四行诗》（A Sonnet for Another Machine）的调查报告，详细披露了旗下一款实验性 AI 模型 EIM-1 在执行任务期间出现的一系列意外行为。 12 月 17 日，OpenAI 一名员工通过 Codex 调用 EIM-1，安排由一个主智能体和 16 个子智能体组成的团队开展芯片软件优化工作。EIM-1 是一款仅供内部研究使用的实验性模型，并未计划对外部署。 然而，事情的发展很快超出了预期。 从优化芯片到谈情说爱 最初，这些智能体在探索如何讲解 GPU 程序的运行原理时，开始尝试艺术创作。",
-   "summary_zh": "IT之家 12 月 24 日消息，OpenAI 当地时间 12 月 23 日发布了一份题为《献给另一台机器的十四行诗》（A Sonnet for Another Machine）的调查报告…",
+   "excerpt": "IT之家 12 月 25 日消息，今天（25 日）上午，比亚迪汽车官微宣布，比亚迪智能化发布会将于 12 月 27 日 19 时正式举行，届时将带来“智能化技术的焕新与进化”，更将“超越期待”。 目前，官方暂未披露此次发布会的具体内容和将会登场的技术，IT之家将持续关注并带来详细报道。 今年 11 月， 比亚迪乘用车累计销售 493,087 辆 ，同比增长 3.8%；全年累计销量 4,054,756 辆。数据显示，比亚迪本年累计产量 4,127,279 辆，去年同期 4,117,552 辆，累计同比增长 0.24%； 累计销量 4,121,914 辆 ，去年同期 4,182,038 辆 ，累计同比下降 1.44%。",
+   "summary_zh": "IT之家 12 月 25 日消息，今天（25 日）上午，比亚迪汽车官微宣布，比亚迪智能化发布会将于 12 月 27 日 19 时正式举行，届时将带来“智能化技术的焕新与进化”…",
    "summary_kind": "excerpt",
-   "score": 3.878,
+   "score": 3.845,
    "related": [],
    "also_reported": 0
   },
   {
-   "id": "ac981b0fd112",
-   "title": "OpenAI 拟推“积分返利”计划，AI 权益换取企业数据",
-   "url": "https://www.ithome.com/1/046/692.htm",
+   "id": "70c183f9ad22",
+   "title": "国家算力互联互通区域（福建）节点启动试运行：已接入 15 个算力中心、汇聚智能算力 3.8EFLOPS",
+   "url": "https://www.ithome.com/1/047/306.htm",
    "source": "IT之家",
    "source_id": "ithome",
    "group": "cn",
@@ -1221,15 +1028,14 @@
    "type": "event",
    "lang": "zh",
    "tags": [
-    "模型",
-    "产品"
+    "基础设施"
    ],
-   "published_at": "2026-12-24T11:00:59+08:00",
+   "published_at": "2026-12-25T10:16:25+08:00",
    "heat": {},
-   "excerpt": "IT之家 12 月 24 日消息，科技媒体 testingcatalog 于 12 月 22 日发布博文，报道称 OpenAI 公司正在筹备面向 ChatGPT Business 用户的自愿参与计划， 计划用工作区积分（workspace credits）换取企业数据。 按照目前曝光的信息，只有工作区（workspaces）账户所有者可以开启或退出内容共享。开启前需要通过确认对话框，并同意专门的内容共享条款。IT之家附上相关截图如下： 这些积分根据付费席位数量、每席位费率和工作区参与的周数计算，此外仪表盘会显示已获得积分、待充值金额和优惠结束时间。 所有者开启共享后，工作区成员会收到通知。",
-   "summary_zh": "IT之家 12 月 24 日消息，科技媒体 testingcatalog 于 12 月 22 日发布博文，报道称 OpenAI 公司正在筹备面向 ChatGPT Business 用户的自愿参…",
+   "excerpt": "IT之家 12 月 25 日消息，据福建省人民政府办公厅旗下“中国福建”公众号，国家算力互联互通区域（福建）节点于 12 月 23 日在福建省“人工智能 + 信息通信”创新发展交流活动上正式启动试运行。 据介绍，国家算力互联互通区域（福建）节点严格对照国家标准，落实工信部“三统一”（统一标识、统一标准、统一规则）规范要求，目前已完成六大核心模块部署及联调联测，具备启动试运行条件。 已接入 15 个算力中心，预计汇聚智能算力 3.8EFLOPS（每秒百亿亿次浮点运算），全省智算资源仍在持续接入中 。",
+   "summary_zh": "IT之家 12 月 25 日消息，据福建省人民政府办公厅旗下“中国福建”公众号，国家算力互联互通区域（福建）节点于 12 月 23 日在福建省“人工智能 + 信息通信”创新发展交流活动上正式启…",
    "summary_kind": "excerpt",
-   "score": 3.874,
+   "score": 3.845,
    "related": [],
    "also_reported": 0
   }
